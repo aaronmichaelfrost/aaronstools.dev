@@ -40,6 +40,7 @@
 </head>
 <body>
 <canvas class="field" aria-hidden="true"></canvas>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="lg" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.006 0.009" numOctaves="2" seed="7" result="n"/><feGaussianBlur in="n" stdDeviation="3" result="s"/><feDisplacementMap in="SourceGraphic" in2="s" scale="26" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
 <span class="live-tag" aria-hidden="true" hidden><i></i></span>
 <div class="led-cap" hidden><span>{{chart_caption}}</span><span class="sep" aria-hidden="true"></span><a href="https://steamdb.info/stats/releases/">{{icon:si-steam}}SteamDB</a><span class="sep" aria-hidden="true"></span><b class="vs"></b></div>
 
@@ -356,6 +357,12 @@
       if (x0 === null) return;
       var dx = e.clientX - x0; x0 = null;
       if (Math.abs(dx) > 40) { go(at + (dx < 0 ? 1 : -1)); user = Date.now(); }
+    });
+    // the glass's highlight follows the pointer across the card in focus
+    box.addEventListener("pointermove", function (e) {
+      var it = items[at], r = it.getBoundingClientRect();
+      it.style.setProperty("--lx", ((e.clientX - r.left) / r.width * 100).toFixed(1) + "%");
+      it.style.setProperty("--ly", ((e.clientY - r.top) / r.height * 100).toFixed(1) + "%");
     });
     // scrolling past it steps through the cards: the first as it comes in at the bottom, the last as it leaves at the top
     window.addEventListener("scroll", function () {
