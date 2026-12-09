@@ -52,7 +52,7 @@
   "rule2": "让 <span class='claude cl-ic' role='img' aria-label='Claude'>{{icon:si-claude}}</span> <b>包办一切</b>。",
   "rule3": "在<span class='note' tabindex='0'>粗制滥造<span class='note-pop' role='tooltip'>{{slop_note}}</span></span>的时代，<b>打磨与沉浸感</b>才是王道。",
   "rule4": "<b>Unity 编辑器很烂。</b>你不该亲自去碰它。",
-  "slop_note": "这些工具尽可能调动 AI、机器学习和 Claude，但不会生成玩家在成品游戏中看到、听到的美术、音效或配音。",
+  "slop_note": "我们的工具包尽可能调动 AI、机器学习和 Claude，但不会生成玩家在成品游戏中看到、听到的美术、音效或配音。",
   "except": "除了",
   "except1": "决定什么好玩",
   "except2": "决定什么好看",

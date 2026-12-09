@@ -52,7 +52,7 @@
   "rule2": "Deixe o <span class='claude cl-ic' role='img' aria-label='Claude'>{{icon:si-claude}}</span> fazer <b>tudo</b>.",
   "rule3": "<b>Polimento e imersão</b> mandam na era do <span class='note' tabindex='0'>slop<span class='note-pop' role='tooltip'>{{slop_note}}</span></span>.",
   "rule4": "<b>O editor da Unity é péssimo.</b> Você não deveria ter que mexer nele.",
-  "slop_note": "Estas ferramentas usam IA, ML e o Claude sempre que possível. Elas não geram a arte, o som nem as vozes que os jogadores encontram no jogo final.",
+  "slop_note": "Nosso kit usa IA, ML e o Claude sempre que possível. Ele não gera a arte, o som nem as vozes que os jogadores encontram no jogo final.",
   "except": "Exceto",
   "except1": "Decidir o que é divertido",
   "except2": "Decidir o que fica bonito",

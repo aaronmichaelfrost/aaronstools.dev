@@ -52,7 +52,7 @@
   "rule2": "<b>모든 일</b>을 <span class='claude cl-ic' role='img' aria-label='Claude'>{{icon:si-claude}}</span>에게 시켜라.",
   "rule3": "<span class='note' tabindex='0'>양산형 저품질<span class='note-pop' role='tooltip'>{{slop_note}}</span></span>의 시대에는 <b>완성도와 몰입감</b>이 답이다.",
   "rule4": "<b>Unity 에디터는 형편없다.</b> 직접 만질 필요가 없어야 한다.",
-  "slop_note": "이 툴들은 AI, ML, Claude를 가능한 한 끝까지 활용합니다. 하지만 완성된 게임에서 플레이어가 접하는 아트, 사운드, 음성을 생성하지는 않습니다.",
+  "slop_note": "우리 툴킷은 AI, ML, Claude를 가능한 한 끝까지 활용합니다. 하지만 완성된 게임에서 플레이어가 접하는 아트, 사운드, 음성을 생성하지는 않습니다.",
   "except": "단,",
   "except1": "무엇이 재미있는지 정하는 일",
   "except2": "무엇이 멋져 보이는지 정하는 일",

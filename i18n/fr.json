@@ -52,7 +52,7 @@
   "rule2": "Faites <b>tout</b> faire à <span class='claude cl-ic' role='img' aria-label='Claude'>{{icon:si-claude}}</span>.",
   "rule3": "<b>La finition et l'immersion</b> font la loi à l'ère du <span class='note' tabindex='0'>slop<span class='note-pop' role='tooltip'>{{slop_note}}</span></span>.",
   "rule4": "<b>L'éditeur Unity est pénible.</b> Vous ne devriez pas avoir à y toucher.",
-  "slop_note": "Ces outils exploitent l'IA, le ML et Claude partout où c'est possible. Ils ne génèrent pas les visuels, les sons ni les voix que les joueurs découvrent dans le jeu final.",
+  "slop_note": "Notre boîte à outils exploite l'IA, le ML et Claude partout où c'est possible. Elle ne génère pas les visuels, les sons ni les voix que les joueurs découvrent dans le jeu final.",
   "except": "Sauf",
   "except1": "Décider de ce qui est amusant",
   "except2": "Décider de ce qui est beau",

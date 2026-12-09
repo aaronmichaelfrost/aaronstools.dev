@@ -52,7 +52,7 @@
   "rule2": "Lass <span class='claude cl-ic' role='img' aria-label='Claude'>{{icon:si-claude}}</span> <b>alles</b> machen.",
   "rule3": "<b>Feinschliff und Immersion</b> regieren im Zeitalter von <span class='note' tabindex='0'>Slop<span class='note-pop' role='tooltip'>{{slop_note}}</span></span>.",
   "rule4": "<b>Der Unity-Editor nervt.</b> Du solltest ihn nie selbst anfassen müssen.",
-  "slop_note": "Diese Tools nutzen KI, ML und Claude, wo immer es geht. Sie erzeugen aber nicht die Grafik, den Sound oder die Stimmen, die Spieler im fertigen Spiel erleben.",
+  "slop_note": "Unser Toolkit nutzt KI, ML und Claude, wo immer es geht. Es erzeugt aber nicht die Grafik, den Sound oder die Stimmen, die Spieler im fertigen Spiel erleben.",
   "except": "Außer",
   "except1": "Entscheiden, was Spaß macht",
   "except2": "Entscheiden, was gut aussieht",
