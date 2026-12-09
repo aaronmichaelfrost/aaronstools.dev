@@ -39,6 +39,7 @@
 <link rel="stylesheet" href="/style.css?v={{css_v}}">
 </head>
 <body>
+<canvas class="field" aria-hidden="true"></canvas>
 
 <header class="bar">
   <div class="wrap">
@@ -53,7 +54,6 @@
 <main>
 
 <div class="hero">
-  <canvas class="field" aria-hidden="true"></canvas>
   <div class="wrap center">
     <h1>{{headline}}</h1>
   </div>
@@ -96,6 +96,46 @@
       <div class="stat"><b class="steam-blue">{{stat_reviews}}</b><span>{{stat_reviews_label}}</span></div>
     </div>
     <p class="runs">{{proof_source}} <a href="https://store.steampowered.com/app/4917440/">{{proof_link}}</a></p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>{{doing_h2}}</h2>
+    <div class="stats three">
+      <div class="stat"><b class="live">{{doing1_n}}</b><span>{{doing1}}</span></div>
+      <div class="stat"><b>340</b><span>{{doing2}}</span></div>
+      <div class="stat"><b>634</b><span>{{doing3}}</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>{{devs_h2}}</h2>
+    <div class="quotes">
+      <figure class="quote"><span class="qm">{{icon:lu-quote}}</span><blockquote>{{dev1_q}}</blockquote><figcaption>{{dev1_who}}</figcaption></figure>
+      <figure class="quote"><span class="qm">{{icon:lu-quote}}</span><blockquote>{{dev2_q}}</blockquote><figcaption>{{dev2_who}}</figcaption></figure>
+      <figure class="quote"><span class="qm">{{icon:lu-quote}}</span><blockquote>{{dev3_q}}</blockquote><figcaption>{{dev3_who}}</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>{{players_h2}}</h2>
+    <figure class="star">
+      <blockquote>{{peanut_q}}</blockquote>
+      <figcaption><span class="tw" title="Twitch">{{icon:si-twitch}}</span><b>TheBurntPeanut</b><span>{{peanut_who}}</span></figcaption>
+    </figure>
+    <div class="steam-head"><span class="st">{{icon:si-steam}}</span><b class="steam-blue">{{rev_summary}}</b><span>{{rev_count}}</span></div>
+    <div class="reviews">
+      <figure class="review"><div class="rv-top"><span class="up">{{icon:lu-thumbs-up}}</span><b>{{rev_rec}}</b><span class="hrs">{{hrs:25.2}}</span></div><blockquote lang="en">Reviewmaxxing to farm aura for my PSL and lovemogging the dev for making a fantastic game. 9.742/10 literally cannot go any higher</blockquote></figure>
+      <figure class="review"><div class="rv-top"><span class="up">{{icon:lu-thumbs-up}}</span><b>{{rev_rec}}</b><span class="hrs">{{hrs:15.3}}</span></div><blockquote lang="en">Probably the GOTY of this year. NO. THE BEST GAME OF ALL TIME</blockquote></figure>
+      <figure class="review"><div class="rv-top"><span class="up">{{icon:lu-thumbs-up}}</span><b>{{rev_rec}}</b><span class="hrs">{{hrs:4.2}}</span></div><blockquote lang="en">way more fleshed out game than i was expecting, pretty fun with friends.</blockquote></figure>
+      <figure class="review"><div class="rv-top"><span class="up">{{icon:lu-thumbs-up}}</span><b>{{rev_rec}}</b><span class="hrs">{{hrs:1.3}}</span></div><blockquote lang="en">visuals, mechanics and character customization are 10/10.</blockquote></figure>
+    </div>
+    <p class="runs"><a href="https://store.steampowered.com/app/4917440/#app_reviews_hash">{{rev_link}}</a></p>
   </div>
 </section>
 

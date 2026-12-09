@@ -106,6 +106,8 @@ def main():
         out = page
         for k, v in ICONS.items():
             out = out.replace("{{icon:" + k + "}}", v)
+        import re
+        out = re.sub(r"\{\{hrs:([0-9.]+)\}\}", lambda m: values["rev_hrs"].replace("{h}", m.group(1)), out)  # Steam's hours line
         for k, v in values.items():
             out = out.replace("{{" + k + "}}", v)
         if "{{" in out:
