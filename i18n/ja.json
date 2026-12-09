@@ -1,13 +1,15 @@
 {
   "_name": "日本語",
   "title": "Sigma Labs Pro Tools",
-  "meta_description": "おじさんもいとこも、あなたの Steam ゲームを打ち負かそうとしています！🥳 Sigma Labs Pro Tools：Steam で 18.4 万ドルを売り上げた、私たちの AI ゲーム開発ツールキット。 99 ドルの買い切り、生涯アップデート付き。",
+  "meta_description": "おじさんもいとこも、あなたの Steam ローンチを打ち負かそうとしています！ Sigma Labs Pro Tools：私たちが作っている 2027 年のツールキット。開発が圧倒的に速くなります。 99 ドルの買い切り、生涯アップデート付き。",
   "og_description": "元 Blizzard のツールエンジニア。Unity で 4 か月かけてひとりで開発し、今も毎日 100 本以上売れています。",
   "language": "言語",
   "nav_buy": "購入 $99",
-  "headline": "おじさんもいとこも、あなたの Steam ゲームを打ち負かそうとしています！🥳",
+  "headline": "おじさんもいとこも、あなたの Steam ローンチを打ち負かそうとしています！🥳",
   "hero_line": "容赦ない圧倒で、彼らを歓迎しよう。",
-  "product_line": "<b>Sigma Labs Pro Tools</b>：Steam で 18.4 万ドルを売り上げた、私たちの AI ゲーム開発ツールキット。",
+  "product_line": "<b>Sigma Labs Pro Tools</b>：私たちが作っている 2027 年のツールキット。開発が圧倒的に速くなります。",
+  "proof1": "今年 10 月、Steam で 18.4 万ドルを売り上げたローンチの裏側",
+  "proof2": "次の 2 本のゲームを支えるエンジン（70% 以上完成）",
   "lead_before": "",
   "lead_link": "元 Blizzard のツールエンジニア",
   "lead_after": "が開発。最初のゲームは Unity で 4 か月かけてひとりで作り、今も毎日 100 本以上売れています。次の 2 本は、わずか 1 か月で 70% 以上完成しています。",
@@ -105,5 +107,6 @@
   "offer_p": "生涯アクセスとアップデート。14 日以内なら全額返金。返金するとキーとリポジトリへのアクセスも終了します。",
   "fine": "支払いは Polar 経由。プライベート GitHub リポジトリとしてお届けします。",
   "footer_chart": "グラフ出典：",
-  "footer_blizzard": "Blizzard Entertainment とは無関係で、同社の承認を受けたものではありません"
+  "footer_blizzard": "Blizzard Entertainment とは無関係で、同社の承認を受けたものではありません",
+  "regional_note": "{country}向けの地域価格"
 }

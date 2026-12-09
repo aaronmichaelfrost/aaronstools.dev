@@ -1,13 +1,15 @@
 {
   "_name": "English",
   "title": "Sigma Labs Pro Tools",
-  "meta_description": "Your uncle and cousin are trying to mog your Steam game! Sigma Labs Pro Tools: the AI game dev toolkit behind our $184k Steam launch. $99 once, lifetime updates.",
+  "meta_description": "Your uncle and cousin are trying to mog your Steam launch! Sigma Labs Pro Tools: the 2027 toolkit we're building that's speeding things up immensely. $99 once, lifetime updates.",
   "og_description": "Ex-Blizzard tools engineer. Built solo in Unity in 4 months, still selling 100+ copies a day.",
   "language": "Language",
   "nav_buy": "Buy $99",
-  "headline": "Your uncle and cousin are trying to mog your Steam game! 🥳",
+  "headline": "Your uncle and cousin are trying to mog your Steam launch! 🥳",
   "hero_line": "Welcome them with a brutal mog.",
-  "product_line": "<b>Sigma Labs Pro Tools</b>: the AI game dev toolkit behind our $184k Steam launch.",
+  "product_line": "<b>Sigma Labs Pro Tools</b>: the 2027 toolkit we're building that's speeding things up immensely.",
+  "proof1": "Behind our $184k Steam launch this October",
+  "proof2": "Powering our next 2 games (over 70% complete)",
   "lead_before": "Built by an ",
   "lead_link": "ex-Blizzard tools engineer",
   "lead_after": ". Our first game was made solo in Unity in 4 months and still sells 100+ copies a day. Our next two are over 70% done after only 1 month.",
@@ -105,5 +107,6 @@
   "offer_p": "Lifetime access and updates. Full refund within 14 days; your key and repo access end with it.",
   "fine": "Paid through Polar. You get it as a private GitHub repo.",
   "footer_chart": "Chart from",
-  "footer_blizzard": "Not affiliated with or endorsed by Blizzard Entertainment"
+  "footer_blizzard": "Not affiliated with or endorsed by Blizzard Entertainment",
+  "regional_note": "Regional price for {country}"
 }

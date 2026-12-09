@@ -53,6 +53,7 @@
 <main>
 
 <div class="hero">
+  <canvas class="field" aria-hidden="true"></canvas>
   <div class="wrap center">
     <h1>{{headline}}</h1>
   </div>
@@ -64,9 +65,10 @@
   <div class="wrap center">
     <p class="hero-line">{{hero_line}}</p>
     <p class="product-line">{{product_line}}</p>
-    <div class="cta center">
-      <a class="buy-btn" href="https://buy.polar.sh/polar_cl_3QCJ0bcfAxyvWofvG1XuPGyaEI0o0SRxFnaBB1ROa24">{{buy}}</a>
-      <div class="cta-meta"><span class="terms">{{terms}}</span>{{pay_inline}}</div>
+    <ul class="points"><li>{{icon:lu-check}}<span>{{proof1}}</span></li><li>{{icon:lu-check}}<span>{{proof2}}</span></li></ul>
+    <div class="cta stack">
+      <a class="buy-btn big" href="https://buy.polar.sh/polar_cl_3QCJ0bcfAxyvWofvG1XuPGyaEI0o0SRxFnaBB1ROa24">{{buy}}</a>
+      <div class="cta-meta"><span class="terms">{{terms}}</span><span class="regional" hidden data-t="{{regional_note}}"></span>{{pay_inline}}</div>
     </div>
   </div>
   <div class="wrap">
@@ -205,7 +207,8 @@
 <section>
   <div class="wrap">
     <div class="offer">
-      <div class="price">$99<small>{{once}}</small></div>
+      <div class="price"><span class="price-num">$99</span><small>{{once}}</small></div>
+      <div class="regional" hidden data-t="{{regional_note}}"></div>
       <p>{{offer_p}}</p>
       <a class="buy-btn" href="https://buy.polar.sh/polar_cl_3QCJ0bcfAxyvWofvG1XuPGyaEI0o0SRxFnaBB1ROa24">{{buy}}</a>
       {{pay_row}}
@@ -221,6 +224,34 @@
 </footer>
 
 <script src="/flood.js?v={{js_v}}"></script>
+<script src="/field.js?v={{field_v}}"></script>
+<script id="pricing" type="application/json">{{pricing_json}}</script>
+<script>
+(function () {
+  // Regional prices: the visitor's country (from the Worker, nothing stored) picks a tier; a tier shows only once its checkout
+  // link exists for this site, so the page never shows a price the checkout won't charge. pricing.json in the site's source.
+  var cfg = JSON.parse(document.getElementById("pricing").textContent), site = /sigmalabs/.test(location.hostname) ? "b" : "a";
+  function apply(cc) {
+    var tier = null;
+    cfg.tiers.forEach(function (t) { if (t.countries.indexOf(cc) >= 0) tier = t; });
+    if (!tier || !tier.links[site]) return;
+    document.querySelectorAll(".buy-btn").forEach(function (a) {
+      a.href = tier.links[site];
+      a.textContent = a.textContent.replace(/\b99\b/, String(tier.price));
+    });
+    document.querySelectorAll(".price-num").forEach(function (e) { e.innerHTML = "<s>$" + cfg.base + "</s> $" + tier.price; });
+    var name = cc;
+    try { name = new Intl.DisplayNames([document.documentElement.lang], { type: "region" }).of(cc); } catch (e) {}
+    document.querySelectorAll(".regional").forEach(function (e) { e.textContent = e.getAttribute("data-t").replace("{country}", name); e.hidden = false; });
+  }
+  var local = /^(127\.0\.0\.1|localhost)$/.test(location.hostname) && new URLSearchParams(location.search).get("cc");
+  if (local) { apply(local.toUpperCase()); return; }  // a preview on this computer: ?cc=IN
+  try {
+    fetch("https://aaronfrost-signup.aaronmichaelfrost.workers.dev/geo").then(function (r) { return r.json(); })
+      .then(function (j) { if (j && j.country) apply(j.country); }).catch(function () {});
+  } catch (e) {}
+})();
+</script>
 
 <script>
 (function () {

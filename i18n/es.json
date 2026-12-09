@@ -1,13 +1,15 @@
 {
   "_name": "Español",
   "title": "Sigma Labs Pro Tools",
-  "meta_description": "¡Tu tío y tu primo quieren aplastar tu juego de Steam! Sigma Labs Pro Tools: el kit de desarrollo con IA detrás de nuestro lanzamiento de 184.000 $ en Steam. 99 $ en un solo pago, actualizaciones de por vida.",
+  "meta_description": "¡Tu tío y tu primo quieren aplastar tu lanzamiento en Steam! Sigma Labs Pro Tools: el kit de 2027 que estamos construyendo y que lo acelera todo muchísimo. 99 $ en un solo pago, actualizaciones de por vida.",
   "og_description": "Exingeniero de herramientas de Blizzard. Hecho en solitario en Unity en 4 meses, y sigue vendiendo más de 100 copias al día.",
   "language": "Idioma",
   "nav_buy": "Comprar 99 $",
-  "headline": "¡Tu tío y tu primo quieren aplastar tu juego de Steam! 🥳",
+  "headline": "¡Tu tío y tu primo quieren aplastar tu lanzamiento en Steam! 🥳",
   "hero_line": "Dales la bienvenida aplastándolos sin piedad.",
-  "product_line": "<b>Sigma Labs Pro Tools</b>: el kit de desarrollo con IA detrás de nuestro lanzamiento de 184.000 $ en Steam.",
+  "product_line": "<b>Sigma Labs Pro Tools</b>: el kit de 2027 que estamos construyendo y que lo acelera todo muchísimo.",
+  "proof1": "Detrás de nuestro lanzamiento de 184.000 $ en Steam este octubre",
+  "proof2": "Impulsa nuestros próximos 2 juegos (más del 70 % completos)",
   "lead_before": "Creado por un ",
   "lead_link": "exingeniero de herramientas de Blizzard",
   "lead_after": ". Nuestro primer juego se hizo en solitario en Unity en 4 meses y sigue vendiendo más de 100 copias al día. Los dos siguientes ya están completos en más de un 70 % tras solo 1 mes.",
@@ -105,5 +107,6 @@
   "offer_p": "Acceso y actualizaciones de por vida. Reembolso completo en 14 días; tu clave y el acceso al repositorio terminan con él.",
   "fine": "Pago a través de Polar. Lo recibes como un repositorio privado de GitHub.",
   "footer_chart": "Gráfico de",
-  "footer_blizzard": "Sin afiliación ni respaldo de Blizzard Entertainment"
+  "footer_blizzard": "Sin afiliación ni respaldo de Blizzard Entertainment",
+  "regional_note": "Precio regional para {country}"
 }

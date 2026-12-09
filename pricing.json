@@ -1,0 +1,14 @@
+{
+  "_about": "Regional prices, like Steam's. A tier only shows once its checkout link exists for that site (a = aaronstools.dev, b = sigmalabs.tools): each link is a Polar checkout link with that tier's fixed discount preset ($25, $50, $70 off). Everyone else, and anyone the lookup can't place, sees the base price.",
+  "base": 99,
+  "tiers": [
+    {"price": 74, "discount": "$25 off", "links": {"a": "", "b": ""},
+     "countries": ["KR", "TW", "PL", "CZ", "SK", "HU", "HR", "SI", "EE", "LV", "LT", "GR", "CY", "MT", "SA", "OM", "BH", "CL", "UY", "CR", "PA"]},
+    {"price": 49, "discount": "$50 off", "links": {"a": "", "b": ""},
+     "countries": ["CN", "BR", "MX", "RU", "TR", "AR", "CO", "PE", "EC", "ZA", "MY", "TH", "RO", "BG", "RS", "BA", "MK", "AL", "ME", "MD", "UA",
+                   "BY", "KZ", "GE", "AM", "AZ", "JO", "LB", "MA", "TN", "DZ", "DO", "GT", "SV", "HN", "NI", "PY", "BO", "VE", "JM"]},
+    {"price": 29, "discount": "$70 off", "links": {"a": "", "b": ""},
+     "countries": ["IN", "ID", "PH", "VN", "PK", "BD", "LK", "NP", "MM", "KH", "LA", "MN", "UZ", "KG", "TJ", "EG", "NG", "KE", "GH", "ET",
+                   "TZ", "UG", "CM", "CI", "SN", "ZM", "ZW", "MZ", "AO", "RW", "MW"]}
+  ]
+}

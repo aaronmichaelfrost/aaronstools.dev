@@ -1,13 +1,15 @@
 {
   "_name": "한국어",
   "title": "Sigma Labs Pro Tools",
-  "meta_description": "삼촌도 사촌도 당신의 Steam 게임을 압도하려 하고 있습니다! Sigma Labs Pro Tools: Steam 매출 18만 4천 달러를 만든 우리의 AI 게임 개발 툴킷. 99달러 일회성 결제, 평생 업데이트.",
+  "meta_description": "삼촌도 사촌도 당신의 Steam 출시를 압도하려 하고 있습니다! Sigma Labs Pro Tools: 우리가 만들고 있는 2027 툴킷. 모든 것을 엄청나게 빠르게 합니다. 99달러 일회성 결제, 평생 업데이트.",
   "og_description": "전 Blizzard 툴 엔지니어. Unity로 4개월 만에 혼자 만들었고, 지금도 하루 100장 이상 팔립니다.",
   "language": "언어",
   "nav_buy": "$99 구매",
-  "headline": "삼촌도 사촌도 당신의 Steam 게임을 압도하려 하고 있습니다! 🥳",
+  "headline": "삼촌도 사촌도 당신의 Steam 출시를 압도하려 하고 있습니다! 🥳",
   "hero_line": "무자비한 압도로 그들을 환영하세요.",
-  "product_line": "<b>Sigma Labs Pro Tools</b>: Steam 매출 18만 4천 달러를 만든 우리의 AI 게임 개발 툴킷.",
+  "product_line": "<b>Sigma Labs Pro Tools</b>: 우리가 만들고 있는 2027 툴킷. 모든 것을 엄청나게 빠르게 합니다.",
+  "proof1": "올해 10월 Steam 매출 18만 4천 달러 출시의 비결",
+  "proof2": "다음 게임 2개를 움직이는 힘 (70% 이상 완성)",
   "lead_before": "",
   "lead_link": "전 Blizzard 툴 엔지니어",
   "lead_after": "가 만들었습니다. 첫 게임은 Unity로 4개월 만에 혼자 만들었고, 지금도 하루 100장 이상 팔립니다. 다음 두 게임은 단 1개월 만에 70% 이상 완성됐습니다.",
@@ -105,5 +107,6 @@
   "offer_p": "평생 이용과 업데이트. 14일 이내 전액 환불, 환불 시 키와 저장소 접근도 함께 종료됩니다.",
   "fine": "결제는 Polar를 통해 이루어지며, 비공개 GitHub 저장소로 제공됩니다.",
   "footer_chart": "차트 출처:",
-  "footer_blizzard": "Blizzard Entertainment와 무관하며 승인받지 않았습니다"
+  "footer_blizzard": "Blizzard Entertainment와 무관하며 승인받지 않았습니다",
+  "regional_note": "{country} 지역 가격"
 }

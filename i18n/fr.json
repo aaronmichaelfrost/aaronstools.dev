@@ -1,13 +1,15 @@
 {
   "_name": "Français",
   "title": "Sigma Labs Pro Tools",
-  "meta_description": "Votre oncle et votre cousin veulent écraser votre jeu Steam ! Sigma Labs Pro Tools : la boîte à outils IA derrière notre lancement à 184 000 $ sur Steam. 99 $ une seule fois, mises à jour à vie.",
+  "meta_description": "Votre oncle et votre cousin veulent écraser votre lancement sur Steam ! Sigma Labs Pro Tools : la boîte à outils 2027 que nous construisons, et qui accélère tout énormément. 99 $ une seule fois, mises à jour à vie.",
   "og_description": "Ancien ingénieur outils chez Blizzard. Fait en solo sous Unity en 4 mois, et il se vend encore à plus de 100 exemplaires par jour.",
   "language": "Langue",
   "nav_buy": "Acheter 99 $",
-  "headline": "Votre oncle et votre cousin veulent écraser votre jeu Steam ! 🥳",
+  "headline": "Votre oncle et votre cousin veulent écraser votre lancement sur Steam ! 🥳",
   "hero_line": "Accueillez-les en les écrasant sans pitié.",
-  "product_line": "<b>Sigma Labs Pro Tools</b> : la boîte à outils IA derrière notre lancement à 184 000 $ sur Steam.",
+  "product_line": "<b>Sigma Labs Pro Tools</b> : la boîte à outils 2027 que nous construisons, et qui accélère tout énormément.",
+  "proof1": "Derrière notre lancement à 184 000 $ sur Steam en octobre",
+  "proof2": "Propulse nos 2 prochains jeux (terminés à plus de 70 %)",
   "lead_before": "Créé par un ",
   "lead_link": "ancien ingénieur outils chez Blizzard",
   "lead_after": ". Notre premier jeu a été fait en solo sous Unity en 4 mois et se vend encore à plus de 100 exemplaires par jour. Les deux suivants sont terminés à plus de 70 % après seulement 1 mois.",
@@ -105,5 +107,6 @@
   "offer_p": "Accès et mises à jour à vie. Remboursement intégral sous 14 jours ; votre clé et l'accès au dépôt prennent fin avec lui.",
   "fine": "Paiement via Polar. Vous le recevez sous forme de dépôt GitHub privé.",
   "footer_chart": "Graphique de",
-  "footer_blizzard": "Sans lien avec Blizzard Entertainment et non approuvé par Blizzard Entertainment"
+  "footer_blizzard": "Sans lien avec Blizzard Entertainment et non approuvé par Blizzard Entertainment",
+  "regional_note": "Prix régional pour {country}"
 }

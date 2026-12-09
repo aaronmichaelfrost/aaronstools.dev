@@ -70,7 +70,11 @@ def main():
     pages_json = json.dumps({code: path for code, _, path, _ in LANGS}, ensure_ascii=False).replace('"', "'")
     hreflang = "\n".join(f'<link rel="alternate" hreflang="{hl}" href="{SITE}{path}">' for _, hl, path, _ in LANGS)
     hreflang += f'\n<link rel="alternate" hreflang="x-default" href="{SITE}/">'
-    css_v, js_v = short_hash("style.css"), short_hash("flood.js")
+    css_v, js_v, field_v = short_hash("style.css"), short_hash("flood.js"), short_hash("field.js")
+    with open(os.path.join(HERE, "pricing.json"), encoding="utf-8") as f:
+        pricing = json.load(f)
+    pricing_json = json.dumps({"base": pricing["base"], "tiers": [{k: t[k] for k in ("price", "countries", "links")} for t in pricing["tiers"]]},
+                              separators=(",", ":"))
     global ICONS
     ICONS = icons()
     gaps = 0
@@ -97,7 +101,7 @@ def main():
             "li_card_right": LI_CARD.format(side=" right"), "li_card_left": LI_CARD.format(side=""),
             "pay_row": PAY.format(label=values["pay_label"]),
             "pay_inline": PAY.format(label=values["pay_label"]).replace('class="pay center"', 'class="pay inline"'),
-            "css_v": css_v, "js_v": js_v,
+            "css_v": css_v, "js_v": js_v, "field_v": field_v, "pricing_json": pricing_json,
         })
         out = page
         for k, v in ICONS.items():

@@ -1,13 +1,15 @@
 {
   "_name": "Português (Brasil)",
   "title": "Sigma Labs Pro Tools",
-  "meta_description": "Seu tio e seu primo estão tentando passar por cima do seu jogo na Steam! Sigma Labs Pro Tools: o kit de desenvolvimento com IA por trás do nosso lançamento de US$ 184 mil na Steam. US$ 99 uma vez, atualizações vitalícias.",
+  "meta_description": "Seu tio e seu primo estão tentando passar por cima do seu lançamento na Steam! Sigma Labs Pro Tools: o kit de 2027 que estamos construindo e que acelera tudo absurdamente. US$ 99 uma vez, atualizações vitalícias.",
   "og_description": "Ex-engenheiro de ferramentas da Blizzard. Feito sozinho em Unity em 4 meses, e ainda vende mais de 100 cópias por dia.",
   "language": "Idioma",
   "nav_buy": "Comprar US$ 99",
-  "headline": "Seu tio e seu primo estão tentando passar por cima do seu jogo na Steam! 🥳",
+  "headline": "Seu tio e seu primo estão tentando passar por cima do seu lançamento na Steam! 🥳",
   "hero_line": "Receba-os passando por cima, sem dó.",
-  "product_line": "<b>Sigma Labs Pro Tools</b>: o kit de desenvolvimento com IA por trás do nosso lançamento de US$ 184 mil na Steam.",
+  "product_line": "<b>Sigma Labs Pro Tools</b>: o kit de 2027 que estamos construindo e que acelera tudo absurdamente.",
+  "proof1": "Por trás do nosso lançamento de US$ 184 mil na Steam em outubro",
+  "proof2": "Movendo nossos próximos 2 jogos (mais de 70% prontos)",
   "lead_before": "Feito por um ",
   "lead_link": "ex-engenheiro de ferramentas da Blizzard",
   "lead_after": ". Nosso primeiro jogo foi feito sozinho em Unity em 4 meses e ainda vende mais de 100 cópias por dia. Os próximos dois já passaram de 70% depois de só 1 mês.",
@@ -105,5 +107,6 @@
   "offer_p": "Acesso e atualizações vitalícias. Reembolso total em até 14 dias; sua chave e o acesso ao repositório terminam junto.",
   "fine": "Pagamento pela Polar. Você recebe como um repositório privado no GitHub.",
   "footer_chart": "Gráfico do",
-  "footer_blizzard": "Sem afiliação ou endosso da Blizzard Entertainment"
+  "footer_blizzard": "Sem afiliação ou endosso da Blizzard Entertainment",
+  "regional_note": "Preço regional para {country}"
 }
