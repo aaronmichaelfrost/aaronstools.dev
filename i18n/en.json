@@ -115,7 +115,7 @@
   "who4": "You trust Claude alone with your sound design and UI, without any assistance",
   "why_h2": "Why you actually need this",
   "why_q": "Can't I just <span class='claude cl-ic' role='img' aria-label='Claude'>{{icon:si-claude}}</span> your toolkit myself?",
-  "why_a": "No. Our toolkit took months of iteration, and it's proven in production.",
+  "why_a": "Probably not. This is 6+ months of work by a professional AAA AI tools dev.<br>But, you can modify it all you want!",
   "why1": "AI can't hear.",
   "why2": "Claude isn't incredibly innovative at using Claude. We are.",
   "why3": "AI can't make creative decisions for you. You still direct the product, without the busywork.",

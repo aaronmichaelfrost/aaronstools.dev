@@ -115,7 +115,7 @@
   "who4": "你放心让 Claude 独自搞定音效设计和 UI，不加任何辅助",
   "why_h2": "为什么你真的需要它",
   "why_q": "我不能自己用 <span class='claude cl-ic' role='img' aria-label='Claude'>{{icon:si-claude}}</span> 做出这套工具包吗？",
-  "why_a": "不能。我们的工具包经过数月迭代，已在实际生产中验证。",
+  "why_a": "多半不行。这是一位专业 3A AI 工具开发者 6 个多月的心血。<br>不过，你可以随意修改它！",
   "why1": "AI 听不见。",
   "why2": "Claude 并不擅长创新地使用 Claude。我们擅长。",
   "why3": "AI 无法替你做创意决策。产品仍由你掌舵，只是没有了杂活。",

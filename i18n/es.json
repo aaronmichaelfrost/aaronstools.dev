@@ -115,7 +115,7 @@
   "who4": "Confías tu diseño de sonido y tu UI solo a Claude, sin ninguna ayuda",
   "why_h2": "Por qué de verdad lo necesitas",
   "why_q": "¿No puedo hacer este kit yo mismo con <span class='claude cl-ic' role='img' aria-label='Claude'>{{icon:si-claude}}</span>?",
-  "why_a": "No. Nuestro kit es fruto de meses de iteración y ya está probado en producción.",
+  "why_a": "Probablemente no. Son más de 6 meses de trabajo de un desarrollador profesional de herramientas de IA para AAA.<br>Pero, ¡puedes modificarlo todo lo que quieras!",
   "why1": "La IA no puede oír.",
   "why2": "Claude no es especialmente innovador usando Claude. Nosotros sí.",
   "why3": "La IA no puede tomar decisiones creativas por ti. Tú sigues dirigiendo el producto, sin el trabajo tedioso.",
