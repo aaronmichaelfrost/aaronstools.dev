@@ -140,3 +140,7 @@ footer { margin-top: 64px; border-top: 1px solid var(--line); padding: 22px 0 40
 .stats { margin: 18px 0 0; font-size: 1.05rem; }
 .stats + .stats { margin-top: 6px; }
 .stats b { color: var(--text); }
+
+.main-list { margin: 14px 0 0; padding-left: 1.2em; font-size: 1.05rem; }
+.main-list li { margin: 10px 0; }
+.note { margin: 14px 0 8px; color: var(--muted); }
