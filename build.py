@@ -97,7 +97,8 @@ def main():
         values = {k: str(v).replace('"', "&quot;") for k, v in strings.items()}
         values.update({
             "html_lang": hl, "code": code, "path": path, "hreflang": hreflang, "pages_json": pages_json,
-            "lang_options": "".join(f'<option value="{c}"{" selected" if c == code else ""}>{n}</option>' for c, _, _, n in LANGS),
+            "lang_links": "".join(f'<a href="{p}" data-lang="{c}" role="menuitem" lang="{h}"{" class='on'" if c == code else ""}>{n}</a>' for c, h, p, n in LANGS),
+            "lang_name": name,
             "li_card_right": LI_CARD.format(side=" right"), "li_card_left": LI_CARD.format(side=""),
             "pay_row": PAY.format(label=values["pay_label"]),
             "pay_inline": PAY.format(label=values["pay_label"]).replace('class="pay center"', 'class="pay inline"'),
