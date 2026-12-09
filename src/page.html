@@ -13,14 +13,14 @@
 <meta property="og:title" content="{{headline}}">
 <meta property="og:description" content="{{og_description}}">
 <meta property="og:site_name" content="Sigma Labs Pro Tools">
-<meta property="og:image" content="https://aaronstools.dev/img/og-tools.png?v=4">
+<meta property="og:image" content="https://aaronstools.dev/img/og-tools.png?v=5">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="{{og_alt}}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{headline}}">
 <meta name="twitter:description" content="{{og_description}}">
-<meta name="twitter:image" content="https://aaronstools.dev/img/og-tools.png?v=4">
+<meta name="twitter:image" content="https://aaronstools.dev/img/og-tools.png?v=5">
 <meta name="theme-color" content="#09090b">
 <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
 <script>
@@ -91,8 +91,7 @@
   <div class="wrap">
     <h2>{{get_h2}}</h2>
     <p class="prod-sub">{{get_sub}}</p>
-    <p class="prod-facts"><span>{{get_f1}}</span><span>{{get_f2}}</span><span>{{get_f3}}</span></p>
-    <figure class="pick-demo"><div class="pv shot-pv"><img src="/img/f4-fixed.webp" width="1273" height="458" alt="{{f4_alt}}"></div><figcaption>{{t1_p}}</figcaption></figure>
+    <figure class="pick-demo"><div class="pv shot-pv demo"><div class="demo-pic"><img src="/img/f4-barn.webp" width="1400" height="595" alt="{{f4_alt}}"><span class="demo-note" lang="en">&ldquo;this is a bit too strong in the barn&rdquo;</span><span class="demo-fixed">{{icon:lu-check}}{{f4_fixed}}</span></div></div><figcaption>{{t1_p}}</figcaption></figure>
     <div class="pick">
       <div class="pk-col">
         <button class="pk" type="button" aria-expanded="false" aria-controls="pp1"><span class="pi">{{icon:lu-bot}}</span><span>{{get1_h}}</span></button>
@@ -100,9 +99,9 @@
         <button class="pk grp on" type="button" aria-expanded="false"><span class="pi">{{icon:lu-wrench}}</span><span>{{get2_h}}</span><span class="chev">{{icon:lu-chevron-down}}</span></button>
         <div class="subs"><div class="subs-in">
           <button class="pk sub" type="button" aria-expanded="false" aria-controls="pp2" style="--i: 0"><span class="pi">{{icon:lu-bug}}</span><span>{{t1_h}}</span></button>
-          <div class="pp on" id="pp2"><div class="pv shot-pv"><img src="/img/f4-fixed.webp" width="1273" height="458" alt="{{f4_alt}}" loading="lazy"><div class="pt"><h3>{{t1_h}}</h3><p>{{t1_p}}</p></div></div></div>
+          <div class="pp on" id="pp2"><div class="pv shot-pv demo"><div class="demo-pic"><img src="/img/f4-barn.webp" width="1400" height="595" alt="{{f4_alt}}"><span class="demo-note" lang="en">&ldquo;this is a bit too strong in the barn&rdquo;</span><span class="demo-fixed">{{icon:lu-check}}{{f4_fixed}}</span></div><div class="pt"><h3>{{t1_h}}</h3><p>{{t1_p}}</p></div></div></div>
           <button class="pk sub" type="button" aria-expanded="false" aria-controls="pp3" style="--i: 1"><span class="pi">{{icon:lu-audio-waveform}}</span><span>{{sf_h}}</span></button>
-          <div class="pp" id="pp3"><div class="pv shot-pv"><img src="/img/sound-finder.webp" width="1316" height="904" alt="{{sf_alt}}" loading="lazy"><div class="pt"><h3>{{sf_h}}</h3><p>{{sf_p}}</p><p class="pn">{{need4}}</p></div></div></div>
+          <div class="pp" id="pp3"><div class="pv shot-pv"><img src="/img/sound-top3.webp" width="1648" height="548" alt="{{sf_alt}}" loading="lazy"><div class="pt"><h3>{{sf_h}}</h3><p>{{sf_p}}</p><p class="pn">{{need4}}</p></div></div></div>
           <button class="pk sub" type="button" aria-expanded="false" aria-controls="pp4" style="--i: 2"><span class="pi">{{icon:lu-clapperboard}}</span><span>{{t3_h}}</span></button>
           <div class="pp" id="pp4"><div class="pv tx-pv"><span class="tx-ic">{{icon:lu-clapperboard}}</span><h3>{{t3_h}}</h3><p>{{t3_p}}</p></div></div>
           <button class="pk sub" type="button" aria-expanded="false" aria-controls="pp5" style="--i: 3"><span class="pi">{{icon:lu-list-checks}}</span><span>{{t4_h}}</span></button>
@@ -235,7 +234,7 @@
       <div class="offer-prod"><span class="prod-ic big">{{icon:lu-sigma-flask}}</span><b>{{product_brand}}<span class="dash"> - </span><span class="tier">{{product_tier}}</span></b></div>
       <div class="price"><span class="price-num">$99</span><small>{{once}}</small></div>
       <a class="buy-btn" href="https://buy.polar.sh/polar_cl_3QCJ0bcfAxyvWofvG1XuPGyaEI0o0SRxFnaBB1ROa24">{{buy}}</a>
-      <p>{{offer_p}}</p>
+      <p class="offer-facts"><span>{{get_f1}}</span><span>{{get_f2}}</span><span>{{offer_p}}</span></p>
       {{pay_row}}
       <div class="offer-info">
       <ol class="flow">
