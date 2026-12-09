@@ -109,7 +109,7 @@ footer { margin-top: 64px; border-top: 1px solid var(--line); padding: 22px 0 40
 }
 .buy-btn:hover { opacity: 0.9; }
 
-.pair { display: grid; grid-template-columns: 1.7fr 1fr; gap: 16px; align-items: start; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; }
 .pair figure { margin-top: 28px; }
 @media (max-width: 560px) { .pair { grid-template-columns: 1fr; gap: 0; } }
 
