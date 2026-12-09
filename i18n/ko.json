@@ -1,7 +1,7 @@
 {
   "_name": "한국어",
   "title": "Sigma Labs Pro Tools: Unity 게임 출시를 위한 AI 툴킷",
-  "meta_description": "삼촌도 사촌도 Steam에 옵니다. 매출 18만 4천 달러 출시를 만든 Claude Code 에이전트 파이프라인과 Unity용 제작 툴 10종. $99 1회 결제, 평생 이용.",
+  "meta_description": "삼촌도 사촌도 Steam에 옵니다. 매출 18만 4천 달러 출시를 만든 Claude 에이전트 파이프라인과 Unity용 제작 툴 10종. $99 1회 결제, 평생 이용.",
   "og_description": "그들의 양산형 게임을 공허 속으로 모깅해버릴 툴이 여기 있습니다. 18만 4천 달러 출시와 개발 중인 게임 2개를 움직이는 모든 비법. $99 1회 결제.",
   "language": "언어",
   "nav_buy": "$99 소장",
@@ -101,7 +101,7 @@
   "t10_p": "하나의 프로젝트를 작업하는 모든 컴퓨터에서 맞춰 둡니다.",
   "need_h2": "필요한 것",
   "need1": "Unity 프로젝트",
-  "need2": "Claude Code",
+  "need2": "Claude (any IDE / CLI)",
   "need3": "Windows 10 또는 11",
   "need4": "무료 Freesound, Envato 계정이 필요합니다.",
   "need5": "OpenAI API 키가 필요합니다.",

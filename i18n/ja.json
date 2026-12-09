@@ -1,7 +1,7 @@
 {
   "_name": "日本語",
   "title": "Sigma Labs Pro Tools：Unity ゲームを出すための AI ツールキット",
-  "meta_description": "おじさんもいとこも、Steam にやって来ます。18.4 万ドルのローンチを支えた Claude Code エージェントの仕組みと、Unity 向けの制作ツール 10 本。$99 の買い切り、永久アクセス。",
+  "meta_description": "おじさんもいとこも、Steam にやって来ます。18.4 万ドルのローンチを支えた Claude エージェントの仕組みと、Unity 向けの制作ツール 10 本。$99 の買い切り、永久アクセス。",
   "og_description": "彼らの粗製乱造を虚無の彼方までmogるツールが、ここにあります。18.4 万ドルのローンチと開発中の 2 本を支える秘訣のすべて。$99 の買い切り。",
   "language": "言語",
   "nav_buy": "$99 で入手",
@@ -101,7 +101,7 @@
   "t10_p": "ひとつのプロジェクトを、作業するすべてのマシンでそろえておけます。",
   "need_h2": "必要なもの",
   "need1": "Unity プロジェクト",
-  "need2": "Claude Code",
+  "need2": "Claude (any IDE / CLI)",
   "need3": "Windows 10 または 11",
   "need4": "無料の Freesound と Envato のアカウントが必要です。",
   "need5": "OpenAI API キーが必要です。",

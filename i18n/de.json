@@ -1,7 +1,7 @@
 {
   "_name": "Deutsch",
   "title": "Sigma Labs Pro Tools: KI-Toolkit für Unity-Spiele",
-  "meta_description": "Dein Onkel und dein Cousin kommen auf Steam. Unsere Claude-Code-Agent-Pipeline und 10 Produktionstools für Unity, hinter einem 184.000-$-Launch. Einmalig 99 $, lebenslanger Zugang.",
+  "meta_description": "Dein Onkel und dein Cousin kommen auf Steam. Unsere Claude-Agent-Pipeline und 10 Produktionstools für Unity, hinter einem 184.000-$-Launch. Einmalig 99 $, lebenslanger Zugang.",
   "og_description": "Wir haben Tools, die ihren Slop ins Nichts moggen. Die ganze Geheimzutat hinter unserem 184.000-$-Launch und 2 kommenden Spielen. Einmalig 99 $.",
   "language": "Sprache",
   "nav_buy": "Deins für 99 $",
@@ -101,7 +101,7 @@
   "t10_p": "Ein Projekt, auf jedem Rechner, an dem du arbeitest, auf demselben Stand.",
   "need_h2": "Was du brauchst",
   "need1": "Ein Unity-Projekt",
-  "need2": "Claude Code",
+  "need2": "Claude (any IDE / CLI)",
   "need3": "Windows 10 oder 11",
   "need4": "Braucht kostenlose Freesound- und Envato-Konten.",
   "need5": "Braucht einen OpenAI-API-Key.",

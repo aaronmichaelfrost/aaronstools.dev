@@ -1,7 +1,7 @@
 {
   "_name": "Français",
   "title": "Sigma Labs Pro Tools : la boîte à outils IA pour sortir des jeux Unity",
-  "meta_description": "Votre oncle et votre cousin débarquent sur Steam. Notre pipeline d'agents Claude Code et 10 outils de production pour Unity, derrière un lancement à 184 000 $. 99 $ une fois, accès à vie.",
+  "meta_description": "Votre oncle et votre cousin débarquent sur Steam. Notre pipeline d'agents Claude et 10 outils de production pour Unity, derrière un lancement à 184 000 $. 99 $ une fois, accès à vie.",
   "og_description": "Nous avons des outils pour mogger leur slop jusqu'au néant. Toute la recette derrière notre lancement à 184 000 $ et 2 jeux à venir. 99 $ une fois.",
   "language": "Langue",
   "nav_buy": "À vous pour 99 $",
@@ -101,7 +101,7 @@
   "t10_p": "Un même projet à jour sur toutes les machines où vous travaillez.",
   "need_h2": "Ce qu'il vous faut",
   "need1": "Un projet Unity",
-  "need2": "Claude Code",
+  "need2": "Claude (any IDE / CLI)",
   "need3": "Windows 10 ou 11",
   "need4": "Nécessite des comptes Freesound et Envato gratuits.",
   "need5": "Nécessite une clé API OpenAI.",

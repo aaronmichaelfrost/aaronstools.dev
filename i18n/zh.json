@@ -1,7 +1,7 @@
 {
   "_name": "简体中文",
   "title": "Sigma Labs Pro Tools：用 AI 发布 Unity 游戏的工具包",
-  "meta_description": "你的叔叔和表哥都要来 Steam 了。我们的 Claude Code 智能体流程和 10 款 Unity 生产工具，支撑了 18.4 万美元的首发。$99 一次买断，终身使用。",
+  "meta_description": "你的叔叔和表哥都要来 Steam 了。我们的 Claude 智能体流程和 10 款 Unity 生产工具，支撑了 18.4 万美元的首发。$99 一次买断，终身使用。",
   "og_description": "我们有工具，把他们的粗制滥造 mog 进虚空。驱动我们 18.4 万美元首发和 2 款新作的全部秘方。$99 一次买断。",
   "language": "语言",
   "nav_buy": "$99 拥有",
@@ -101,7 +101,7 @@
   "t10_p": "让同一个项目在你所有的电脑上保持同步。",
   "need_h2": "你需要",
   "need1": "一个 Unity 项目",
-  "need2": "Claude Code",
+  "need2": "Claude (any IDE / CLI)",
   "need3": "Windows 10 或 11",
   "need4": "需要免费的 Freesound 和 Envato 账号。",
   "need5": "需要 OpenAI API 密钥。",

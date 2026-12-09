@@ -1,7 +1,7 @@
 {
   "_name": "English",
   "title": "Sigma Labs Pro Tools: AI toolkit for shipping Unity games",
-  "meta_description": "Your uncle and cousin are coming to Steam. Our Claude Code agent pipeline and 10 production tools for Unity, behind a $184k launch. $99 once, lifetime access.",
+  "meta_description": "Your uncle and cousin are coming to Steam. Our Claude agent pipeline and 10 production tools for Unity, behind a $184k launch. $99 once, lifetime access.",
   "og_description": "We have tools to mog their slop into the void. All the sauce powering our $184k Oct 2026 launch and 2 upcoming games. $99 once.",
   "language": "Language",
   "nav_buy": "Own it · $99",
@@ -101,7 +101,7 @@
   "t10_p": "One project kept in step across every machine you work on.",
   "need_h2": "What you need",
   "need1": "A Unity project",
-  "need2": "Claude Code",
+  "need2": "Claude (any IDE / CLI)",
   "need3": "Windows 10 or 11",
   "need4": "Needs free Freesound and Envato accounts.",
   "need5": "Needs an OpenAI API key.",
