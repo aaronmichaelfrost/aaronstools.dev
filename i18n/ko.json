@@ -1,11 +1,11 @@
 {
   "_name": "한국어",
   "title": "Sigma Labs Pro Tools: Unity 게임 출시를 위한 AI 툴킷",
-  "meta_description": "삼촌도 사촌도 Steam에 쏟아져 들어오고 있습니다. 매출 18만 4천 달러 출시를 만든 Claude 에이전트 파이프라인과 Unity용 제작 툴 10종. $99 1회 결제, 평생 이용.",
+  "meta_description": "삼촌도 사촌도 Steam을 레이드하고 있습니다. 매출 18만 4천 달러 출시를 만든 Claude 에이전트 파이프라인과 Unity용 제작 툴 10종. $99 1회 결제, 평생 이용.",
   "og_description": "그들의 양산형 게임을 공허 속으로 모깅해버릴 툴이 여기 있습니다. 매출 18만 4천 달러의 2026년 10월 출시와 개발 중인 타이틀 2개를 만든 최첨단 툴. $99 1회 결제.",
   "language": "언어",
   "nav_buy": "$99 소장",
-  "headline": "삼촌도 사촌도 Steam에 쏟아져 들어오고 있습니다! 🥳",
+  "headline": "삼촌도 사촌도 Steam을 레이드하고 있습니다! 🥳",
   "hero_line": "그들의 양산형 게임을 공허 속으로 <span class='hl'>모깅</span>해버릴 툴이 여기 있습니다.",
   "product_name": "Sigma Labs Pro Tools - 평생 이용권",
   "product_line": "매출 18만 4천 달러의 2026년 10월 출시와 개발 중인 타이틀 2개를 만든 최첨단 툴.",
@@ -23,7 +23,7 @@
   "chart_normal": "평소의 약 3배",
   "works_with": "지원",
   "f4_alt": "게임 속 헛간. 햇살에 빨간 동그라미가 그려져 있고, 플레이어의 메모와 '에이전트가 40분 만에 수정' 태그가 붙어 있음",
-  "f4_fixed": "에이전트가 40분 만에 수정",
+  "f4_fixed": "이번 플레이에서 나온 문제 36개 수정",
   "proof_h2": "우리 툴킷이 첫 게임에서 거둔 성과",
   "stat_gross": "10월 1일 출시 이후 Steam 총매출",
   "stat_daily_label": "지금도 하루 157장 판매 (최근 30일)",
@@ -124,5 +124,11 @@
   "offer_p": "14일 이내 전액 환불.",
   "footer_chart": "차트 출처:",
   "footer_blizzard": "Blizzard Entertainment와 무관하며 승인받지 않았습니다",
-  "og_alt": "New Steam games per month: a flat line that spikes to 5,584 in November 2026, between two silhouettes with black bars over their eyes"
+  "og_alt": "New Steam games per month: a flat line that spikes to 5,584 in November 2026, between two silhouettes with black bars over their eyes",
+  "mog_uncle": "삼촌",
+  "mog_cousin": "사촌",
+  "sf_done": "사운드 634개 디자인, 적용, 라이선스 완료",
+  "t4_done": "답변한 질문 1,472개",
+  "t5_done": "리뷰한 페이지 1,209개",
+  "t10_done": "머신 6대 동기화 중"
 }

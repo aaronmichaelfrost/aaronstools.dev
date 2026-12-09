@@ -1,11 +1,11 @@
 {
   "_name": "日本語",
   "title": "Sigma Labs Pro Tools：Unity ゲームを出すための AI ツールキット",
-  "meta_description": "おじさんもいとこも、Steam に押し寄せています。18.4 万ドルのローンチを支えた Claude エージェントの仕組みと、Unity 向けの制作ツール 10 本。$99 の買い切り、永久アクセス。",
+  "meta_description": "おじさんもいとこも、Steam にレイドを仕掛けています。18.4 万ドルのローンチを支えた Claude エージェントの仕組みと、Unity 向けの制作ツール 10 本。$99 の買い切り、永久アクセス。",
   "og_description": "彼らの粗製乱造を虚無の彼方までmogるツールが、ここにあります。18.4 万ドルを売り上げた 2026 年 10 月のローンチと、開発中の 2 タイトルを支える最先端ツール。$99 の買い切り。",
   "language": "言語",
   "nav_buy": "$99 で入手",
-  "headline": "おじさんもいとこも、Steam に押し寄せています！🥳",
+  "headline": "おじさんもいとこも、Steam にレイドを仕掛けています！🥳",
   "hero_line": "彼らの粗製乱造を虚無の彼方まで<span class='hl'>mogる</span>ツールが、ここにあります。",
   "product_name": "Sigma Labs Pro Tools - 永久アクセス",
   "product_line": "18.4 万ドルを売り上げた 2026 年 10 月のローンチと、開発中の 2 タイトルを支える最先端ツール。",
@@ -23,7 +23,7 @@
   "chart_normal": "通常の月のおよそ 3 倍",
   "works_with": "対応",
   "f4_alt": "ゲーム内の納屋。日差しが赤丸で囲まれ、プレイヤーのメモと「エージェントが 40 分で修正」のタグが付いている",
-  "f4_fixed": "エージェントが 40 分で修正",
+  "f4_fixed": "このプレイで報告した 36 件を修正",
   "proof_h2": "私たちのツールキットが最初のゲームにもたらしたもの",
   "stat_gross": "10 月 1 日の発売以来の Steam 総売上",
   "stat_daily_label": "今も 1 日 157 本売れています（直近 30 日）",
@@ -124,5 +124,11 @@
   "offer_p": "14 日以内なら全額返金。",
   "footer_chart": "グラフ出典：",
   "footer_blizzard": "Blizzard Entertainment とは無関係で、同社の承認を受けたものではありません",
-  "og_alt": "New Steam games per month: a flat line that spikes to 5,584 in November 2026, between two silhouettes with black bars over their eyes"
+  "og_alt": "New Steam games per month: a flat line that spikes to 5,584 in November 2026, between two silhouettes with black bars over their eyes",
+  "mog_uncle": "おじ",
+  "mog_cousin": "いとこ",
+  "sf_done": "634 個の効果音をデザイン、組み込み、ライセンス取得",
+  "t4_done": "回答済みの質問 1,472 件",
+  "t5_done": "レビュー済みのページ 1,209 件",
+  "t10_done": "6 台のマシンが同期中"
 }

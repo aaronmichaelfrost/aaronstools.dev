@@ -1,11 +1,11 @@
 {
   "_name": "Português (Brasil)",
   "title": "Sigma Labs Pro Tools: kit de IA para lançar jogos Unity",
-  "meta_description": "Seu tio e seu primo estão inundando a Steam. Nosso pipeline de agentes do Claude e 10 ferramentas de produção para Unity, por trás de um lançamento de US$ 184 mil. US$ 99 uma vez, acesso vitalício.",
+  "meta_description": "Seu tio e seu primo estão raidando a Steam. Nosso pipeline de agentes do Claude e 10 ferramentas de produção para Unity, por trás de um lançamento de US$ 184 mil. US$ 99 uma vez, acesso vitalício.",
   "og_description": "Temos ferramentas para mogar o slop deles até o vazio. Ferramentas de ponta por trás do nosso lançamento de outubro de 2026 (US$ 184.000) e de 2 títulos a caminho. US$ 99 uma vez.",
   "language": "Idioma",
   "nav_buy": "Seu por US$ 99",
-  "headline": "Seu tio e seu primo estão inundando a Steam! 🥳",
+  "headline": "Seu tio e seu primo estão raidando a Steam! 🥳",
   "hero_line": "Temos ferramentas para <span class='hl'>mogar</span> o slop deles até o vazio.",
   "product_name": "Sigma Labs Pro Tools - Acesso vitalício",
   "product_line": "Ferramentas de ponta por trás do nosso lançamento de outubro de 2026 (US$ 184.000) e de 2 títulos a caminho.",
@@ -23,7 +23,7 @@
   "chart_normal": "Cerca de 3x um mês normal",
   "works_with": "Para",
   "f4_alt": "Um celeiro do jogo com os raios de sol circulados em vermelho, a nota do jogador e uma etiqueta: corrigido por um agente em 40 minutos",
-  "f4_fixed": "Corrigido por um agente em 40 min",
+  "f4_fixed": "36 problemas corrigidos nesta partida",
   "proof_h2": "O que nosso kit fez pelo nosso primeiro jogo",
   "stat_gross": "brutos na Steam desde 1º de outubro",
   "stat_daily_label": "Ainda vende 157 cópias por dia (últimos 30 dias)",
@@ -124,5 +124,11 @@
   "offer_p": "Reembolso total em 14 dias.",
   "footer_chart": "Gráfico do",
   "footer_blizzard": "Sem afiliação ou endosso da Blizzard Entertainment",
-  "og_alt": "New Steam games per month: a flat line that spikes to 5,584 in November 2026, between two silhouettes with black bars over their eyes"
+  "og_alt": "New Steam games per month: a flat line that spikes to 5,584 in November 2026, between two silhouettes with black bars over their eyes",
+  "mog_uncle": "tio",
+  "mog_cousin": "primo",
+  "sf_done": "634 sons desenhados, integrados e licenciados",
+  "t4_done": "1.472 perguntas respondidas",
+  "t5_done": "1.209 páginas revisadas",
+  "t10_done": "6 máquinas sincronizadas"
 }

@@ -1,11 +1,11 @@
 {
   "_name": "简体中文",
   "title": "Sigma Labs Pro Tools：用 AI 发布 Unity 游戏的工具包",
-  "meta_description": "你的叔叔和表哥正在淹没 Steam。我们的 Claude 智能体流程和 10 款 Unity 生产工具，支撑了 18.4 万美元的首发。$99 一次买断，终身使用。",
+  "meta_description": "你的叔叔和表哥正在突袭 Steam。我们的 Claude 智能体流程和 10 款 Unity 生产工具，支撑了 18.4 万美元的首发。$99 一次买断，终身使用。",
   "og_description": "我们有工具，把他们的粗制滥造 mog 进虚空。支撑我们 2026 年 10 月 18.4 万美元首发和 2 款新作的前沿工具。$99 一次买断。",
   "language": "语言",
   "nav_buy": "$99 拥有",
-  "headline": "你的叔叔和表哥正在淹没 Steam！🥳",
+  "headline": "你的叔叔和表哥正在突袭 Steam！🥳",
   "hero_line": "我们有工具，把他们的粗制滥造 <span class='hl'>mog</span> 进虚空。",
   "product_name": "Sigma Labs Pro Tools - 终身使用权",
   "product_line": "支撑我们 2026 年 10 月 18.4 万美元首发和 2 款新作的前沿工具。",
@@ -23,7 +23,7 @@
   "chart_normal": "约为平常月份的 3 倍",
   "works_with": "适用于",
   "f4_alt": "游戏里的谷仓，阳光被红圈标出，附上玩家的备注，并标注：智能体 40 分钟修复",
-  "f4_fixed": "智能体 40 分钟修复",
+  "f4_fixed": "这次试玩的 36 个问题已修复",
   "proof_h2": "我们的工具包为我们的第一款游戏带来了什么",
   "stat_gross": "10 月 1 日上线至今的 Steam 总收入",
   "stat_daily_label": "近 30 天仍每天卖出 157 份",
@@ -124,5 +124,11 @@
   "offer_p": "14 天内全额退款。",
   "footer_chart": "图表来自",
   "footer_blizzard": "与 Blizzard Entertainment 无关，也未获其认可",
-  "og_alt": "New Steam games per month: a flat line that spikes to 5,584 in November 2026, between two silhouettes with black bars over their eyes"
+  "og_alt": "New Steam games per month: a flat line that spikes to 5,584 in November 2026, between two silhouettes with black bars over their eyes",
+  "mog_uncle": "叔叔",
+  "mog_cousin": "表哥",
+  "sf_done": "634 个音效已设计、接入并取得授权",
+  "t4_done": "已回答 1,472 个问题",
+  "t5_done": "已审阅 1,209 个页面",
+  "t10_done": "6 台机器保持同步"
 }
