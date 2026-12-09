@@ -41,7 +41,7 @@
 <body>
 <canvas class="field" aria-hidden="true"></canvas>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="lg" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.006 0.009" numOctaves="2" seed="7" result="n"/><feGaussianBlur in="n" stdDeviation="3" result="s"/><feDisplacementMap in="SourceGraphic" in2="s" scale="26" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="mog-g" x1="0" y1="0" x2="0" y2="260" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#34343c"/><stop offset="0.55" stop-color="#1d1d22"/><stop offset="1" stop-color="#09090b"/></linearGradient><symbol id="mog-a" viewBox="0 0 240 260"><g fill="url(#mog-g)"><path d="M8 260C8 196 52 176 92 166L92 136L148 136L148 166C188 176 232 196 232 260Z"/><path d="M70 82C70 42 92 24 120 24C148 24 170 42 170 82C170 120 150 148 120 148C90 148 70 120 70 82Z"/><path d="M62 64C64 34 92 14 122 14C152 14 174 30 178 54L200 61C203 68 198 72 191 72L66 72C61 72 60 68 62 64Z"/></g><rect x="54" y="78" width="132" height="25" rx="2" fill="#000"/></symbol><symbol id="mog-b" viewBox="0 0 240 260"><g fill="url(#mog-g)"><path d="M22 260C22 206 60 186 96 176L98 146L142 146L144 176C180 186 218 206 218 260Z"/><path d="M74 178C82 150 158 150 166 178Z"/><path d="M76 90C76 54 94 36 120 36C146 36 164 54 164 90C164 124 146 150 120 150C94 150 76 124 76 90Z"/><path d="M70 78C62 42 94 18 124 24C136 14 152 20 154 30C174 36 178 62 170 80C162 62 148 54 128 56C108 52 86 60 70 78Z"/></g><rect x="58" y="84" width="124" height="23" rx="2" fill="#000"/></symbol></defs></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="mog-g" x1="0" y1="0" x2="0" y2="260" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#34343c"/><stop offset="0.55" stop-color="#1d1d22"/><stop offset="1" stop-color="#09090b"/></linearGradient></defs></svg>
 <span class="live-tag" aria-hidden="true" hidden><i></i></span>
 <div class="led-cap" hidden><span>{{chart_caption}}</span><span class="sep" aria-hidden="true"></span><a href="https://steamdb.info/stats/releases/">{{icon:si-steam}}SteamDB</a><span class="sep" aria-hidden="true"></span><b class="vs"></b></div>
 
@@ -78,13 +78,15 @@
   <div class="wrap">
     <div class="works"><span class="works-label">{{works_with}}</span><span class="bi claude" title="Claude Code" role="img" aria-label="Claude Code">{{icon:si-claude}}</span><span class="bi" title="Unity" role="img" aria-label="Unity">{{icon:si-unity}}</span><span class="bi" title="Steam" role="img" aria-label="Steam">{{icon:si-steam}}</span><span class="bi" title="Google Antigravity" role="img" aria-label="Google Antigravity">{{icon:si-google}}</span><span class="bi" title="OpenAI" role="img" aria-label="OpenAI">{{icon:si-openai}}</span></div>
   </div>
-  <div class="mogs" aria-hidden="true"><svg class="mog a" viewBox="0 0 240 260"><use href="#mog-a"/></svg><svg class="mog b" viewBox="0 0 240 260"><use href="#mog-b"/></svg></div>
+  <div class="mogs" aria-hidden="true"><svg class="mog a" viewBox="0 0 240 260"><g fill="url(#mog-g)"><path d="M8 260C8 196 52 176 92 166L92 136L148 136L148 166C188 176 232 196 232 260Z"/><path d="M70 82C70 42 92 24 120 24C148 24 170 42 170 82C170 120 150 148 120 148C90 148 70 120 70 82Z"/><path d="M62 64C64 34 92 14 122 14C152 14 174 30 178 54L200 61C203 68 198 72 191 72L66 72C61 72 60 68 62 64Z"/></g><rect class="mog-bar" x="54" y="78" width="132" height="25" rx="2"/></svg><svg class="mog b" viewBox="0 0 240 260"><g fill="url(#mog-g)"><path d="M22 260C22 206 60 186 96 176L98 146L142 146L144 176C180 186 218 206 218 260Z"/><path d="M74 178C82 150 158 150 166 178Z"/><path d="M76 90C76 54 94 36 120 36C146 36 164 54 164 90C164 124 146 150 120 150C94 150 76 124 76 90Z"/><path d="M70 78C62 42 94 18 124 24C136 14 152 20 154 30C174 36 178 62 170 80C162 62 148 54 128 56C108 52 86 60 70 78Z"/></g><rect class="mog-bar" x="58" y="84" width="124" height="23" rx="2"/></svg></div>
 </div>
 
 <section>
   <div class="wrap">
     <h2>{{get_h2}}</h2>
-    <div class="prod-head"><span class="prod-ic big">{{icon:lu-sigma-flask}}</span><div><b>{{product_name}}</b><span>{{get_sub}}</span></div></div>
+    <div class="prod-head"><span class="prod-ic big">{{icon:lu-sigma-flask}}</span><b>{{product_name}}</b></div>
+    <p class="prod-sub">{{get_sub}}</p>
+    <p class="prod-facts"><span>{{get_f1}}</span><span>{{get_f2}}</span><span>{{get_f3}}</span></p>
     <figure class="pick-demo"><div class="pv shot-pv"><img src="/img/f4-fixed.webp" width="1273" height="458" alt="{{f4_alt}}"></div><figcaption>{{t1_p}}</figcaption></figure>
     <div class="pick">
       <div class="pk-col">
@@ -218,7 +220,7 @@
 
 <section class="reveal">
   <div class="wrap offer-wrap">
-    <div class="mogs end" aria-hidden="true"><svg class="mog a" viewBox="0 0 240 260"><use href="#mog-a"/></svg><svg class="mog b" viewBox="0 0 240 260"><use href="#mog-b"/></svg></div>
+    <div class="mogs end" aria-hidden="true"><svg class="mog a" viewBox="0 0 240 260"><g fill="url(#mog-g)"><path d="M8 260C8 196 52 176 92 166L92 136L148 136L148 166C188 176 232 196 232 260Z"/><path d="M70 82C70 42 92 24 120 24C148 24 170 42 170 82C170 120 150 148 120 148C90 148 70 120 70 82Z"/><path d="M62 64C64 34 92 14 122 14C152 14 174 30 178 54L200 61C203 68 198 72 191 72L66 72C61 72 60 68 62 64Z"/></g><rect class="mog-bar" x="54" y="78" width="132" height="25" rx="2"/></svg><svg class="mog b" viewBox="0 0 240 260"><g fill="url(#mog-g)"><path d="M22 260C22 206 60 186 96 176L98 146L142 146L144 176C180 186 218 206 218 260Z"/><path d="M74 178C82 150 158 150 166 178Z"/><path d="M76 90C76 54 94 36 120 36C146 36 164 54 164 90C164 124 146 150 120 150C94 150 76 124 76 90Z"/><path d="M70 78C62 42 94 18 124 24C136 14 152 20 154 30C174 36 178 62 170 80C162 62 148 54 128 56C108 52 86 60 70 78Z"/></g><rect class="mog-bar" x="58" y="84" width="124" height="23" rx="2"/></svg></div>
     <div class="offer">
       <div class="offer-prod"><span class="prod-ic big">{{icon:lu-sigma-flask}}</span><b>{{product_name}}</b></div>
       <div class="price"><span class="price-num">$99</span><small>{{once}}</small></div>
@@ -409,25 +411,79 @@
 
 <script>
 (function () {
-  // The uncle and the cousin: they rise as their part of the page comes up the screen, then drift a little slower than it
-  var sets = [].slice.call(document.querySelectorAll(".mogs"));
+  // The uncle and the cousin come up only once the line about them has been read: the line sits on screen for a beat, the
+  // word "mog" is highlighted, the two rise, and the black bars land on their eyes. At the bottom they rise over the price
+  // card a beat after it comes into view. After that they drift a little slower than the page.
+  var hero = document.querySelector(".hero > .mogs"), end = document.querySelector(".mogs.end");
+  var line = document.querySelector(".hero-line"), hl = line && line.querySelector(".hl"), card = document.querySelector(".offer");
+  var sets = [hero, end].filter(Boolean);
   if (!sets.length) return;
-  var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches, raf = 0;
-  function place() {
+  var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function up(m) {
+    if (!m || m.classList.contains("up")) return;
+    m.classList.add("up");
+    setTimeout(function () { m.classList.add("set"); }, 1700);  // risen: from here only the drift moves them
+  }
+  if (still || !("IntersectionObserver" in window)) {
+    sets.forEach(function (m) { m.classList.add("up", "set"); });
+    if (hl) hl.classList.add("on");
+    return;
+  }
+  function when(el, share, wait, go) {  // go() once el has stayed in view for `wait` ms
+    var t = 0, done = false;
+    new IntersectionObserver(function (es) {
+      if (done) return;
+      if (es[0].isIntersecting) { if (!t) t = setTimeout(function () { done = true; go(); }, wait()); }
+      else { clearTimeout(t); t = 0; }
+    }, { threshold: share }).observe(el);
+  }
+  if (hero && line) when(line, 0.9, function () { return performance.now() < 2600 ? 2600 : 1300; }, function () {  // at load the chart draws first
+    if (hl) hl.classList.add("on");
+    setTimeout(function () { up(hero); }, 450);
+  });
+  if (end && card) when(card, 0.3, function () { return 700; }, function () { up(end); });
+  var raf = 0;
+  function drift() {
     raf = 0;
     var vh = window.innerHeight;
     sets.forEach(function (m) {
       var r = m.getBoundingClientRect();
       if (r.bottom < -200 || r.top > vh + 200) return;
-      var p = still ? 1 : Math.max(0, Math.min(1, (vh - r.top) / (vh * 0.7)));
-      m.style.setProperty("--p", p.toFixed(3));
-      m.style.setProperty("--y", (still ? 0 : (r.top - vh * 0.35) * 0.07).toFixed(1) + "px");
+      m.style.setProperty("--y", ((r.top - vh * 0.35) * 0.07).toFixed(1) + "px");
     });
   }
-  function ask() { if (!raf) raf = requestAnimationFrame(place); }
+  window.addEventListener("scroll", function () { if (!raf) raf = requestAnimationFrame(drift); }, { passive: true });
+  drift();
+})();
+</script>
+
+<script>
+(function () {
+  // Colour follows attention: of the stat sets, the one on screen nearest the middle (or under the pointer) is live. Its
+  // card in focus shows its picture in colour; every other picture stays white.
+  var sets = [].slice.call(document.querySelectorAll(".stats"));
+  if (!sets.length) return;
+  var hover = null, raf = 0;
+  function pick() {
+    raf = 0;
+    var vh = window.innerHeight, best = null, bd = 1e9;
+    sets.forEach(function (s) {
+      var r = s.getBoundingClientRect();
+      if (r.bottom < 0 || r.top > vh) return;
+      var d = Math.abs((r.top + r.bottom) / 2 - vh / 2);
+      if (d < bd) { bd = d; best = s; }
+    });
+    if (hover) best = hover;
+    sets.forEach(function (s) { s.classList.toggle("live", s === best); });
+  }
+  function ask() { if (!raf) raf = requestAnimationFrame(pick); }
+  sets.forEach(function (s) {
+    s.addEventListener("mouseenter", function () { hover = s; ask(); });
+    s.addEventListener("mouseleave", function () { hover = null; ask(); });
+  });
   window.addEventListener("scroll", ask, { passive: true });
   window.addEventListener("resize", ask);
-  place();
+  pick();
 })();
 </script>
 
