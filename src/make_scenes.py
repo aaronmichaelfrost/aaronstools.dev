@@ -86,10 +86,10 @@ def store():
 
 
 def camera():
-    rail = "M34 44Q120 132 206 44"
+    rail = "M34 56Q120 144 206 56"
     return ['<path class="d" stroke-dasharray="3 6" d="%s"/>' % rail,
-            '<path class="d" d="M86 20v-8h8M146 12h8v8M154 68v8h-8M94 76h-8v-8"/>',
-            '<path class="g2" d="M120 24l20 10-20 10-20-10z"/><path class="g" d="M100 34l20 10v22l-20-10z"/><path class="d2" d="M140 34l-20 10v22l20-10z"/>',
+            '<path class="d" d="M86 32v-8h8M146 24h8v8M154 80v8h-8M94 88h-8v-8"/>',
+            '<path class="g2" d="M120 36l20 10-20 10-20-10z"/><path class="g" d="M100 46l20 10v22l-20-10z"/><path class="d2" d="M140 46l-20 10v22l20-10z"/>',
             '<circle class="an-cm-rec" cx="24" cy="18" r="3.6"/><text class="t" x="32" y="21">REC</text>',
             '<g><path class="d" d="M-4 -10L-15 -38M4 -10L15 -38"/><rect class="l bf" x="-11" y="-3" width="22" height="14" rx="3.5"/><path class="l bf" d="M-5 -3l-2-7h14l-2 7"/>'
             '<circle class="an-cm-rec" cx="6.5" cy="4" r="1.9"/>'
@@ -134,7 +134,7 @@ def lessons():
 def nxt():
     o = ['<g class="an-nx-box"><path class="l" d="M82 58v38a8 8 0 0 0 8 8h60a8 8 0 0 0 8-8V58"/>'
          '<rect class="g" x="94" y="80" width="13" height="13" rx="3"/><rect class="g" x="113.5" y="80" width="13" height="13" rx="3"/><rect class="g" x="133" y="80" width="13" height="13" rx="3"/></g>',
-         '<rect class="d" x="170" y="62" width="46" height="24" rx="12"/>']
+         '<rect class="d" x="170" y="62" width="46" height="24" rx="12"/><path class="d" stroke-dasharray="2 6" d="M120 4V52"/>']
     for i in range(3):
         o.append('<text class="t tv an-nx-v" style="--i:%d" x="193" y="77.4" text-anchor="middle">v2.%d</text>' % (i, i + 1))
         o.append('<g class="an-nx-c" style="--i:%d"><rect class="l bf" x="-9" y="-9" width="18" height="18" rx="4"/><path class="as" d="M-4 0h8M0 -4v8"/></g>' % i)

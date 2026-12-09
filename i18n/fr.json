@@ -142,5 +142,6 @@
   "tw_name": "Votre oncle",
   "tw_text": "Je viens de créer ma LLC pour mon jeu 100 % IA ! J'espère qu'aucun dev n'utilisera des outils supérieurs pour terramogger mon slop !",
   "tw_launch": "Lancement dans",
-  "tw_time": "{h} h {m} min {s} s"
+  "tw_time": "{h} h {m} min {s} s",
+  "get_title": "Gardez 2 longueurs d'avance en 2027"
 }
