@@ -5,7 +5,7 @@
   "og_description": "Ehemaliger Blizzard-Tools-Engineer. In 4 Monaten allein in Unity gebaut, verkauft sich immer noch über 100-mal am Tag.",
   "language": "Sprache",
   "nav_buy": "Kaufen 99 $",
-  "headline": "Dein Onkel und dein Cousin wollen deinen Steam-Launch alt aussehen lassen! 🥳",
+  "headline": "Dein Onkel und dein Cousin launchen auf Steam! 🥳",
   "hero_line": "Begrüße sie, indem du sie gnadenlos alt aussehen lässt.",
   "product_line": "<b>Sigma Labs Pro Tools</b>: das 2027er-Toolkit, das wir bauen und das alles enorm beschleunigt.",
   "proof1": "Hinter unserem 184.000-$-Steam-Launch diesen Oktober",
@@ -23,6 +23,8 @@
   "chart_per_month": "neue Spiele pro Monat",
   "chart_launch": "Unser erstes Spiel erscheint",
   "chart_launch_short": "Unser Launch",
+  "chart_total": "Spiele auf Steam, Tendenz steigend",
+  "chart_projected": "Prognose",
   "chart_normal": "Etwa 3x ein normaler Monat",
   "works_with": "Funktioniert mit",
   "f4_alt": "Zwei im Spiel gemeldete Probleme, jeweils ein Screenshot mit rotem Kreis um das Problem und der Notiz des Spielers, beide von einem Agenten als behoben markiert, mit dem, was er geändert hat",
@@ -127,6 +129,5 @@
   "offer_p": "Lebenslanger Zugang und Updates. Volle Rückerstattung innerhalb von 14 Tagen; dein Schlüssel und der Repo-Zugang enden damit.",
   "fine": "Bezahlt über Polar. Du bekommst es als privates GitHub-Repo.",
   "footer_chart": "Diagramm von",
-  "footer_blizzard": "Nicht mit Blizzard Entertainment verbunden oder von Blizzard Entertainment unterstützt",
-  "regional_note": "Regionaler Preis für {country}"
+  "footer_blizzard": "Nicht mit Blizzard Entertainment verbunden oder von Blizzard Entertainment unterstützt"
 }

@@ -5,7 +5,7 @@
   "og_description": "Exingeniero de herramientas de Blizzard. Hecho en solitario en Unity en 4 meses, y sigue vendiendo más de 100 copias al día.",
   "language": "Idioma",
   "nav_buy": "Comprar 99 $",
-  "headline": "¡Tu tío y tu primo quieren aplastar tu lanzamiento en Steam! 🥳",
+  "headline": "¡Tu tío y tu primo van a lanzar en Steam! 🥳",
   "hero_line": "Dales la bienvenida aplastándolos sin piedad.",
   "product_line": "<b>Sigma Labs Pro Tools</b>: el kit de 2027 que estamos construyendo y que lo acelera todo muchísimo.",
   "proof1": "Detrás de nuestro lanzamiento de 184.000 $ en Steam este octubre",
@@ -23,6 +23,8 @@
   "chart_per_month": "juegos nuevos al mes",
   "chart_launch": "Sale nuestro primer juego",
   "chart_launch_short": "Lanzamiento",
+  "chart_total": "juegos en Steam, y subiendo",
+  "chart_projected": "proyección",
   "chart_normal": "Unas 3 veces un mes normal",
   "works_with": "Funciona con",
   "f4_alt": "Dos incidencias enviadas desde dentro del juego, cada una con una captura con un círculo rojo sobre el problema y la nota del jugador, ambas marcadas como resueltas por un agente con lo que cambió",
@@ -127,6 +129,5 @@
   "offer_p": "Acceso y actualizaciones de por vida. Reembolso completo en 14 días; tu clave y el acceso al repositorio terminan con él.",
   "fine": "Pago a través de Polar. Lo recibes como un repositorio privado de GitHub.",
   "footer_chart": "Gráfico de",
-  "footer_blizzard": "Sin afiliación ni respaldo de Blizzard Entertainment",
-  "regional_note": "Precio regional para {country}"
+  "footer_blizzard": "Sin afiliación ni respaldo de Blizzard Entertainment"
 }

@@ -5,7 +5,7 @@
   "og_description": "Ex-engenheiro de ferramentas da Blizzard. Feito sozinho em Unity em 4 meses, e ainda vende mais de 100 cópias por dia.",
   "language": "Idioma",
   "nav_buy": "Comprar US$ 99",
-  "headline": "Seu tio e seu primo estão tentando passar por cima do seu lançamento na Steam! 🥳",
+  "headline": "Seu tio e seu primo vão lançar na Steam! 🥳",
   "hero_line": "Receba-os passando por cima, sem dó.",
   "product_line": "<b>Sigma Labs Pro Tools</b>: o kit de 2027 que estamos construindo e que acelera tudo absurdamente.",
   "proof1": "Por trás do nosso lançamento de US$ 184 mil na Steam em outubro",
@@ -23,6 +23,8 @@
   "chart_per_month": "jogos novos por mês",
   "chart_launch": "Nosso primeiro jogo é lançado",
   "chart_launch_short": "Lançamento",
+  "chart_total": "jogos na Steam, e contando",
+  "chart_projected": "projeção",
   "chart_normal": "Cerca de 3x um mês normal",
   "works_with": "Funciona com",
   "f4_alt": "Dois problemas enviados de dentro do jogo, cada um com uma captura com um círculo vermelho no problema e a nota do jogador, ambos marcados como corrigidos por um agente com o que ele mudou",
@@ -127,6 +129,5 @@
   "offer_p": "Acesso e atualizações vitalícias. Reembolso total em até 14 dias; sua chave e o acesso ao repositório terminam junto.",
   "fine": "Pagamento pela Polar. Você recebe como um repositório privado no GitHub.",
   "footer_chart": "Gráfico do",
-  "footer_blizzard": "Sem afiliação ou endosso da Blizzard Entertainment",
-  "regional_note": "Preço regional para {country}"
+  "footer_blizzard": "Sem afiliação ou endosso da Blizzard Entertainment"
 }

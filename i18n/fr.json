@@ -5,7 +5,7 @@
   "og_description": "Ancien ingénieur outils chez Blizzard. Fait en solo sous Unity en 4 mois, et il se vend encore à plus de 100 exemplaires par jour.",
   "language": "Langue",
   "nav_buy": "Acheter 99 $",
-  "headline": "Votre oncle et votre cousin veulent écraser votre lancement sur Steam ! 🥳",
+  "headline": "Votre oncle et votre cousin sortent leur jeu sur Steam ! 🥳",
   "hero_line": "Accueillez-les en les écrasant sans pitié.",
   "product_line": "<b>Sigma Labs Pro Tools</b> : la boîte à outils 2027 que nous construisons, et qui accélère tout énormément.",
   "proof1": "Derrière notre lancement à 184 000 $ sur Steam en octobre",
@@ -23,6 +23,8 @@
   "chart_per_month": "nouveaux jeux par mois",
   "chart_launch": "Sortie de notre premier jeu",
   "chart_launch_short": "Notre sortie",
+  "chart_total": "jeux sur Steam, et ça continue",
+  "chart_projected": "projection",
   "chart_normal": "Environ 3x un mois normal",
   "works_with": "Fonctionne avec",
   "f4_alt": "Deux problèmes signalés depuis le jeu, chacun avec une capture où le problème est entouré en rouge et la note du joueur, tous deux marqués corrigés par un agent avec ce qu'il a changé",
@@ -127,6 +129,5 @@
   "offer_p": "Accès et mises à jour à vie. Remboursement intégral sous 14 jours ; votre clé et l'accès au dépôt prennent fin avec lui.",
   "fine": "Paiement via Polar. Vous le recevez sous forme de dépôt GitHub privé.",
   "footer_chart": "Graphique de",
-  "footer_blizzard": "Sans lien avec Blizzard Entertainment et non approuvé par Blizzard Entertainment",
-  "regional_note": "Prix régional pour {country}"
+  "footer_blizzard": "Sans lien avec Blizzard Entertainment et non approuvé par Blizzard Entertainment"
 }

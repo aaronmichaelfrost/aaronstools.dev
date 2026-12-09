@@ -5,7 +5,7 @@
   "og_description": "Ex-Blizzard tools engineer. Built solo in Unity in 4 months, still selling 100+ copies a day.",
   "language": "Language",
   "nav_buy": "Buy $99",
-  "headline": "Your uncle and cousin are trying to mog your Steam launch! 🥳",
+  "headline": "Your uncle and cousin are launching on Steam! 🥳",
   "hero_line": "Welcome them with a brutal mog.",
   "product_line": "<b>Sigma Labs Pro Tools</b>: the 2027 toolkit we're building that's speeding things up immensely.",
   "proof1": "Behind our $184k Steam launch this October",
@@ -23,6 +23,8 @@
   "chart_per_month": "new games a month",
   "chart_launch": "Our first game launches",
   "chart_launch_short": "Our launch",
+  "chart_total": "games on Steam, and counting",
+  "chart_projected": "projected",
   "chart_normal": "About 3x a normal month",
   "works_with": "Works with",
   "f4_alt": "Two issues filed from inside the game, each a screenshot with a red circle on the problem and the player's note, both marked Fixed by an agent with what it changed",
@@ -127,6 +129,5 @@
   "offer_p": "Lifetime access and updates. Full refund within 14 days; your key and repo access end with it.",
   "fine": "Paid through Polar. You get it as a private GitHub repo.",
   "footer_chart": "Chart from",
-  "footer_blizzard": "Not affiliated with or endorsed by Blizzard Entertainment",
-  "regional_note": "Regional price for {country}"
+  "footer_blizzard": "Not affiliated with or endorsed by Blizzard Entertainment"
 }

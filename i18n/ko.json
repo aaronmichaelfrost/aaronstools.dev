@@ -5,7 +5,7 @@
   "og_description": "전 Blizzard 툴 엔지니어. Unity로 4개월 만에 혼자 만들었고, 지금도 하루 100장 이상 팔립니다.",
   "language": "언어",
   "nav_buy": "$99 구매",
-  "headline": "삼촌도 사촌도 당신의 Steam 출시를 압도하려 하고 있습니다! 🥳",
+  "headline": "삼촌도 사촌도 Steam에 게임을 출시합니다! 🥳",
   "hero_line": "무자비한 압도로 그들을 환영하세요.",
   "product_line": "<b>Sigma Labs Pro Tools</b>: 우리가 만들고 있는 2027 툴킷. 모든 것을 엄청나게 빠르게 합니다.",
   "proof1": "올해 10월 Steam 매출 18만 4천 달러 출시의 비결",
@@ -23,6 +23,8 @@
   "chart_per_month": "월간 신작 수",
   "chart_launch": "우리 첫 게임 출시",
   "chart_launch_short": "출시",
+  "chart_total": "Steam의 게임 수, 계속 늘어나는 중",
+  "chart_projected": "예상",
   "chart_normal": "평소의 약 3배",
   "works_with": "지원",
   "f4_alt": "게임 안에서 제출된 두 개의 이슈. 각각 문제 부분에 빨간 원을 그린 스크린샷과 플레이어의 메모가 있고, 둘 다 에이전트가 수정 완료로 표시하고 무엇을 바꿨는지 적었습니다",
@@ -127,6 +129,5 @@
   "offer_p": "평생 이용과 업데이트. 14일 이내 전액 환불, 환불 시 키와 저장소 접근도 함께 종료됩니다.",
   "fine": "결제는 Polar를 통해 이루어지며, 비공개 GitHub 저장소로 제공됩니다.",
   "footer_chart": "차트 출처:",
-  "footer_blizzard": "Blizzard Entertainment와 무관하며 승인받지 않았습니다",
-  "regional_note": "{country} 지역 가격"
+  "footer_blizzard": "Blizzard Entertainment와 무관하며 승인받지 않았습니다"
 }

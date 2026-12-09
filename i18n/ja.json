@@ -5,7 +5,7 @@
   "og_description": "元 Blizzard のツールエンジニア。Unity で 4 か月かけてひとりで開発し、今も毎日 100 本以上売れています。",
   "language": "言語",
   "nav_buy": "購入 $99",
-  "headline": "おじさんもいとこも、あなたの Steam ローンチを打ち負かそうとしています！🥳",
+  "headline": "おじさんもいとこも、Steam でゲームを出します！🥳",
   "hero_line": "容赦ない圧倒で、彼らを歓迎しよう。",
   "product_line": "<b>Sigma Labs Pro Tools</b>：私たちが作っている 2027 年のツールキット。開発が圧倒的に速くなります。",
   "proof1": "今年 10 月、Steam で 18.4 万ドルを売り上げたローンチの裏側",
@@ -23,6 +23,8 @@
   "chart_per_month": "月間の新作数",
   "chart_launch": "最初のゲームを発売",
   "chart_launch_short": "発売",
+  "chart_total": "Steam のゲーム数、まだ増え続けています",
+  "chart_projected": "予測",
   "chart_normal": "通常の月のおよそ 3 倍",
   "works_with": "対応",
   "f4_alt": "ゲーム内から報告された 2 件の問題。それぞれ問題箇所を赤丸で囲んだスクリーンショットとプレイヤーのメモがあり、どちらもエージェントが修正済みにして変更内容を書いています",
@@ -127,6 +129,5 @@
   "offer_p": "生涯アクセスとアップデート。14 日以内なら全額返金。返金するとキーとリポジトリへのアクセスも終了します。",
   "fine": "支払いは Polar 経由。プライベート GitHub リポジトリとしてお届けします。",
   "footer_chart": "グラフ出典：",
-  "footer_blizzard": "Blizzard Entertainment とは無関係で、同社の承認を受けたものではありません",
-  "regional_note": "{country}向けの地域価格"
+  "footer_blizzard": "Blizzard Entertainment とは無関係で、同社の承認を受けたものではありません"
 }

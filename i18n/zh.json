@@ -5,7 +5,7 @@
   "og_description": "前 Blizzard 工具工程师。用 Unity 独立开发 4 个月，至今每天仍卖出 100 多份。",
   "language": "语言",
   "nav_buy": "购买 $99",
-  "headline": "你的叔叔和表哥正想碾压你的 Steam 首发！🥳",
+  "headline": "你的叔叔和表哥都要在 Steam 上发游戏了！🥳",
   "hero_line": "用一记狠狠的碾压欢迎他们。",
   "product_line": "<b>Sigma Labs Pro Tools</b>：我们正在打造的 2027 工具包，让一切快得惊人。",
   "proof1": "我们今年 10 月 Steam 首发收入 18.4 万美元的幕后功臣",
@@ -23,6 +23,8 @@
   "chart_per_month": "每月新游戏数",
   "chart_launch": "我们的第一款游戏发售",
   "chart_launch_short": "我们发售",
+  "chart_total": "Steam 上的游戏，还在增加",
+  "chart_projected": "预测",
   "chart_normal": "约为平常月份的 3 倍",
   "works_with": "适用于",
   "f4_alt": "在游戏内提交的两个问题，每个都是一张截图，红圈标出问题并附上玩家的留言，两个都已被智能体标记为已修复，并写明改了什么",
@@ -127,6 +129,5 @@
   "offer_p": "终身使用和更新。14 天内可全额退款；退款后你的密钥和仓库访问权限也随之终止。",
   "fine": "通过 Polar 付款。你会获得一个私有 GitHub 仓库。",
   "footer_chart": "图表来自",
-  "footer_blizzard": "与 Blizzard Entertainment 无关，也未获其认可",
-  "regional_note": "{country}地区价格"
+  "footer_blizzard": "与 Blizzard Entertainment 无关，也未获其认可"
 }

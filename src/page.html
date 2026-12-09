@@ -57,7 +57,7 @@
   <div class="wrap center">
     <h1>{{headline}}</h1>
   </div>
-  <figure class="flood" id="flood" data-lang="{{html_lang}}" data-per-month="{{chart_per_month}}" data-released="{{chart_released}}" data-launch="{{chart_launch}}" data-launch-short="{{chart_launch_short}}">
+  <figure class="flood" id="flood" data-lang="{{html_lang}}" data-per-month="{{chart_per_month}}" data-released="{{chart_released}}" data-launch="{{chart_launch}}" data-launch-short="{{chart_launch_short}}" data-total="{{chart_total}}" data-projected="{{chart_projected}}">
     <figcaption class="flood-label">{{icon:si-steam}}<span>{{chart_caption}}</span><a href="https://steamdb.info/stats/releases/">SteamDB</a></figcaption>
     <svg class="chart" role="img" aria-label="{{chart_alt}}"></svg>
     <div class="flood-tip"></div>
@@ -68,11 +68,11 @@
     <ul class="points"><li>{{icon:lu-check}}<span>{{proof1}}</span></li><li>{{icon:lu-check}}<span>{{proof2}}</span></li></ul>
     <div class="cta stack">
       <a class="buy-btn big" href="https://buy.polar.sh/polar_cl_3QCJ0bcfAxyvWofvG1XuPGyaEI0o0SRxFnaBB1ROa24">{{buy}}</a>
-      <div class="cta-meta"><span class="terms">{{terms}}</span><span class="regional" hidden data-t="{{regional_note}}"></span>{{pay_inline}}</div>
+      <div class="cta-meta"><span class="terms">{{terms}}</span>{{pay_inline}}</div>
     </div>
   </div>
   <div class="wrap">
-    <div class="works"><span class="works-label">{{works_with}}</span><span class="bi claude" title="Claude Code" role="img" aria-label="Claude Code">{{icon:si-claude}}</span><span class="bi" title="Google Antigravity" role="img" aria-label="Google Antigravity">{{icon:si-googlegemini}}</span><span class="bi" title="OpenAI" role="img" aria-label="OpenAI">{{icon:si-openai}}</span><span class="bi" title="Unity" role="img" aria-label="Unity">{{icon:si-unity}}</span><span class="bi" title="Steam" role="img" aria-label="Steam">{{icon:si-steam}}</span></div>
+    <div class="works"><span class="works-label">{{works_with}}</span><span class="bi claude" title="Claude Code" role="img" aria-label="Claude Code">{{icon:si-claude}}</span><span class="bi" title="Unity" role="img" aria-label="Unity">{{icon:si-unity}}</span><span class="bi" title="Steam" role="img" aria-label="Steam">{{icon:si-steam}}</span><span class="bi" title="Google Antigravity" role="img" aria-label="Google Antigravity">{{icon:si-googlegemini}}</span><span class="bi" title="OpenAI" role="img" aria-label="OpenAI">{{icon:si-openai}}</span></div>
   </div>
 </div>
 
@@ -99,7 +99,7 @@
   </div>
 </section>
 
-<section>
+<section class="reveal">
   <div class="wrap">
     <h2>{{doing_h2}}</h2>
     <div class="stats three">
@@ -110,7 +110,7 @@
   </div>
 </section>
 
-<section>
+<section class="reveal">
   <div class="wrap">
     <h2>{{devs_h2}}</h2>
     <div class="quotes">
@@ -121,7 +121,7 @@
   </div>
 </section>
 
-<section>
+<section class="reveal">
   <div class="wrap">
     <h2>{{players_h2}}</h2>
     <figure class="star">
@@ -139,116 +139,89 @@
   </div>
 </section>
 
-<section>
+<section class="reveal">
   <div class="wrap">
     <h2>{{philo_h2}}</h2>
-    <div class="philo">
-      <ul class="rules">
-        <li>{{rule1}}</li>
-        <li>{{rule2}}</li>
-        <li>{{rule3}}</li>
-        <li>{{rule4}}</li>
-      </ul>
-      <div class="except">
-        <h3>{{except}}</h3>
-        <ul>
-          <li>{{except1}}</li>
-          <li>{{except2}}</li>
-          <li>{{except3}}</li>
-          <li>{{except4}}</li>
-        </ul>
-      </div>
+    <ol class="rules">
+      <li>{{rule1}}</li>
+      <li>{{rule2}}</li>
+      <li>{{rule3}}</li>
+      <li>{{rule4}}</li>
+    </ol>
+    <p class="except"><b>{{except}}</b><span>{{except1}}</span><span>{{except2}}</span><span>{{except3}}</span><span>{{except4}}</span></p>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <h2>{{get_h2}}</h2>
+    <p class="sub">{{get_sub}}</p>
+    <div class="pick" style="--n: 15">
+      <button class="pk on" type="button" aria-expanded="true" aria-controls="pp1"><span class="pi">{{icon:lu-bot}}</span><span>{{get1_h}}</span></button>
+      <div class="pp on" id="pp1"><div class="pv ic-pv">{{icon:lu-bot}}</div><div class="pt"><h3>{{get1_h}}</h3><p>{{get1_p}}</p></div></div>
+      <button class="pk" type="button" aria-expanded="false" aria-controls="pp2"><span class="pi">{{icon:lu-bug}}</span><span>{{t1_h}}</span></button>
+      <div class="pp" id="pp2"><div class="pv shot-pv"><img src="/img/f4-fixed.webp" width="1273" height="458" alt="{{f4_alt}}"></div><div class="pt"><h3>{{t1_h}}</h3><p>{{t1_p}}</p></div></div>
+      <button class="pk" type="button" aria-expanded="false" aria-controls="pp3"><span class="pi">{{icon:lu-audio-waveform}}</span><span>{{sf_h}}</span></button>
+      <div class="pp" id="pp3"><div class="pv shot-pv"><img src="/img/sound-finder.webp" width="1316" height="904" alt="{{sf_alt}}"></div><div class="pt"><h3>{{sf_h}}</h3><p>{{sf_p}}</p><p class="pn">{{need4}}</p></div></div>
+      <button class="pk" type="button" aria-expanded="false" aria-controls="pp4"><span class="pi">{{icon:lu-palette}}</span><span>{{get3_h}}</span></button>
+      <div class="pp" id="pp4"><div class="pv ic-pv">{{icon:lu-palette}}</div><div class="pt"><h3>{{get3_h}}</h3><p>{{get3_p}}</p><p class="pn">{{need5}}</p></div></div>
+      <button class="pk" type="button" aria-expanded="false" aria-controls="pp5"><span class="pi">{{icon:lu-clapperboard}}</span><span>{{t3_h}}</span></button>
+      <div class="pp" id="pp5"><div class="pv ic-pv">{{icon:lu-clapperboard}}</div><div class="pt"><h3>{{t3_h}}</h3><p>{{t3_p}}</p></div></div>
+      <button class="pk" type="button" aria-expanded="false" aria-controls="pp6"><span class="pi">{{icon:lu-list-checks}}</span><span>{{t4_h}}</span></button>
+      <div class="pp" id="pp6"><div class="pv ic-pv">{{icon:lu-list-checks}}</div><div class="pt"><h3>{{t4_h}}</h3><p>{{t4_p}}</p></div></div>
+      <button class="pk" type="button" aria-expanded="false" aria-controls="pp7"><span class="pi">{{icon:lu-message-square-text}}</span><span>{{t5_h}}</span></button>
+      <div class="pp" id="pp7"><div class="pv ic-pv">{{icon:lu-message-square-text}}</div><div class="pt"><h3>{{t5_h}}</h3><p>{{t5_p}}</p></div></div>
+      <button class="pk" type="button" aria-expanded="false" aria-controls="pp8"><span class="pi">{{icon:lu-layout-dashboard}}</span><span>{{t6_h}}</span></button>
+      <div class="pp" id="pp8"><div class="pv ic-pv">{{icon:lu-layout-dashboard}}</div><div class="pt"><h3>{{t6_h}}</h3><p>{{t6_p}}</p></div></div>
+      <button class="pk" type="button" aria-expanded="false" aria-controls="pp9"><span class="pi">{{icon:lu-languages}}</span><span>{{t7_h}}</span></button>
+      <div class="pp" id="pp9"><div class="pv ic-pv">{{icon:lu-languages}}</div><div class="pt"><h3>{{t7_h}}</h3><p>{{t7_p}}</p></div></div>
+      <button class="pk" type="button" aria-expanded="false" aria-controls="pp10"><span class="pi">{{icon:lu-video}}</span><span>{{t8_h}}</span></button>
+      <div class="pp" id="pp10"><div class="pv ic-pv">{{icon:lu-video}}</div><div class="pt"><h3>{{t8_h}}</h3><p>{{t8_p}}</p></div></div>
+      <button class="pk" type="button" aria-expanded="false" aria-controls="pp11"><span class="pi">{{icon:lu-newspaper}}</span><span>{{t9_h}}</span></button>
+      <div class="pp" id="pp11"><div class="pv ic-pv">{{icon:lu-newspaper}}</div><div class="pt"><h3>{{t9_h}}</h3><p>{{t9_p}}</p></div></div>
+      <button class="pk" type="button" aria-expanded="false" aria-controls="pp12"><span class="pi">{{icon:lu-refresh-cw}}</span><span>{{t10_h}}</span></button>
+      <div class="pp" id="pp12"><div class="pv ic-pv">{{icon:lu-refresh-cw}}</div><div class="pt"><h3>{{t10_h}}</h3><p>{{t10_p}}</p></div></div>
+      <button class="pk" type="button" aria-expanded="false" aria-controls="pp13"><span class="pi">{{icon:lu-boxes}}</span><span>{{get4_h}}</span></button>
+      <div class="pp" id="pp13"><div class="pv ic-pv">{{icon:lu-boxes}}</div><div class="pt"><h3>{{get4_h}}</h3><p>{{get4_p}}</p></div></div>
+      <button class="pk" type="button" aria-expanded="false" aria-controls="pp14"><span class="pi">{{icon:lu-lightbulb}}</span><span>{{get5_h}}</span></button>
+      <div class="pp" id="pp14"><div class="pv ic-pv">{{icon:lu-lightbulb}}</div><div class="pt"><h3>{{get5_h}}</h3><p>{{get5_p}}</p></div></div>
+      <button class="pk" type="button" aria-expanded="false" aria-controls="pp15"><span class="pi">{{icon:lu-sparkles}}</span><span>{{get6_h}}</span></button>
+      <div class="pp" id="pp15"><div class="pv ic-pv">{{icon:lu-sparkles}}</div><div class="pt"><h3>{{get6_h}}</h3><p>{{get6_p}}</p></div></div>
     </div>
   </div>
 </section>
 
-<section>
+<section class="reveal">
   <div class="wrap">
-    <h2>{{get_h2}}</h2>
-    <p class="sub">{{what}}</p>
-    <ul class="get">
-      <li><span class="gi">{{icon:lu-bot}}</span><h3>{{get1_h}}</h3><p>{{get1_p}}</p></li>
-      <li><span class="gi">{{icon:lu-wrench}}</span><h3>{{get2_h}}</h3><p>{{get2_p}}</p></li>
-      <li><span class="gi">{{icon:lu-palette}}</span><h3>{{get3_h}}</h3><p>{{get3_p}}</p></li>
-      <li><span class="gi">{{icon:lu-boxes}}</span><h3>{{get4_h}}</h3><p>{{get4_p}}</p></li>
-      <li><span class="gi">{{icon:lu-lightbulb}}</span><h3>{{get5_h}}</h3><p>{{get5_p}}</p></li>
-      <li><span class="gi">{{icon:lu-sparkles}}</span><h3>{{get6_h}}</h3><p>{{get6_p}}</p></li>
+    <h2>{{how_h2}}</h2>
+    <ol class="steps">
+      <li><span class="sn">1</span><p>{{how1}}</p></li>
+      <li><span class="sn">2</span><p>{{how2}}</p></li>
+      <li><span class="sn">3</span><p>{{how3}}</p></li>
+    </ol>
+    <p class="needs"><b>{{need_h2}}</b><span>{{icon:si-unity}}{{need1}}</span><span class="claude">{{icon:si-claude}}{{need2}}</span><span>{{icon:lu-monitor}}{{need3}}</span></p>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <h2>{{why_q}}</h2>
+    <p class="sub">{{why_a}}</p>
+    <ul class="reasons">
+      <li>{{icon:lu-check}}<span>{{why1}}</span></li>
+      <li>{{icon:lu-check}}<span>{{why2}}</span></li>
+      <li>{{icon:lu-check}}<span>{{why3}}</span></li>
+      <li>{{icon:lu-check}}<span>{{why4}}</span></li>
+      <li>{{icon:lu-check}}<span>{{why5}}</span></li>
+      <li>{{icon:lu-check}}<span>{{why6}}</span></li>
     </ul>
   </div>
 </section>
 
-<section>
-  <div class="wrap">
-    <div class="feature">
-      <div class="text">
-        <h3>{{sf_h}}</h3>
-        <p>{{sf_p}}</p>
-      </div>
-      <figure class="shot"><div class="frame"><img src="/img/sound-finder.webp" width="1316" height="904" loading="lazy" alt="{{sf_alt}}"></div></figure>
-    </div>
-
-    <h2 style="margin-top:120px">{{tools_h2}}</h2>
-    <div class="tools">
-      <div><h3><span class="ti">{{icon:lu-bug}}</span>{{t1_h}}</h3><p>{{t1_p}}</p></div>
-      <div><h3><span class="ti">{{icon:lu-audio-waveform}}</span>{{t2_h}}</h3><p>{{t2_p}}</p></div>
-      <div><h3><span class="ti">{{icon:lu-clapperboard}}</span>{{t3_h}}</h3><p>{{t3_p}}</p></div>
-      <div><h3><span class="ti">{{icon:lu-list-checks}}</span>{{t4_h}}</h3><p>{{t4_p}}</p></div>
-      <div><h3><span class="ti">{{icon:lu-message-square-text}}</span>{{t5_h}}</h3><p>{{t5_p}}</p></div>
-      <div><h3><span class="ti">{{icon:lu-layout-dashboard}}</span>{{t6_h}}</h3><p>{{t6_p}}</p></div>
-      <div><h3><span class="ti">{{icon:lu-languages}}</span>{{t7_h}}</h3><p>{{t7_p}}</p></div>
-      <div><h3><span class="ti">{{icon:lu-video}}</span>{{t8_h}}</h3><p>{{t8_p}}</p></div>
-      <div><h3><span class="ti">{{icon:lu-newspaper}}</span>{{t9_h}}</h3><p>{{t9_p}}</p></div>
-      <div><h3><span class="ti">{{icon:lu-refresh-cw}}</span>{{t10_h}}</h3><p>{{t10_p}}</p></div>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap two">
-    <div>
-      <h2>{{need_h2}}</h2>
-      <ul class="plain icons">
-        <li><span>{{icon:si-unity}}</span>{{need1}}</li>
-        <li><span class="claude">{{icon:si-claude}}</span>{{need2}}</li>
-        <li><span>{{icon:lu-monitor}}</span>{{need3}}</li>
-        <li><span>{{icon:lu-audio-waveform}}</span>{{need4}}</li>
-        <li><span>{{icon:si-openai}}</span>{{need5}}</li>
-      </ul>
-    </div>
-    <div>
-      <h2>{{how_h2}}</h2>
-      <ol class="plain icons">
-        <li><span>{{icon:lu-check}}</span>{{how1}}</li>
-        <li><span>{{icon:lu-mail}}</span>{{how2}}</li>
-        <li><span>{{icon:lu-folder-git-2}}</span>{{how3}}</li>
-      </ol>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="qa">
-      <h2>{{why_h2}}</h2>
-      <h3>{{why_q}}</h3>
-      <p>{{why_a}}</p>
-      <ul class="why-list">
-        <li><span class="wc">{{icon:lu-check}}</span>{{why1}}</li>
-        <li><span class="wc">{{icon:lu-check}}</span>{{why2}}</li>
-        <li><span class="wc">{{icon:lu-check}}</span>{{why3}}</li>
-        <li><span class="wc">{{icon:lu-check}}</span>{{why4}}</li>
-        <li><span class="wc">{{icon:lu-check}}</span>{{why5}}</li>
-        <li><span class="wc">{{icon:lu-check}}</span>{{why6}}</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section>
+<section class="reveal">
   <div class="wrap">
     <div class="offer">
       <div class="price"><span class="price-num">$99</span><small>{{once}}</small></div>
-      <div class="regional" hidden data-t="{{regional_note}}"></div>
       <p>{{offer_p}}</p>
       <a class="buy-btn" href="https://buy.polar.sh/polar_cl_3QCJ0bcfAxyvWofvG1XuPGyaEI0o0SRxFnaBB1ROa24">{{buy}}</a>
       {{pay_row}}
@@ -265,6 +238,37 @@
 
 <script src="/flood.js?v={{js_v}}"></script>
 <script src="/field.js?v={{field_v}}"></script>
+<script>
+(function () {
+  // What you get: names only; picking one (hover or click on a wide screen, tap on a phone) opens its line and picture
+  var pick = document.querySelector(".pick");
+  if (!pick) return;
+  var btns = [].slice.call(pick.querySelectorAll(".pk")), wide = window.matchMedia("(min-width: 901px)"), t;
+  function panel(b) { return document.getElementById(b.getAttribute("aria-controls")); }
+  function set(b, open) { b.classList.toggle("on", open); b.setAttribute("aria-expanded", open ? "true" : "false"); panel(b).classList.toggle("on", open); }
+  function show(b, tap) {
+    var open = b.classList.contains("on");
+    if (open) { if (tap && !wide.matches) set(b, false); return; }
+    btns.forEach(function (o) { if (o !== b) set(o, false); });
+    set(b, true);
+  }
+  btns.forEach(function (b) {
+    b.addEventListener("click", function () { show(b, true); });
+    b.addEventListener("mouseenter", function () { if (!wide.matches) return; clearTimeout(t); t = setTimeout(function () { show(b); }, 80); });
+    b.addEventListener("mouseleave", function () { clearTimeout(t); });
+  });
+})();
+(function () {
+  // sections fade up as they come into view
+  if (!("IntersectionObserver" in window) || (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches)) return;
+  document.documentElement.classList.add("rv");
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+  }, { rootMargin: "0px 0px -8% 0px" });
+  document.querySelectorAll(".reveal").forEach(function (el) { io.observe(el); });
+})();
+</script>
+
 <script id="pricing" type="application/json">{{pricing_json}}</script>
 <script>
 (function () {
@@ -280,9 +284,6 @@
       a.textContent = a.textContent.replace(/\b99\b/, String(tier.price));
     });
     document.querySelectorAll(".price-num").forEach(function (e) { e.innerHTML = "<s>$" + cfg.base + "</s> $" + tier.price; });
-    var name = cc;
-    try { name = new Intl.DisplayNames([document.documentElement.lang], { type: "region" }).of(cc); } catch (e) {}
-    document.querySelectorAll(".regional").forEach(function (e) { e.textContent = e.getAttribute("data-t").replace("{country}", name); e.hidden = false; });
   }
   var local = /^(127\.0\.0\.1|localhost)$/.test(location.hostname) && new URLSearchParams(location.search).get("cc");
   if (local) { apply(local.toUpperCase()); return; }  // a preview on this computer: ?cc=IN
