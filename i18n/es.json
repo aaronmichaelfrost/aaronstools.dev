@@ -1,11 +1,11 @@
 {
   "_name": "Español",
   "title": "Sigma Labs Pro Tools: kit de IA para lanzar juegos de Unity",
-  "meta_description": "Tu tío y tu primo están raideando Steam. Nuestro pipeline de agentes de Claude y 10 herramientas de producción para Unity, detrás de un lanzamiento de 184.000 $. 99 $ una vez, acceso de por vida.",
+  "meta_description": "Tu tío y tu primo están llenando Steam de slop. Nuestro pipeline de agentes de Claude y 10 herramientas de producción para Unity, detrás de un lanzamiento de 184.000 $. 99 $ una vez, acceso de por vida.",
   "og_description": "Hemos creado herramientas para moguear a los dos. La receta detrás de nuestro reciente lanzamiento de 184.000 $ y de 2 títulos en camino. 99 $ una vez.",
   "language": "Idioma",
   "nav_buy": "Tuyo por 99 $",
-  "headline": "¡Tu tío y tu primo están raideando Steam! 🥳",
+  "headline": "¡Tu tío y tu primo están llenando Steam de slop! 🥳",
   "hero_line": "Hemos creado herramientas para <span class='hl'>moguear</span> a los dos.",
   "product_name": "Sigma Labs Pro Tools - Acceso de por vida",
   "product_line": "La receta detrás de nuestro reciente lanzamiento de 184.000 $ y de 2 títulos en camino.",
@@ -143,5 +143,6 @@
   "tw_text": "¡Acabo de crear mi LLC para mi juego hecho 100 % con IA! ¡Espero que ningún dev use herramientas superiores para terramoguear mi slop!",
   "tw_launch": "Lanzamiento en",
   "tw_time": "{h} h {m} min {s} s",
-  "get_title": "Ve 2 pasos por delante en 2027"
+  "get_title": "Ve 2 pasos por delante en 2027",
+  "buy_end": "Moguea el juego de tu tío · 99 $"
 }

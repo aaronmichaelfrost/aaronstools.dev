@@ -1,11 +1,11 @@
 {
   "_name": "English",
   "title": "Sigma Labs Pro Tools: AI toolkit for shipping Unity games",
-  "meta_description": "Your uncle and cousin are raiding Steam. Our Claude agent pipeline and 10 production tools for Unity, behind a $184k launch. $99 once, lifetime access.",
+  "meta_description": "Your uncle and cousin are sloppin’ up Steam. Our Claude agent pipeline and 10 production tools for Unity, behind a $184k launch. $99 once, lifetime access.",
   "og_description": "We made tools to mog them. The sauce behind our recent $184,000 launch and 2 upcoming titles. $99 once.",
   "language": "Language",
   "nav_buy": "Own · $99",
-  "headline": "Your uncle and cousin are raiding Steam! 🥳",
+  "headline": "Your uncle and cousin are sloppin’ up Steam! 🥳",
   "hero_line": "We made tools to <span class='hl'>mog</span> them.",
   "product_name": "Sigma Labs Pro Tools - Lifetime Access",
   "product_line": "The sauce behind our recent $184,000 launch and 2 upcoming titles.",
@@ -143,5 +143,6 @@
   "tw_text": "I just formed my LLC for my fully AI game! I hope no dev uses superior tools to terramog my slop!",
   "tw_launch": "Launching in",
   "tw_time": "{h}h {m}m {s}s",
-  "get_title": "Stay 2 Steps Ahead in 2027"
+  "get_title": "Stay 2 Steps Ahead in 2027",
+  "buy_end": "Mog Uncle's Game · $99"
 }
