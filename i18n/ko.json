@@ -138,5 +138,9 @@
   "t3_done": "곡 하나에 맞춰 샷 64개 계획",
   "more_label": "더 읽기",
   "who_h": "우리는 누구인가요?",
-  "who_p": "<a href='https://www.linkedin.com/in/aaron-michael-frost/'>전 Blizzard 툴 엔지니어</a>가 이끄는 스튜디오입니다. <b>인기 있는 Unity용 멀티플레이 네트워킹 에셋</b>과 <b>Product Hunt 1위에 오른 생성형 AI 앱</b>도 출시했습니다."
+  "who_p": "<a href='https://www.linkedin.com/in/aaron-michael-frost/'>전 Blizzard 툴 엔지니어</a>가 이끄는 스튜디오입니다. <b>인기 있는 Unity용 멀티플레이 네트워킹 에셋</b>과 <b>Product Hunt 1위에 오른 생성형 AI 앱</b>도 출시했습니다.",
+  "tw_name": "삼촌",
+  "tw_text": "100% AI로 만든 내 게임을 위해 방금 LLC를 설립했다! 어떤 개발자도 더 뛰어난 툴로 내 양산형 게임을 테라모깅하지 않기를!",
+  "tw_launch": "출시까지",
+  "tw_time": "{h}시간 {m}분 {s}초"
 }

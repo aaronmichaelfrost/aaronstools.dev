@@ -138,5 +138,9 @@
   "t3_done": "64 plans calés sur une seule musique",
   "more_label": "En savoir plus",
   "who_h": "Qui sommes-nous ?",
-  "who_p": "Un studio dirigé par un <a href='https://www.linkedin.com/in/aaron-michael-frost/'>ancien ingénieur outils de Blizzard</a>, qui a aussi publié un <b>asset réseau multijoueur populaire pour Unity</b> et une <b>app d'IA générative n° 1 sur Product Hunt</b>."
+  "who_p": "Un studio dirigé par un <a href='https://www.linkedin.com/in/aaron-michael-frost/'>ancien ingénieur outils de Blizzard</a>, qui a aussi publié un <b>asset réseau multijoueur populaire pour Unity</b> et une <b>app d'IA générative n° 1 sur Product Hunt</b>.",
+  "tw_name": "Votre oncle",
+  "tw_text": "Je viens de créer ma LLC pour mon jeu 100 % IA ! J'espère qu'aucun dev n'utilisera des outils supérieurs pour terramogger mon slop !",
+  "tw_launch": "Lancement dans",
+  "tw_time": "{h} h {m} min {s} s"
 }

@@ -138,5 +138,9 @@
   "t3_done": "为一首曲子规划了 64 个镜头",
   "more_label": "了解更多",
   "who_h": "我们是谁？",
-  "who_p": "由一位<a href='https://www.linkedin.com/in/aaron-michael-frost/'>前暴雪工具工程师</a>带领的工作室，他还发布过一款<b>广受欢迎的 Unity 多人联网资源</b>，以及一款<b>登上 Product Hunt 第一名的生成式 AI 应用</b>。"
+  "who_p": "由一位<a href='https://www.linkedin.com/in/aaron-michael-frost/'>前暴雪工具工程师</a>带领的工作室，他还发布过一款<b>广受欢迎的 Unity 多人联网资源</b>，以及一款<b>登上 Product Hunt 第一名的生成式 AI 应用</b>。",
+  "tw_name": "你的叔叔",
+  "tw_text": "我刚为我的全 AI 游戏注册了 LLC！希望没有开发者用更强的工具把我的粗制滥造 terramog 掉！",
+  "tw_launch": "距离发售还有",
+  "tw_time": "{h}小时{m}分{s}秒"
 }

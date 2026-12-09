@@ -138,5 +138,9 @@
   "t3_done": "64 shots planned to one song",
   "more_label": "Read more",
   "who_h": "Who are we?",
-  "who_p": "A studio led by an <a href='https://www.linkedin.com/in/aaron-michael-frost/'>ex-Blizzard tools engineer</a> who also shipped a <b>popular multiplayer networking asset for Unity</b> and a <b>#1 Product Hunt GenAI app</b>."
+  "who_p": "A studio led by an <a href='https://www.linkedin.com/in/aaron-michael-frost/'>ex-Blizzard tools engineer</a> who also shipped a <b>popular multiplayer networking asset for Unity</b> and a <b>#1 Product Hunt GenAI app</b>.",
+  "tw_name": "Your uncle",
+  "tw_text": "I just formed my LLC for my fully AI game! I hope no dev uses superior tools to terramog my slop!",
+  "tw_launch": "Launching in",
+  "tw_time": "{h}h {m}m {s}s"
 }

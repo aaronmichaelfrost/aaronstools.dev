@@ -138,5 +138,9 @@
   "t3_done": "1 曲に合わせて 64 ショットを設計",
   "more_label": "もっと読む",
   "who_h": "私たちは誰？",
-  "who_p": "<a href='https://www.linkedin.com/in/aaron-michael-frost/'>元 Blizzard のツールエンジニア</a>が率いるスタジオです。<b>Unity 向けの人気マルチプレイヤー用ネットワークアセット</b>と、<b>Product Hunt で 1 位を獲得した生成 AI アプリ</b>も手がけています。"
+  "who_p": "<a href='https://www.linkedin.com/in/aaron-michael-frost/'>元 Blizzard のツールエンジニア</a>が率いるスタジオです。<b>Unity 向けの人気マルチプレイヤー用ネットワークアセット</b>と、<b>Product Hunt で 1 位を獲得した生成 AI アプリ</b>も手がけています。",
+  "tw_name": "おじさん",
+  "tw_text": "フル AI 製のゲームのために LLC を設立しました！どの開発者も、優れたツールで私の粗製乱造をテラmogりませんように！",
+  "tw_launch": "ローンチまで",
+  "tw_time": "{h}時間{m}分{s}秒"
 }

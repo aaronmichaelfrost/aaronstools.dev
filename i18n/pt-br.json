@@ -138,5 +138,9 @@
   "t3_done": "64 tomadas planejadas para uma música",
   "more_label": "Leia mais",
   "who_h": "Quem somos?",
-  "who_p": "Um estúdio liderado por um <a href='https://www.linkedin.com/in/aaron-michael-frost/'>ex-engenheiro de ferramentas da Blizzard</a> que também lançou um <b>asset popular de rede multiplayer para Unity</b> e um <b>app de IA generativa nº 1 no Product Hunt</b>."
+  "who_p": "Um estúdio liderado por um <a href='https://www.linkedin.com/in/aaron-michael-frost/'>ex-engenheiro de ferramentas da Blizzard</a> que também lançou um <b>asset popular de rede multiplayer para Unity</b> e um <b>app de IA generativa nº 1 no Product Hunt</b>.",
+  "tw_name": "Seu tio",
+  "tw_text": "Acabei de abrir minha LLC para o meu jogo 100% feito com IA! Espero que nenhum dev use ferramentas superiores para terramogar o meu slop!",
+  "tw_launch": "Lançamento em",
+  "tw_time": "{h}h {m}min {s}s"
 }

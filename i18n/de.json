@@ -138,5 +138,9 @@
   "t3_done": "64 Einstellungen auf einen Song geplant",
   "more_label": "Mehr lesen",
   "who_h": "Wer sind wir?",
-  "who_p": "Ein Studio unter der Leitung eines <a href='https://www.linkedin.com/in/aaron-michael-frost/'>ehemaligen Tools-Engineers bei Blizzard</a>, der außerdem ein <b>beliebtes Multiplayer-Networking-Asset für Unity</b> und eine <b>GenAI-App auf Platz 1 bei Product Hunt</b> veröffentlicht hat."
+  "who_p": "Ein Studio unter der Leitung eines <a href='https://www.linkedin.com/in/aaron-michael-frost/'>ehemaligen Tools-Engineers bei Blizzard</a>, der außerdem ein <b>beliebtes Multiplayer-Networking-Asset für Unity</b> und eine <b>GenAI-App auf Platz 1 bei Product Hunt</b> veröffentlicht hat.",
+  "tw_name": "Dein Onkel",
+  "tw_text": "Ich habe gerade meine LLC für mein komplett KI-generiertes Spiel gegründet! Hoffentlich nutzt kein Dev überlegene Tools, um meinen Slop zu terramoggen!",
+  "tw_launch": "Launch in",
+  "tw_time": "{h} Std. {m} Min. {s} Sek."
 }

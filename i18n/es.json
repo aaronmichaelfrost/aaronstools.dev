@@ -138,5 +138,9 @@
   "t3_done": "64 planos planificados para una canción",
   "more_label": "Leer más",
   "who_h": "¿Quiénes somos?",
-  "who_p": "Un estudio dirigido por un <a href='https://www.linkedin.com/in/aaron-michael-frost/'>exingeniero de herramientas de Blizzard</a> que también ha publicado un <b>popular asset de red multijugador para Unity</b> y una <b>app de IA generativa n.º 1 en Product Hunt</b>."
+  "who_p": "Un estudio dirigido por un <a href='https://www.linkedin.com/in/aaron-michael-frost/'>exingeniero de herramientas de Blizzard</a> que también ha publicado un <b>popular asset de red multijugador para Unity</b> y una <b>app de IA generativa n.º 1 en Product Hunt</b>.",
+  "tw_name": "Tu tío",
+  "tw_text": "¡Acabo de crear mi LLC para mi juego hecho 100 % con IA! ¡Espero que ningún dev use herramientas superiores para terramoguear mi slop!",
+  "tw_launch": "Lanzamiento en",
+  "tw_time": "{h} h {m} min {s} s"
 }
