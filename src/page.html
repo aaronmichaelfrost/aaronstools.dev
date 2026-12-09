@@ -13,14 +13,14 @@
 <meta property="og:title" content="{{headline}}">
 <meta property="og:description" content="{{og_description}}">
 <meta property="og:site_name" content="Sigma Labs Pro Tools">
-<meta property="og:image" content="https://aaronstools.dev/img/og-tools.png?v=10">
+<meta property="og:image" content="https://aaronstools.dev/img/og-tools.png?v=11">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="{{og_alt}}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{headline}}">
 <meta name="twitter:description" content="{{og_description}}">
-<meta name="twitter:image" content="https://aaronstools.dev/img/og-tools.png?v=10">
+<meta name="twitter:image" content="https://aaronstools.dev/img/og-tools.png?v=11">
 <meta name="theme-color" content="#09090b">
 <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
 <script>
@@ -194,10 +194,14 @@
   <div class="wrap">
     <p class="more-label">{{more_label}}</p>
     <div class="more-tabs">
+      <button class="more-tab" type="button" aria-expanded="false" aria-controls="more0"><span class="mt">{{who_h}}</span><span class="fold-chev" aria-hidden="true">{{icon:lu-chevron-down}}</span></button>
       <button class="more-tab" type="button" aria-expanded="false" aria-controls="more1"><span class="mt">{{philo_h2}}</span><span class="fold-chev" aria-hidden="true">{{icon:lu-chevron-down}}</span></button>
       <button class="more-tab who-h" type="button" aria-expanded="false" aria-controls="more2"><span class="mt">{{who_not}}</span><span class="fold-chev" aria-hidden="true">{{icon:lu-chevron-down}}</span></button>
       <button class="more-tab" type="button" aria-expanded="false" aria-controls="more3"><span class="mt">{{why_q}}</span><span class="fold-chev" aria-hidden="true">{{icon:lu-chevron-down}}</span></button>
     </div>
+    <div class="fold" id="more0"><div class="fold-body"><div class="fold-in">
+    <p class="sub who-p">{{who_p}}</p>
+    </div></div></div>
     <div class="fold" id="more1"><div class="fold-body"><div class="fold-in">
     <ol class="rules" data-car="phone" style="--car-w: 480px">
       <li><span class="rl">{{rule1}}</span></li>

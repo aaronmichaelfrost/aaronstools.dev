@@ -2,11 +2,11 @@
   "_name": "Español",
   "title": "Sigma Labs Pro Tools: kit de IA para lanzar juegos de Unity",
   "meta_description": "Tu tío y tu primo están raideando Steam. Nuestro pipeline de agentes de Claude y 10 herramientas de producción para Unity, detrás de un lanzamiento de 184.000 $. 99 $ una vez, acceso de por vida.",
-  "og_description": "Creamos herramientas para moguear a los dos. La receta detrás de nuestro lanzamiento de octubre de 2026 (184.000 $) y de 2 títulos en camino. 99 $ una vez.",
+  "og_description": "Hemos creado herramientas para moguear a los dos. La receta detrás de nuestro lanzamiento de octubre de 2026 (184.000 $) y de 2 títulos en camino. 99 $ una vez.",
   "language": "Idioma",
   "nav_buy": "Tuyo por 99 $",
   "headline": "¡Tu tío y tu primo están raideando Steam! 🥳",
-  "hero_line": "Creamos herramientas para <span class='hl'>moguear</span> a los dos.",
+  "hero_line": "Hemos creado herramientas para <span class='hl'>moguear</span> a los dos.",
   "product_name": "Sigma Labs Pro Tools - Acceso de por vida",
   "product_line": "La receta detrás de nuestro lanzamiento de octubre de 2026 (184.000 $) y de 2 títulos en camino.",
   "lead_before": "Hecho en solitario en Unity en 4 meses por un ",
@@ -59,7 +59,7 @@
   "except3": "Decidir qué vende",
   "except4": "Tus prioridades",
   "get_h2": "Qué incluye",
-  "get_sub": "Todas las herramientas de optimización del flujo de trabajo y nuestras innovaciones.",
+  "get_sub": "Actualizaciones de por vida para todas las herramientas de optimización del flujo de trabajo y nuestras innovaciones.",
   "get_f1": "Soporte y actualizaciones de por vida",
   "get_f2": "Código fuente completo incluido",
   "get1_h": "Nuestro CLAUDE.md completo / reglas de agentes",
@@ -136,5 +136,7 @@
   "show2_p": "Analiza tu canción y planifica cada plano según sus golpes.",
   "show3_p": "Los assets de diseño, workflow y optimización sobre los que corren nuestros juegos.",
   "t3_done": "64 planos planificados para una canción",
-  "more_label": "Leer más"
+  "more_label": "Leer más",
+  "who_h": "¿Quiénes somos?",
+  "who_p": "Un estudio dirigido por un <a href='https://www.linkedin.com/in/aaron-michael-frost/'>exingeniero de herramientas de Blizzard</a> que también ha publicado un <b>popular asset de red multijugador para Unity</b> y una <b>app de IA generativa n.º 1 en Product Hunt</b>."
 }

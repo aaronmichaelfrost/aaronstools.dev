@@ -59,7 +59,7 @@
   "except3": "Decidir o que vende",
   "except4": "Suas prioridades",
   "get_h2": "O que você recebe",
-  "get_sub": "Todas as ferramentas de otimização de fluxo de trabalho e as nossas inovações.",
+  "get_sub": "Atualizações vitalícias para todas as ferramentas de otimização de fluxo de trabalho e as nossas inovações.",
   "get_f1": "Suporte e atualizações para sempre",
   "get_f2": "Código-fonte completo incluído",
   "get1_h": "Nosso CLAUDE.md inteiro / regras de agentes",
@@ -136,5 +136,7 @@
   "show2_p": "Analisa sua música e planeja cada tomada nas batidas.",
   "show3_p": "Os assets de design, workflow e otimização em que nossos jogos rodam.",
   "t3_done": "64 tomadas planejadas para uma música",
-  "more_label": "Leia mais"
+  "more_label": "Leia mais",
+  "who_h": "Quem somos?",
+  "who_p": "Um estúdio liderado por um <a href='https://www.linkedin.com/in/aaron-michael-frost/'>ex-engenheiro de ferramentas da Blizzard</a> que também lançou um <b>asset popular de rede multiplayer para Unity</b> e um <b>app de IA generativa nº 1 no Product Hunt</b>."
 }

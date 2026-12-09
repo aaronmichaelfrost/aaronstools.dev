@@ -2,11 +2,11 @@
   "_name": "한국어",
   "title": "Sigma Labs Pro Tools: Unity 게임 출시를 위한 AI 툴킷",
   "meta_description": "삼촌도 사촌도 Steam을 레이드하고 있습니다. 매출 18만 4천 달러 출시를 만든 Claude 에이전트 파이프라인과 Unity용 제작 툴 10종. $99 1회 결제, 평생 이용.",
-  "og_description": "그들을 모깅해버릴 툴을 우리가 만듭니다. 매출 18만 4천 달러의 2026년 10월 출시와 개발 중인 타이틀 2개를 만든 비법. $99 1회 결제.",
+  "og_description": "그들을 모깅해버릴 툴을 우리가 만들었습니다. 매출 18만 4천 달러의 2026년 10월 출시와 개발 중인 타이틀 2개를 만든 비법. $99 1회 결제.",
   "language": "언어",
   "nav_buy": "$99 소장",
   "headline": "삼촌도 사촌도 Steam을 레이드하고 있습니다! 🥳",
-  "hero_line": "그들을 <span class='hl'>모깅</span>해버릴 툴을 우리가 만듭니다.",
+  "hero_line": "그들을 <span class='hl'>모깅</span>해버릴 툴을 우리가 만들었습니다.",
   "product_name": "Sigma Labs Pro Tools - 평생 이용권",
   "product_line": "매출 18만 4천 달러의 2026년 10월 출시와 개발 중인 타이틀 2개를 만든 비법.",
   "lead_before": "",
@@ -59,7 +59,7 @@
   "except3": "무엇이 팔리는지 정하는 일",
   "except4": "당신의 우선순위",
   "get_h2": "포함 내용",
-  "get_sub": "워크플로 최적화 툴 전부와 우리의 혁신.",
+  "get_sub": "워크플로 최적화 툴 전부와 우리의 혁신, 평생 업데이트 포함.",
   "get_f1": "평생 지원 및 업데이트",
   "get_f2": "전체 소스 포함",
   "get1_h": "우리의 CLAUDE.md와 에이전트 규칙 전체",
@@ -136,5 +136,7 @@
   "show2_p": "곡을 분석하고 타점에 맞춰 모든 샷을 계획합니다.",
   "show3_p": "우리 게임이 돌아가는 디자인, 워크플로, 최적화 에셋.",
   "t3_done": "곡 하나에 맞춰 샷 64개 계획",
-  "more_label": "더 읽기"
+  "more_label": "더 읽기",
+  "who_h": "우리는 누구인가요?",
+  "who_p": "<a href='https://www.linkedin.com/in/aaron-michael-frost/'>전 Blizzard 툴 엔지니어</a>가 이끄는 스튜디오입니다. <b>인기 있는 Unity용 멀티플레이 네트워킹 에셋</b>과 <b>Product Hunt 1위에 오른 생성형 AI 앱</b>도 출시했습니다."
 }

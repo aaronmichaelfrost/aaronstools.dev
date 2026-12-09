@@ -2,11 +2,11 @@
   "_name": "Deutsch",
   "title": "Sigma Labs Pro Tools: KI-Toolkit für Unity-Spiele",
   "meta_description": "Dein Onkel und dein Cousin raiden Steam. Unsere Claude-Agent-Pipeline und 10 Produktionstools für Unity, hinter einem 184.000-$-Launch. Einmalig 99 $, lebenslanger Zugang.",
-  "og_description": "Wir bauen Tools, die sie moggen. Das Rezept hinter unserem 184.000-$-Launch im Oktober 2026 und 2 kommenden Titeln. Einmalig 99 $.",
+  "og_description": "Wir haben Tools gebaut, die sie moggen. Das Rezept hinter unserem 184.000-$-Launch im Oktober 2026 und 2 kommenden Titeln. Einmalig 99 $.",
   "language": "Sprache",
   "nav_buy": "Deins für 99 $",
   "headline": "Dein Onkel und dein Cousin raiden Steam! 🥳",
-  "hero_line": "Wir bauen Tools, die sie <span class='hl'>moggen</span>.",
+  "hero_line": "Wir haben Tools gebaut, die sie <span class='hl'>moggen</span>.",
   "product_name": "Sigma Labs Pro Tools - Lebenslanger Zugang",
   "product_line": "Das Rezept hinter unserem 184.000-$-Launch im Oktober 2026 und 2 kommenden Titeln.",
   "lead_before": "Allein in Unity in 4 Monaten gebaut von einem ",
@@ -59,7 +59,7 @@
   "except3": "Entscheiden, was sich verkauft",
   "except4": "Deine Prioritäten",
   "get_h2": "Was du bekommst",
-  "get_sub": "Alle Tools zur Workflow-Optimierung und unsere Innovationen.",
+  "get_sub": "Lebenslange Updates für alle Tools zur Workflow-Optimierung und unsere Innovationen.",
   "get_f1": "Lebenslanger Support und Updates",
   "get_f2": "Kompletter Quellcode inklusive",
   "get1_h": "Unsere komplette CLAUDE.md / Agent-Regeln",
@@ -136,5 +136,7 @@
   "show2_p": "Liest deinen Song und plant jede Einstellung auf seine Akzente.",
   "show3_p": "Die Assets für Design, Workflow und Optimierung, auf denen unsere Spiele laufen.",
   "t3_done": "64 Einstellungen auf einen Song geplant",
-  "more_label": "Mehr lesen"
+  "more_label": "Mehr lesen",
+  "who_h": "Wer sind wir?",
+  "who_p": "Ein Studio unter der Leitung eines <a href='https://www.linkedin.com/in/aaron-michael-frost/'>ehemaligen Tools-Engineers bei Blizzard</a>, der außerdem ein <b>beliebtes Multiplayer-Networking-Asset für Unity</b> und eine <b>GenAI-App auf Platz 1 bei Product Hunt</b> veröffentlicht hat."
 }

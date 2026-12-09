@@ -2,11 +2,11 @@
   "_name": "English",
   "title": "Sigma Labs Pro Tools: AI toolkit for shipping Unity games",
   "meta_description": "Your uncle and cousin are raiding Steam. Our Claude agent pipeline and 10 production tools for Unity, behind a $184k launch. $99 once, lifetime access.",
-  "og_description": "We make tools to mog them. The sauce behind our $184,000 Oct ’26 launch and 2 upcoming titles. $99 once.",
+  "og_description": "We made tools to mog them. The sauce behind our $184,000 Oct ’26 launch and 2 upcoming titles. $99 once.",
   "language": "Language",
   "nav_buy": "Own · $99",
   "headline": "Your uncle and cousin are raiding Steam! 🥳",
-  "hero_line": "We make tools to <span class='hl'>mog</span> them.",
+  "hero_line": "We made tools to <span class='hl'>mog</span> them.",
   "product_name": "Sigma Labs Pro Tools - Lifetime Access",
   "product_line": "The sauce behind our $184,000 Oct ’26 launch and 2 upcoming titles.",
   "lead_before": "Made solo in Unity in 4 months by an ",
@@ -59,7 +59,7 @@
   "except3": "Deciding what sells",
   "except4": "Your priorities",
   "get_h2": "What you get",
-  "get_sub": "All workflow optimization tools and innovations.",
+  "get_sub": "Lifetime updates for all workflow optimization tools and innovations.",
   "get_f1": "Lifetime support and updates",
   "get_f2": "Full source included",
   "get1_h": "Our entire CLAUDE.md / agent rules",
@@ -136,5 +136,7 @@
   "show2_p": "Maps your song and plans every shot to its hits.",
   "show3_p": "The design, workflow and optimization assets our games run on.",
   "t3_done": "64 shots planned to one song",
-  "more_label": "Read more"
+  "more_label": "Read more",
+  "who_h": "Who are we?",
+  "who_p": "A studio led by an <a href='https://www.linkedin.com/in/aaron-michael-frost/'>ex-Blizzard tools engineer</a> who also shipped a <b>popular multiplayer networking asset for Unity</b> and a <b>#1 Product Hunt GenAI app</b>."
 }

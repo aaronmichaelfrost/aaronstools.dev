@@ -2,11 +2,11 @@
   "_name": "简体中文",
   "title": "Sigma Labs Pro Tools：用 AI 发布 Unity 游戏的工具包",
   "meta_description": "你的叔叔和表哥正在突袭 Steam。我们的 Claude 智能体流程和 10 款 Unity 生产工具，支撑了 18.4 万美元的首发。$99 一次买断，终身使用。",
-  "og_description": "我们做工具，把他们 mog 掉。支撑我们 2026 年 10 月 18.4 万美元首发和 2 款新作的秘方。$99 一次买断。",
+  "og_description": "我们做了工具，把他们 mog 掉。支撑我们 2026 年 10 月 18.4 万美元首发和 2 款新作的秘方。$99 一次买断。",
   "language": "语言",
   "nav_buy": "$99 拥有",
   "headline": "你的叔叔和表哥正在突袭 Steam！🥳",
-  "hero_line": "我们做工具，把他们 <span class='hl'>mog</span> 掉。",
+  "hero_line": "我们做了工具，把他们 <span class='hl'>mog</span> 掉。",
   "product_name": "Sigma Labs Pro Tools - 终身使用权",
   "product_line": "支撑我们 2026 年 10 月 18.4 万美元首发和 2 款新作的秘方。",
   "lead_before": "由一位",
@@ -59,7 +59,7 @@
   "except3": "决定什么好卖",
   "except4": "你的优先级",
   "get_h2": "你会得到",
-  "get_sub": "全部工作流优化工具，外加我们的创新。",
+  "get_sub": "全部工作流优化工具和我们的创新，终身更新。",
   "get_f1": "终身支持与更新",
   "get_f2": "包含完整源码",
   "get1_h": "我们完整的 CLAUDE.md 和智能体规则",
@@ -136,5 +136,7 @@
   "show2_p": "解析你的音乐，按节拍规划每个镜头。",
   "show3_p": "支撑我们游戏的设计、工作流和优化类资源。",
   "t3_done": "为一首曲子规划了 64 个镜头",
-  "more_label": "了解更多"
+  "more_label": "了解更多",
+  "who_h": "我们是谁？",
+  "who_p": "由一位<a href='https://www.linkedin.com/in/aaron-michael-frost/'>前暴雪工具工程师</a>带领的工作室，他还发布过一款<b>广受欢迎的 Unity 多人联网资源</b>，以及一款<b>登上 Product Hunt 第一名的生成式 AI 应用</b>。"
 }
