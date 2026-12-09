@@ -23,7 +23,7 @@ B96 = "C:/Users/twolo/AppData/Local/Temp/claude/6cee06f0bd3ba68e/35226479-c768-4
 UI = [B96 + "5_card_mountain_picked.png",
       "C:/Dev/chicken-stage/shopd4/show/1_shop.jpg",
       "C:/Dev/chicken-stage/d4hud/shots/page2/2_break_row.png",
-      "C:/Dev/chicken-stage/loadscreens/page7/1_game_map_meadow.jpg",
+      ("C:/Users/twolo/Downloads/MOGGED-Trailer-Xbox-CLEAN.mp4", 1.36),   # MOGGED's trailer: the last frames of its first shot (the mirror), before the cut at 1.40 s
       "C:/Dev/chicken-stage/menusd4b/page/3_accessibility_1C.jpg",
       "C:/Dev/chicken-stage/loadscreens/page7/3_game_single_bear.jpg"]
 W, H = 1120, 630
@@ -179,7 +179,13 @@ def tools():
 
 def ui():
     from PIL import Image
+    import subprocess
+    import tempfile
     for i, p in enumerate(UI, 1):
+        if isinstance(p, tuple):                      # a frame of a video: (file, seconds)
+            shot = os.path.join(tempfile.gettempdir(), "show-frame-%d.png" % i)
+            subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-ss", str(p[1]), "-i", p[0], "-frames:v", "1", shot], check=True)
+            p = shot
         im = Image.open(p).convert("RGB")
         w, h = im.size
         if abs(w / h - 16 / 9) > 0.01:              # centre crop to 16:9
