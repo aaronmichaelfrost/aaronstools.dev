@@ -12,8 +12,15 @@
 <meta property="og:url" content="https://aaronstools.dev{{path}}">
 <meta property="og:title" content="{{headline}}">
 <meta property="og:description" content="{{og_description}}">
-<meta property="og:image" content="https://aaronstools.dev/img/og-tools.png">
+<meta property="og:site_name" content="Sigma Labs Pro Tools">
+<meta property="og:image" content="https://aaronstools.dev/img/og-tools.png?v=3">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{og_alt}}">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{headline}}">
+<meta name="twitter:description" content="{{og_description}}">
+<meta name="twitter:image" content="https://aaronstools.dev/img/og-tools.png?v=3">
 <meta name="theme-color" content="#09090b">
 <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
 <script>
@@ -82,7 +89,6 @@
 <section>
   <div class="wrap">
     <h2>{{get_h2}}</h2>
-    <div class="prod-head"><span class="prod-ic big">{{icon:lu-sigma-flask}}</span><b>{{product_name}}</b></div>
     <p class="prod-sub">{{get_sub}}</p>
     <p class="prod-facts"><span>{{get_f1}}</span><span>{{get_f2}}</span><span>{{get_f3}}</span></p>
     <figure class="pick-demo"><div class="pv shot-pv"><img src="/img/f4-fixed.webp" width="1273" height="458" alt="{{f4_alt}}"></div><figcaption>{{t1_p}}</figcaption></figure>
@@ -294,7 +300,7 @@
     var items = [].slice.call(box.children), n = items.length;
     if (n < 2) return;
     if (box.getAttribute("data-car") === "phone" && !window.matchMedia("(max-width: 900px)").matches) return;  // a row on wide screens
-    var at = 0, prev = [], hover = false, seen = false, user = 0, shown = {}, acc = 0, cool = 0, done = false, manual = false;
+    var at = 0, prev = [], hover = false, seen = false, user = 0, shown = {}, acc = 0, done = false, manual = false, lastW = 0, stepped = false, hold = false, tStep = 0;
     box.classList.add("car-on");
     var dots = document.createElement("div");
     dots.className = "car-dots";
@@ -335,7 +341,7 @@
       var h = 0;
       items.forEach(function (it) { h = Math.max(h, it.offsetHeight); });
       items.forEach(function (it) { it.style.height = h + "px"; });
-      box.style.height = (h + 36) + "px";
+      box.style.height = (h + 78) + "px";  // room under the cards for their shadow (the box clips)
     }
     lay(true); measure();
     window.addEventListener("resize", measure);
@@ -357,17 +363,21 @@
     });
     // with the pointer over it, the wheel steps through the cards and the page holds still until every card has been in focus
     function mark() { shown[at] = 1; var c = 0; for (var k in shown) c++; if (c >= n) done = true; }
-    box.addEventListener("wheel", function (e) {
+box.addEventListener("wheel", function (e) {
       if (e.ctrlKey || Math.abs(e.deltaY) <= Math.abs(e.deltaX)) return;
-      var now = Date.now();
-      if (done && now >= cool) return;  // been through them all: the page scrolls on
+      var now = Date.now(), fresh = now - lastW > 160;  // a new gesture: the last one's inertia has died away
+      lastW = now;
+      if (fresh) { stepped = false; hold = false; acc = 0; }
+      if (done && !hold) return;                 // been through them all: the page scrolls on
       e.preventDefault();
-      if (done || now < cool) return;
+      if (done) return;                          // the gesture that showed the last card doesn't also move the page
+      if (stepped && now - tStep < 900) return;  // one card per gesture (a long, held scroll steps again after 0.9 s)
       acc += e.deltaY;
-      if (Math.abs(acc) < 30) return;
+      if (Math.abs(acc) < 20) return;
       var dir = acc > 0 ? 1 : -1;
-      acc = 0; cool = now + 420; manual = true; user = now;
+      acc = 0; stepped = true; tStep = now; manual = true; user = now;
       mark(); go(at + dir); mark();
+      if (done) hold = true;
     }, { passive: false });
     // scrolling past it (pointer elsewhere) steps through the cards: the first as it comes in at the bottom, the last as it leaves
     window.addEventListener("scroll", function () {

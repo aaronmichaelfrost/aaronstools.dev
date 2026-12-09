@@ -1,0 +1,94 @@
+<!doctype html>
+<!-- The link preview picture (1200 x 630), drawn with the page's own look. Render it with a real browser at that size:
+       node ~/.turf/cdp.mjs "http://127.0.0.1:8790/src/og.html" 1200 630 '[{"wait":1500},{"shot":"og-tools.png"}]'
+     ?logo=<image url> puts a logo in the corner instead of the name (the Sigma Labs copy), ?site=<domain> the address. -->
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap">
+<style>
+  html, body { margin: 0; }
+  body { width: 1200px; height: 630px; overflow: hidden; position: relative; background: #09090b; color: #f4f4f5;
+         font-family: Geist, system-ui, sans-serif; }
+  .dots { position: absolute; inset: 0; background: radial-gradient(circle, rgba(255, 255, 255, 0.07) 1px, transparent 1.6px) 0 0 / 22px 22px; }
+  .glow { position: absolute; left: 50%; top: -260px; width: 900px; height: 520px; transform: translateX(-50%);
+          background: radial-gradient(ellipse, rgba(255, 59, 47, 0.13), transparent 65%); }
+  .brand { position: absolute; left: 44px; top: 34px; font-size: 22px; font-weight: 600; letter-spacing: -0.01em; }
+  .brand img { height: 36px; display: block; }
+  .site { position: absolute; right: 44px; top: 40px; font-size: 17px; color: #a1a1aa; }
+  h1 { position: absolute; left: 0; right: 0; top: 84px; margin: 0; text-align: center; font-size: 66px; line-height: 1.06;
+       font-weight: 700; letter-spacing: -0.04em; }
+  svg.chart { position: absolute; left: 0; top: 240px; width: 1200px; height: 200px; overflow: visible; }
+  .n { font-weight: 650; fill: #fff; letter-spacing: -0.02em; }
+  .u { font-size: 0.55em; font-weight: 500; fill: #a1a1aa; }
+  .line { position: absolute; left: 0; right: 0; top: 452px; text-align: center; font-size: 37px; font-weight: 650; letter-spacing: -0.03em; }
+  .line mark { background: #f4f4f5; color: #0b0b0d; padding: 0 10px; border-radius: 8px; }
+  .prod { position: absolute; left: 50%; top: 528px; transform: translateX(-50%); display: flex; align-items: center; gap: 10px;
+          padding: 11px 24px 11px 18px; border-radius: 999px; font-size: 21px; font-weight: 650; white-space: nowrap;
+          background: rgba(255, 255, 255, 0.05); box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.3), inset 0 0 0 1px rgba(255, 255, 255, 0.1); }
+  .prod svg { width: 24px; height: 24px; }
+  .prod span { color: #a1a1aa; font-weight: 500; margin-left: 6px; }
+  .mog { position: absolute; bottom: -78px; width: 214px; }
+  .mog.a { left: -6px; } .mog.b { right: -4px; width: 196px; bottom: -70px; }
+</style></head>
+<body>
+<div class="dots"></div><div class="glow"></div>
+<svg width="0" height="0" style="position:absolute"><defs><linearGradient id="mog-g" x1="0" y1="0" x2="0" y2="260" gradientUnits="userSpaceOnUse">
+  <stop offset="0" stop-color="#34343c"/><stop offset="0.55" stop-color="#1d1d22"/><stop offset="1" stop-color="#09090b"/></linearGradient></defs></svg>
+<svg class="mog a" viewBox="0 0 240 260"><g fill="url(#mog-g)"><path d="M8 260C8 196 52 176 92 166L92 136L148 136L148 166C188 176 232 196 232 260Z"/><path d="M70 82C70 42 92 24 120 24C148 24 170 42 170 82C170 120 150 148 120 148C90 148 70 120 70 82Z"/><path d="M62 64C64 34 92 14 122 14C152 14 174 30 178 54L200 61C203 68 198 72 191 72L66 72C61 72 60 68 62 64Z"/></g><rect x="54" y="78" width="132" height="25" rx="2" fill="#000"/></svg>
+<svg class="mog b" viewBox="0 0 240 260"><g fill="url(#mog-g)"><path d="M22 260C22 206 60 186 96 176L98 146L142 146L144 176C180 186 218 206 218 260Z"/><path d="M74 178C82 150 158 150 166 178Z"/><path d="M76 90C76 54 94 36 120 36C146 36 164 54 164 90C164 124 146 150 120 150C94 150 76 124 76 90Z"/><path d="M70 78C62 42 94 18 124 24C136 14 152 20 154 30C174 36 178 62 170 80C162 62 148 54 128 56C108 52 86 60 70 78Z"/></g><rect x="58" y="84" width="124" height="23" rx="2" fill="#000"/></svg>
+<div class="brand" id="brand">Aaron Frost</div>
+<div class="site" id="site">aaronstools.dev</div>
+<h1>Your uncle and cousin<br>are coming to Steam! 🥳</h1>
+<svg class="chart" id="chart" viewBox="0 0 1200 200"></svg>
+<div class="line">We have tools to <mark>mog</mark> their slop into the void.</div>
+<div class="prod"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 14.2c1.4-.9 2.7-.9 4.1 0s2.7.9 4.1 0l2 3.6a1.1 1.1 0 0 1-.95 1.65H6.85a1.1 1.1 0 0 1-.95-1.65z" fill="#fff" stroke="none"/><circle cx="12.7" cy="10.9" r="0.95" fill="#fff" stroke="none"/><circle cx="11.2" cy="8.3" r="0.6" fill="#fff" stroke="none"/><path d="M9 3h6"/><path d="M10.2 3v5.4L4.8 17.7a1.9 1.9 0 0 0 1.65 2.8h11.1a1.9 1.9 0 0 0 1.65-2.8L13.8 8.4V3"/></svg>Sigma Labs Pro Tools - Lifetime Access<span>$99 once</span></div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search);
+  if (q.get("logo")) document.getElementById("brand").innerHTML = '<img src="' + q.get("logo") + '" alt="">';
+  if (q.get("site")) document.getElementById("site").textContent = q.get("site");
+  // new games on Steam each month, Jan 2024 .. Nov 2026 (SteamDB), as on the page (flood.js)
+  var V = [1236,1465,1416,1377,1577,1441,1570,1677,1442,1798,1792,1615,1487,1410,1861,1791,1710,1678,1856,1784,1626,2032,2150,1772,
+           1608,1750,2409,2219,1914,2094,2616,2788,2917,3867,5584];
+  var NS = "http://www.w3.org/2000/svg", svg = document.getElementById("chart"), x0 = 150, x1 = 1050, top = 22, base = 184;
+  function el(n, a) { var e = document.createElementNS(NS, n); for (var k in a) e.setAttribute(k, a[k]); svg.appendChild(e); return e; }
+  var p = V.map(function (v, i) { return [x0 + i * (x1 - x0) / (V.length - 1), top + (1 - v / (5584 * 1.05)) * (base - top)]; });
+  function smooth(p) {  // monotone cubic, as on the page
+    var n = p.length, dx = [], m = [], t = [], i;
+    for (i = 0; i < n - 1; i++) { dx[i] = p[i + 1][0] - p[i][0]; m[i] = (p[i + 1][1] - p[i][1]) / dx[i]; }
+    t[0] = m[0]; t[n - 1] = m[n - 2];
+    for (i = 1; i < n - 1; i++) t[i] = m[i - 1] * m[i] <= 0 ? 0 : (m[i - 1] + m[i]) / 2;
+    for (i = 0; i < n - 1; i++) {
+      if (m[i] === 0) { t[i] = t[i + 1] = 0; continue; }
+      var a = t[i] / m[i], b = t[i + 1] / m[i], s = a * a + b * b;
+      if (s > 9) { var k = 3 / Math.sqrt(s); t[i] = k * a * m[i]; t[i + 1] = k * b * m[i]; }
+    }
+    var d = "M" + p[0][0].toFixed(1) + "," + p[0][1].toFixed(1);
+    for (i = 0; i < n - 1; i++) {
+      var h = dx[i] / 3;
+      d += " C" + (p[i][0] + h).toFixed(1) + "," + (p[i][1] + h * t[i]).toFixed(1) + " " + (p[i + 1][0] - h).toFixed(1) + "," +
+        (p[i + 1][1] - h * t[i + 1]).toFixed(1) + " " + p[i + 1][0].toFixed(1) + "," + p[i + 1][1].toFixed(1);
+    }
+    return d;
+  }
+  var defs = el("defs", {});
+  defs.innerHTML = '<linearGradient id="lg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a6aab2"/><stop offset="0.86" stop-color="#a6aab2"/>' +
+    '<stop offset="0.955" stop-color="#ff3b2f"/><stop offset="1" stop-color="#ff3b2f"/></linearGradient>' +
+    '<linearGradient id="ag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff3b2f" stop-opacity="0.34"/><stop offset="1" stop-color="#ff3b2f" stop-opacity="0"/></linearGradient>' +
+    '<linearGradient id="fade" x1="' + x0 + '" y1="0" x2="' + x1 + '" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity="0"/>' +
+    '<stop offset="0.84" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity="1"/></linearGradient>' +
+    '<mask id="mk"><rect x="0" y="0" width="1200" height="200" fill="url(#fade)"/></mask>';
+  var curve = smooth(p), last = p[p.length - 1];
+  el("path", { d: curve + " L" + last[0] + "," + base + " L" + p[0][0] + "," + base + " Z", fill: "url(#ag)", mask: "url(#mk)" });
+  el("path", { d: curve, fill: "none", stroke: "url(#lg)", "stroke-width": 4, "stroke-linecap": "round" });
+  el("circle", { cx: last[0], cy: last[1], r: 13, fill: "none", stroke: "#ff3b2f", "stroke-width": 2, opacity: 0.5 });
+  el("circle", { cx: last[0], cy: last[1], r: 6, fill: "#ff3b2f" });
+  function label(x, y, n, size, anchor) {
+    var t = el("text", { x: x, y: y, class: "n", "font-size": size, "text-anchor": anchor });
+    t.textContent = n;
+    var u = document.createElementNS(NS, "tspan"); u.setAttribute("class", "u"); u.setAttribute("dx", 3); u.textContent = "new Steam games /mo"; t.appendChild(u);
+  }
+  label(last[0] - 24, last[1] + 12, "5,584", 34, "end");
+  var s0 = el("text", { x: p[0][0], y: p[0][1] - 14, class: "n", "font-size": 20 }); s0.textContent = "1,236";
+})();
+</script>
+</body></html>
