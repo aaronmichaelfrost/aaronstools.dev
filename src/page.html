@@ -40,12 +40,13 @@
 </head>
 <body>
 <canvas class="field" aria-hidden="true"></canvas>
+<span class="live-tag" aria-hidden="true" hidden><i></i>LIVE</span>
 
 <header class="bar">
   <div class="wrap">
     <a class="brand" href="https://aaronfrost.net">Aaron Frost</a>
     <nav>
-      <label class="lang"><span class="sr">{{language}}</span><select aria-label="{{language}}" onchange="try{localStorage.setItem('lang',this.value)}catch(e){};location.href={{pages_json}}[this.value]+location.search">{{lang_options}}</select></label>
+      <label class="lang">{{icon:lu-globe}}<span class="sr">{{language}}</span><select aria-label="{{language}}" onchange="try{localStorage.setItem('lang',this.value)}catch(e){};location.href={{pages_json}}[this.value]+location.search">{{lang_options}}</select></label>
       <span class="li"><a href="https://www.linkedin.com/in/aaron-michael-frost/">LinkedIn</a>{{li_card_right}}</span><a class="buy-btn small" href="https://buy.polar.sh/polar_cl_3QCJ0bcfAxyvWofvG1XuPGyaEI0o0SRxFnaBB1ROa24">{{nav_buy}}</a>
     </nav>
   </div>
@@ -57,15 +58,15 @@
   <div class="wrap center">
     <h1>{{headline}}</h1>
   </div>
-  <figure class="flood" id="flood" data-lang="{{html_lang}}" data-per-month="{{chart_per_month}}" data-released="{{chart_released}}" data-launch="{{chart_launch}}" data-launch-short="{{chart_launch_short}}" data-total="{{chart_total}}" data-projected="{{chart_projected}}">
-    <figcaption class="flood-label">{{icon:si-steam}}<span>{{chart_caption}}</span><a href="https://steamdb.info/stats/releases/">SteamDB</a></figcaption>
+  <figure class="flood" id="flood" data-lang="{{html_lang}}" data-per-month="{{chart_per_month}}" data-released="{{chart_released}}" data-vs="{{chart_vs}}" data-projected="{{chart_projected}}">
+    <figcaption class="flood-label"><span>{{chart_caption}}</span><span class="sep" aria-hidden="true"></span><a href="https://steamdb.info/stats/releases/">{{icon:si-steam}}SteamDB</a></figcaption>
     <svg class="chart" role="img" aria-label="{{chart_alt}}"></svg>
     <div class="flood-tip"></div>
   </figure>
   <div class="wrap center">
     <p class="hero-line">{{hero_line}}</p>
-    <p class="product-line">{{product_line}}</p>
-    <ul class="points"><li>{{icon:lu-check}}<span>{{proof1}}</span></li><li>{{icon:lu-check}}<span>{{proof2}}</span></li></ul>
+    <p class="product-line"><span class="prod-ic">{{icon:lu-package}}</span><b>{{product_name}}</b></p>
+    <p class="product-sub">{{product_line}}</p>
     <div class="cta stack">
       <a class="buy-btn big" href="https://buy.polar.sh/polar_cl_3QCJ0bcfAxyvWofvG1XuPGyaEI0o0SRxFnaBB1ROa24">{{buy}}</a>
       <div class="cta-meta"><span class="terms">{{terms}}</span>{{pay_inline}}</div>
@@ -155,32 +156,33 @@
 <section class="reveal">
   <div class="wrap">
     <h2>{{get_h2}}</h2>
-    <p class="sub">{{get_sub}}</p>
-    <div class="pick" style="--n: 15">
+    <div class="prod-head"><span class="prod-ic big">{{icon:lu-package}}</span><div><b>{{product_name}}</b><span>{{get_sub}}</span></div></div>
+    <div class="pick" style="--n: 16">
       <button class="pk on" type="button" aria-expanded="true" aria-controls="pp1"><span class="pi">{{icon:lu-bot}}</span><span>{{get1_h}}</span></button>
       <div class="pp on" id="pp1"><div class="pv ic-pv">{{icon:lu-bot}}</div><div class="pt"><h3>{{get1_h}}</h3><p>{{get1_p}}</p></div></div>
-      <button class="pk" type="button" aria-expanded="false" aria-controls="pp2"><span class="pi">{{icon:lu-bug}}</span><span>{{t1_h}}</span></button>
+      <button class="pk grp" type="button" aria-expanded="false" data-first="pp2"><span class="pi">{{icon:lu-wrench}}</span><span>{{get2_h}}</span><span class="chev">{{icon:lu-chevron-down}}</span></button>
+      <button class="pk sub" type="button" aria-expanded="false" aria-controls="pp2"><span class="pi">{{icon:lu-bug}}</span><span>{{t1_h}}</span></button>
       <div class="pp" id="pp2"><div class="pv shot-pv"><img src="/img/f4-fixed.webp" width="1273" height="458" alt="{{f4_alt}}"></div><div class="pt"><h3>{{t1_h}}</h3><p>{{t1_p}}</p></div></div>
-      <button class="pk" type="button" aria-expanded="false" aria-controls="pp3"><span class="pi">{{icon:lu-audio-waveform}}</span><span>{{sf_h}}</span></button>
+      <button class="pk sub" type="button" aria-expanded="false" aria-controls="pp3"><span class="pi">{{icon:lu-audio-waveform}}</span><span>{{sf_h}}</span></button>
       <div class="pp" id="pp3"><div class="pv shot-pv"><img src="/img/sound-finder.webp" width="1316" height="904" alt="{{sf_alt}}"></div><div class="pt"><h3>{{sf_h}}</h3><p>{{sf_p}}</p><p class="pn">{{need4}}</p></div></div>
-      <button class="pk" type="button" aria-expanded="false" aria-controls="pp4"><span class="pi">{{icon:lu-palette}}</span><span>{{get3_h}}</span></button>
-      <div class="pp" id="pp4"><div class="pv ic-pv">{{icon:lu-palette}}</div><div class="pt"><h3>{{get3_h}}</h3><p>{{get3_p}}</p><p class="pn">{{need5}}</p></div></div>
-      <button class="pk" type="button" aria-expanded="false" aria-controls="pp5"><span class="pi">{{icon:lu-clapperboard}}</span><span>{{t3_h}}</span></button>
-      <div class="pp" id="pp5"><div class="pv ic-pv">{{icon:lu-clapperboard}}</div><div class="pt"><h3>{{t3_h}}</h3><p>{{t3_p}}</p></div></div>
-      <button class="pk" type="button" aria-expanded="false" aria-controls="pp6"><span class="pi">{{icon:lu-list-checks}}</span><span>{{t4_h}}</span></button>
-      <div class="pp" id="pp6"><div class="pv ic-pv">{{icon:lu-list-checks}}</div><div class="pt"><h3>{{t4_h}}</h3><p>{{t4_p}}</p></div></div>
-      <button class="pk" type="button" aria-expanded="false" aria-controls="pp7"><span class="pi">{{icon:lu-message-square-text}}</span><span>{{t5_h}}</span></button>
-      <div class="pp" id="pp7"><div class="pv ic-pv">{{icon:lu-message-square-text}}</div><div class="pt"><h3>{{t5_h}}</h3><p>{{t5_p}}</p></div></div>
-      <button class="pk" type="button" aria-expanded="false" aria-controls="pp8"><span class="pi">{{icon:lu-layout-dashboard}}</span><span>{{t6_h}}</span></button>
-      <div class="pp" id="pp8"><div class="pv ic-pv">{{icon:lu-layout-dashboard}}</div><div class="pt"><h3>{{t6_h}}</h3><p>{{t6_p}}</p></div></div>
-      <button class="pk" type="button" aria-expanded="false" aria-controls="pp9"><span class="pi">{{icon:lu-languages}}</span><span>{{t7_h}}</span></button>
-      <div class="pp" id="pp9"><div class="pv ic-pv">{{icon:lu-languages}}</div><div class="pt"><h3>{{t7_h}}</h3><p>{{t7_p}}</p></div></div>
-      <button class="pk" type="button" aria-expanded="false" aria-controls="pp10"><span class="pi">{{icon:lu-video}}</span><span>{{t8_h}}</span></button>
-      <div class="pp" id="pp10"><div class="pv ic-pv">{{icon:lu-video}}</div><div class="pt"><h3>{{t8_h}}</h3><p>{{t8_p}}</p></div></div>
-      <button class="pk" type="button" aria-expanded="false" aria-controls="pp11"><span class="pi">{{icon:lu-newspaper}}</span><span>{{t9_h}}</span></button>
-      <div class="pp" id="pp11"><div class="pv ic-pv">{{icon:lu-newspaper}}</div><div class="pt"><h3>{{t9_h}}</h3><p>{{t9_p}}</p></div></div>
-      <button class="pk" type="button" aria-expanded="false" aria-controls="pp12"><span class="pi">{{icon:lu-refresh-cw}}</span><span>{{t10_h}}</span></button>
-      <div class="pp" id="pp12"><div class="pv ic-pv">{{icon:lu-refresh-cw}}</div><div class="pt"><h3>{{t10_h}}</h3><p>{{t10_p}}</p></div></div>
+      <button class="pk sub" type="button" aria-expanded="false" aria-controls="pp4"><span class="pi">{{icon:lu-clapperboard}}</span><span>{{t3_h}}</span></button>
+      <div class="pp" id="pp4"><div class="pv ic-pv">{{icon:lu-clapperboard}}</div><div class="pt"><h3>{{t3_h}}</h3><p>{{t3_p}}</p></div></div>
+      <button class="pk sub" type="button" aria-expanded="false" aria-controls="pp5"><span class="pi">{{icon:lu-list-checks}}</span><span>{{t4_h}}</span></button>
+      <div class="pp" id="pp5"><div class="pv ic-pv">{{icon:lu-list-checks}}</div><div class="pt"><h3>{{t4_h}}</h3><p>{{t4_p}}</p></div></div>
+      <button class="pk sub" type="button" aria-expanded="false" aria-controls="pp6"><span class="pi">{{icon:lu-message-square-text}}</span><span>{{t5_h}}</span></button>
+      <div class="pp" id="pp6"><div class="pv ic-pv">{{icon:lu-message-square-text}}</div><div class="pt"><h3>{{t5_h}}</h3><p>{{t5_p}}</p></div></div>
+      <button class="pk sub" type="button" aria-expanded="false" aria-controls="pp7"><span class="pi">{{icon:lu-layout-dashboard}}</span><span>{{t6_h}}</span></button>
+      <div class="pp" id="pp7"><div class="pv ic-pv">{{icon:lu-layout-dashboard}}</div><div class="pt"><h3>{{t6_h}}</h3><p>{{t6_p}}</p></div></div>
+      <button class="pk sub" type="button" aria-expanded="false" aria-controls="pp8"><span class="pi">{{icon:lu-languages}}</span><span>{{t7_h}}</span></button>
+      <div class="pp" id="pp8"><div class="pv ic-pv">{{icon:lu-languages}}</div><div class="pt"><h3>{{t7_h}}</h3><p>{{t7_p}}</p></div></div>
+      <button class="pk sub" type="button" aria-expanded="false" aria-controls="pp9"><span class="pi">{{icon:lu-video}}</span><span>{{t8_h}}</span></button>
+      <div class="pp" id="pp9"><div class="pv ic-pv">{{icon:lu-video}}</div><div class="pt"><h3>{{t8_h}}</h3><p>{{t8_p}}</p></div></div>
+      <button class="pk sub" type="button" aria-expanded="false" aria-controls="pp10"><span class="pi">{{icon:lu-newspaper}}</span><span>{{t9_h}}</span></button>
+      <div class="pp" id="pp10"><div class="pv ic-pv">{{icon:lu-newspaper}}</div><div class="pt"><h3>{{t9_h}}</h3><p>{{t9_p}}</p></div></div>
+      <button class="pk sub" type="button" aria-expanded="false" aria-controls="pp11"><span class="pi">{{icon:lu-refresh-cw}}</span><span>{{t10_h}}</span></button>
+      <div class="pp" id="pp11"><div class="pv ic-pv">{{icon:lu-refresh-cw}}</div><div class="pt"><h3>{{t10_h}}</h3><p>{{t10_p}}</p></div></div>
+      <button class="pk" type="button" aria-expanded="false" aria-controls="pp12"><span class="pi">{{icon:lu-palette}}</span><span>{{get3_h}}</span></button>
+      <div class="pp" id="pp12"><div class="pv ic-pv">{{icon:lu-palette}}</div><div class="pt"><h3>{{get3_h}}</h3><p>{{get3_p}}</p><p class="pn">{{need5}}</p></div></div>
       <button class="pk" type="button" aria-expanded="false" aria-controls="pp13"><span class="pi">{{icon:lu-boxes}}</span><span>{{get4_h}}</span></button>
       <div class="pp" id="pp13"><div class="pv ic-pv">{{icon:lu-boxes}}</div><div class="pt"><h3>{{get4_h}}</h3><p>{{get4_p}}</p></div></div>
       <button class="pk" type="button" aria-expanded="false" aria-controls="pp14"><span class="pi">{{icon:lu-lightbulb}}</span><span>{{get5_h}}</span></button>
@@ -205,6 +207,19 @@
 
 <section class="reveal">
   <div class="wrap">
+    <h2>{{who_h2}}</h2>
+    <p class="who-not">{{who_not}}</p>
+    <ul class="notfor">
+      <li><span class="ni">{{icon:lu-mouse-pointer-click}}</span><span>{{who1}}</span></li>
+      <li><span class="ni">{{icon:lu-snail}}</span><span>{{who2}}</span></li>
+      <li><span class="ni">{{icon:lu-scissors}}</span><span>{{who3}}</span></li>
+      <li><span class="ni">{{icon:lu-ear-off}}</span><span>{{who4}}</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
     <h2>{{why_q}}</h2>
     <p class="sub">{{why_a}}</p>
     <ul class="reasons">
@@ -221,6 +236,7 @@
 <section class="reveal">
   <div class="wrap">
     <div class="offer">
+      <div class="offer-prod"><span class="prod-ic big">{{icon:lu-package}}</span><b>{{product_name}}</b></div>
       <div class="price"><span class="price-num">$99</span><small>{{once}}</small></div>
       <p>{{offer_p}}</p>
       <a class="buy-btn" href="https://buy.polar.sh/polar_cl_3QCJ0bcfAxyvWofvG1XuPGyaEI0o0SRxFnaBB1ROa24">{{buy}}</a>
@@ -240,16 +256,26 @@
 <script src="/field.js?v={{field_v}}"></script>
 <script>
 (function () {
-  // What you get: names only; picking one (hover or click on a wide screen, tap on a phone) opens its line and picture
+  // What you get: names only. Picking one (hover or click on a wide screen, tap on a phone) opens its line and picture.
+  // "10 production workflow tools" is one line until you pick it; then its tools open underneath it.
   var pick = document.querySelector(".pick");
   if (!pick) return;
-  var btns = [].slice.call(pick.querySelectorAll(".pk")), wide = window.matchMedia("(min-width: 901px)"), t;
+  var btns = [].slice.call(pick.querySelectorAll(".pk")), grp = pick.querySelector(".pk.grp");
+  var wide = window.matchMedia("(min-width: 901px)"), t;
   function panel(b) { return document.getElementById(b.getAttribute("aria-controls")); }
-  function set(b, open) { b.classList.toggle("on", open); b.setAttribute("aria-expanded", open ? "true" : "false"); panel(b).classList.toggle("on", open); }
+  function set(b, open) { b.classList.toggle("on", open); b.setAttribute("aria-expanded", open ? "true" : "false"); var p = panel(b); if (p) p.classList.toggle("on", open); }
+  function group(open) { pick.classList.toggle("open", open); grp.setAttribute("aria-expanded", open ? "true" : "false"); }
   function show(b, tap) {
-    var open = b.classList.contains("on");
-    if (open) { if (tap && !wide.matches) set(b, false); return; }
-    btns.forEach(function (o) { if (o !== b) set(o, false); });
+    if (b === grp) {
+      var opening = !pick.classList.contains("open");
+      if (!opening && !tap) return;
+      group(opening);
+      if (opening) show(btns[btns.indexOf(grp) + 1]);
+      return;
+    }
+    if (!b.classList.contains("sub")) group(false);
+    if (b.classList.contains("on")) { if (tap && !wide.matches) set(b, false); return; }
+    btns.forEach(function (o) { if (o !== b && o !== grp) set(o, false); });
     set(b, true);
   }
   btns.forEach(function (b) {
