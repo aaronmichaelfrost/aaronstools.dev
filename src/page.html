@@ -42,8 +42,6 @@
 <canvas class="field" aria-hidden="true"></canvas>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="lg" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.006 0.009" numOctaves="2" seed="7" result="n"/><feGaussianBlur in="n" stdDeviation="3" result="s"/><feDisplacementMap in="SourceGraphic" in2="s" scale="26" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="mog-g" x1="0" y1="0" x2="0" y2="260" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#34343c"/><stop offset="0.55" stop-color="#1d1d22"/><stop offset="1" stop-color="#09090b"/></linearGradient></defs></svg>
-<span class="live-tag" aria-hidden="true" hidden><i></i></span>
-<div class="led-cap" hidden><span>{{chart_caption}}</span><span class="sep" aria-hidden="true"></span><a href="https://steamdb.info/stats/releases/">{{icon:si-steam}}SteamDB</a><span class="sep" aria-hidden="true"></span><b class="vs"></b></div>
 
 <header class="bar">
   <div class="wrap">
@@ -61,7 +59,7 @@
   <div class="wrap center">
     <h1>{{headline}}</h1>
   </div>
-  <figure class="flood" id="flood" data-lang="{{html_lang}}" data-per-month="{{chart_per_month}}" data-released="{{chart_released}}" data-vs="{{chart_vs}}" data-mo="{{chart_mo}}">
+  <figure class="flood" id="flood" data-lang="{{html_lang}}" data-per-month="{{chart_per_month}}" data-released="{{chart_released}}" data-mo="{{chart_mo}}">
     <figcaption class="flood-label"><span>{{chart_caption_month}}</span><span class="sep" aria-hidden="true"></span><a href="https://steamdb.info/stats/releases/">{{icon:si-steam}}SteamDB</a></figcaption>
     <svg class="chart" role="img" aria-label="{{chart_alt}}"></svg>
     <div class="flood-tip"></div>
