@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="{{html_lang}}">
+<head>
+<meta charset="utf-8">
+<!-- Line icons: Lucide (ISC license, lucide.dev). Brand marks: Simple Icons (CC0, simpleicons.org); each mark belongs to its owner. -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}} | Aaron Frost</title>
+<meta name="description" content="{{meta_description}}">
+<link rel="canonical" href="https://aaronstools.dev{{path}}">
+{{hreflang}}
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aaronstools.dev{{path}}">
+<meta property="og:title" content="{{headline}}">
+<meta property="og:description" content="{{og_description}}">
+<meta property="og:image" content="https://aaronstools.dev/img/og-tools.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#09090b">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<script>
+// Language: a language picked from the menu sticks; a first visit to the main address follows the browser's language.
+(function () {
+  var here = "{{code}}", pages = {{pages_json}}, want = null;
+  try { want = localStorage.getItem("lang"); } catch (e) {}
+  if (!want && here === "en" && location.pathname === "/") {
+    var langs = navigator.languages || [navigator.language || ""];
+    for (var i = 0; i < langs.length && !want; i++) {
+      var l = (langs[i] || "").toLowerCase();
+      if (l.indexOf("en") === 0) break;
+      if (l.indexOf("pt") === 0) want = "pt-br";
+      else if (pages[l.split("-")[0]]) want = l.split("-")[0];
+    }
+  }
+  if (want && want !== here && pages[want]) { window.__gdtGo = true; location.replace(pages[want] + location.search + location.hash); }
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/style.css?v={{css_v}}">
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="https://aaronfrost.net">Aaron Frost</a>
+    <nav>
+      <label class="lang"><span class="sr">{{language}}</span><select aria-label="{{language}}" onchange="try{localStorage.setItem('lang',this.value)}catch(e){};location.href={{pages_json}}[this.value]+location.search">{{lang_options}}</select></label>
+      <span class="li"><a href="https://www.linkedin.com/in/aaron-michael-frost/">LinkedIn</a>{{li_card_right}}</span><a class="buy-btn small" href="https://buy.polar.sh/polar_cl_3QCJ0bcfAxyvWofvG1XuPGyaEI0o0SRxFnaBB1ROa24">{{nav_buy}}</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<div class="hero">
+  <div class="wrap center">
+    <h1>{{headline}}</h1>
+  </div>
+  <figure class="flood" id="flood" data-lang="{{html_lang}}" data-per-month="{{chart_per_month}}" data-released="{{chart_released}}" data-launch="{{chart_launch}}" data-launch-short="{{chart_launch_short}}">
+    <figcaption class="flood-label">{{icon:si-steam}}<span>{{chart_caption}}</span><a href="https://steamdb.info/stats/releases/">SteamDB</a></figcaption>
+    <svg class="chart" role="img" aria-label="{{chart_alt}}"></svg>
+    <div class="flood-tip"></div>
+  </figure>
+  <div class="wrap center">
+    <p class="hero-line">{{hero_line}}</p>
+    <div class="cta center">
+      <a class="buy-btn" href="https://buy.polar.sh/polar_cl_3QCJ0bcfAxyvWofvG1XuPGyaEI0o0SRxFnaBB1ROa24">{{buy}}</a>
+      <div class="cta-meta"><span class="terms">{{terms}}</span>{{pay_inline}}</div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="works"><span class="works-label">{{works_with}}</span><span class="bi claude">{{icon:si-claude}}Claude Code</span><span class="bi">{{icon:si-googlegemini}}Google Antigravity</span><span class="bi">{{icon:si-openai}}OpenAI</span><span class="bi">{{icon:si-unity}}Unity</span><span class="bi">{{icon:si-steam}}Steam</span></div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <figure class="shot" style="margin:0">
+      <div class="frame"><img src="/img/f4-fixed.webp" width="1273" height="458" alt="{{f4_alt}}"></div>
+      <figcaption>{{f4_caption}}</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>{{proof_h2}}</h2>
+    <p class="sub">{{lead_before}}<span class="li"><a href="https://www.linkedin.com/in/aaron-michael-frost/">{{lead_link}}</a>{{li_card_left}}</span>{{lead_after}}</p>
+    <div class="stats">
+      <div class="stat"><b>$184,455</b><span>{{stat_gross}}</span></div>
+      <div class="stat"><b class="live">{{stat_daily}}</b><span>{{stat_daily_label}}</span></div>
+      <div class="stat"><b>112,841</b><span>{{stat_wishlists}}</span></div>
+      <div class="stat"><b>{{stat_reviews}}</b><span>{{stat_reviews_label}}</span></div>
+    </div>
+    <p class="runs">{{proof_source}} <a href="https://store.steampowered.com/app/4917440/">{{proof_link}}</a></p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>{{philo_h2}}</h2>
+    <div class="philo">
+      <ul class="rules">
+        <li>{{rule1}}</li>
+        <li>{{rule2}}</li>
+        <li>{{rule3}}</li>
+        <li>{{rule4}}</li>
+      </ul>
+      <div class="except">
+        <h3>{{except}}</h3>
+        <ul>
+          <li>{{except1}}</li>
+          <li>{{except2}}</li>
+          <li>{{except3}}</li>
+          <li>{{except4}}</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>{{get_h2}}</h2>
+    <p class="sub">{{what}}</p>
+    <ul class="get">
+      <li><span class="gi">{{icon:lu-bot}}</span><h3>{{get1_h}}</h3><p>{{get1_p}}</p></li>
+      <li><span class="gi">{{icon:lu-wrench}}</span><h3>{{get2_h}}</h3><p>{{get2_p}}</p></li>
+      <li><span class="gi">{{icon:lu-palette}}</span><h3>{{get3_h}}</h3><p>{{get3_p}}</p></li>
+      <li><span class="gi">{{icon:lu-boxes}}</span><h3>{{get4_h}}</h3><p>{{get4_p}}</p></li>
+      <li><span class="gi">{{icon:lu-lightbulb}}</span><h3>{{get5_h}}</h3><p>{{get5_p}}</p></li>
+      <li><span class="gi">{{icon:lu-sparkles}}</span><h3>{{get6_h}}</h3><p>{{get6_p}}</p></li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="feature">
+      <div class="text">
+        <h3>{{sf_h}}</h3>
+        <p>{{sf_p}}</p>
+      </div>
+      <figure class="shot"><div class="frame"><img src="/img/sound-finder.webp" width="1316" height="904" loading="lazy" alt="{{sf_alt}}"></div></figure>
+    </div>
+
+    <h2 style="margin-top:120px">{{tools_h2}}</h2>
+    <div class="tools">
+      <div><h3><span class="ti">{{icon:lu-bug}}</span>{{t1_h}}</h3><p>{{t1_p}}</p></div>
+      <div><h3><span class="ti">{{icon:lu-audio-waveform}}</span>{{t2_h}}</h3><p>{{t2_p}}</p></div>
+      <div><h3><span class="ti">{{icon:lu-clapperboard}}</span>{{t3_h}}</h3><p>{{t3_p}}</p></div>
+      <div><h3><span class="ti">{{icon:lu-list-checks}}</span>{{t4_h}}</h3><p>{{t4_p}}</p></div>
+      <div><h3><span class="ti">{{icon:lu-message-square-text}}</span>{{t5_h}}</h3><p>{{t5_p}}</p></div>
+      <div><h3><span class="ti">{{icon:lu-layout-dashboard}}</span>{{t6_h}}</h3><p>{{t6_p}}</p></div>
+      <div><h3><span class="ti">{{icon:lu-languages}}</span>{{t7_h}}</h3><p>{{t7_p}}</p></div>
+      <div><h3><span class="ti">{{icon:lu-video}}</span>{{t8_h}}</h3><p>{{t8_p}}</p></div>
+      <div><h3><span class="ti">{{icon:lu-newspaper}}</span>{{t9_h}}</h3><p>{{t9_p}}</p></div>
+      <div><h3><span class="ti">{{icon:lu-refresh-cw}}</span>{{t10_h}}</h3><p>{{t10_p}}</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap two">
+    <div>
+      <h2>{{need_h2}}</h2>
+      <ul class="plain icons">
+        <li><span>{{icon:si-unity}}</span>{{need1}}</li>
+        <li><span class="claude">{{icon:si-claude}}</span>{{need2}}</li>
+        <li><span>{{icon:lu-monitor}}</span>{{need3}}</li>
+        <li><span>{{icon:lu-audio-waveform}}</span>{{need4}}</li>
+        <li><span>{{icon:si-openai}}</span>{{need5}}</li>
+      </ul>
+    </div>
+    <div>
+      <h2>{{how_h2}}</h2>
+      <ol class="plain icons">
+        <li><span>{{icon:lu-check}}</span>{{how1}}</li>
+        <li><span>{{icon:lu-mail}}</span>{{how2}}</li>
+        <li><span>{{icon:lu-folder-git-2}}</span>{{how3}}</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="qa">
+      <h2>{{why_h2}}</h2>
+      <h3>{{why_q}}</h3>
+      <p>{{why_a}}</p>
+      <ul class="why-list">
+        <li><span class="wc">{{icon:lu-check}}</span>{{why1}}</li>
+        <li><span class="wc">{{icon:lu-check}}</span>{{why2}}</li>
+        <li><span class="wc">{{icon:lu-check}}</span>{{why3}}</li>
+        <li><span class="wc">{{icon:lu-check}}</span>{{why4}}</li>
+        <li><span class="wc">{{icon:lu-check}}</span>{{why5}}</li>
+        <li><span class="wc">{{icon:lu-check}}</span>{{why6}}</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="offer">
+      <div class="price">$99<small>{{once}}</small></div>
+      <p>{{offer_p}}</p>
+      <a class="buy-btn" href="https://buy.polar.sh/polar_cl_3QCJ0bcfAxyvWofvG1XuPGyaEI0o0SRxFnaBB1ROa24">{{buy}}</a>
+      {{pay_row}}
+      <div class="fine">{{fine}}</div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">&copy; 2026 Aaron Frost &middot; {{footer_chart}} <a href="https://steamdb.info/stats/releases/">SteamDB</a> &middot; {{footer_blizzard}}</div>
+</footer>
+
+<script src="/flood.js?v={{js_v}}"></script>
+
+<script>
+(function () {
+  // Visit and Buy-click counts for the storefront A/B test (no cookies, no IPs): aaronfrost.net/_api
+  if (window.__gdtGo) return;  // leaving for the visitor's language: that page counts the visit
+  var API = "https://aaronfrost-signup.aaronmichaelfrost.workers.dev/hit", src = "direct", seen = null;
+  try { if (/[?&]via=split/.test(location.search)) src = "split"; else if (document.referrer) src = new URL(document.referrer).hostname; } catch (e) {}
+  function send(ev) { try { navigator.sendBeacon(API, JSON.stringify({ ev: ev, src: src })); } catch (e) {} }
+  try { seen = localStorage.getItem("seen"); localStorage.setItem("seen", "1"); } catch (e) {}
+  if (!seen) send("visitor");
+  send("view");
+  document.querySelectorAll(".buy-btn").forEach(function (a) { a.addEventListener("click", function () { send("buy"); }); });
+})();
+</script>
+</body>
+</html>
