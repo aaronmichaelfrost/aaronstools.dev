@@ -144,3 +144,6 @@ footer { margin-top: 64px; border-top: 1px solid var(--line); padding: 22px 0 40
 .main-list { margin: 14px 0 0; padding-left: 1.2em; font-size: 1.05rem; }
 .main-list li { margin: 10px 0; }
 .note { margin: 14px 0 8px; color: var(--muted); }
+
+.qa { margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--line); }
+.qa p { margin: 6px 0 0; color: var(--muted); }
