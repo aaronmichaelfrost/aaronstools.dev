@@ -73,11 +73,13 @@
   </figure>
   <div class="wrap center">
     <p class="hero-line">{{hero_line}}</p>
-    <p class="product-line"><span class="prod-ic">{{icon:lu-sigma-flask}}</span><b>{{product_name}}</b></p>
+    <div class="hero-card">
+    <p class="product-line"><span class="prod-ic">{{icon:lu-sigma-flask}}</span><b>{{product_brand}}<span class="dash"> - </span><span class="tier">{{product_tier}}</span></b></p>
     <p class="product-sub">{{product_line}}</p>
     <div class="cta stack">
       <a class="buy-btn big" href="https://buy.polar.sh/polar_cl_3QCJ0bcfAxyvWofvG1XuPGyaEI0o0SRxFnaBB1ROa24">{{buy}}</a>
       <div class="cta-meta"><span class="terms">{{terms}}</span>{{pay_inline}}</div>
+    </div>
     </div>
   </div>
   <div class="wrap">
@@ -438,6 +440,16 @@ box.addEventListener("wheel", function (e) {
   var line = document.querySelector(".hero-line"), hl = line && line.querySelector(".hl"), card = document.querySelector(".offer");
   var sets = [hero, end].filter(Boolean);
   if (!sets.length) return;
+  var heroEl = document.querySelector(".hero"), cardEl = document.querySelector(".hero-card"), phone = window.matchMedia("(max-width: 600px)");
+  function lift() {
+    if (!hero || !heroEl || !cardEl) return;
+    if (!phone.matches) { hero.style.removeProperty("--lift"); return; }
+    hero.style.setProperty("--lift", Math.round(heroEl.getBoundingClientRect().bottom - cardEl.getBoundingClientRect().top) + "px");
+  }
+  lift();
+  window.addEventListener("resize", lift);
+  window.addEventListener("load", lift);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(lift);
   var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   function up(m) {
     if (!m || m.classList.contains("up")) return;
