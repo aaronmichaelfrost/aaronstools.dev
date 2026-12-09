@@ -82,7 +82,7 @@
   "t1_p": "Press F4 in your game, talk or circle the problem, and an agent fixes it.",
   "t2_h": "Sound finder",
   "t2_p": "Freesound and Envato, ranked by AI, cut and leveled.",
-  "t3_h": "Pro trailer director",
+  "t3_h": "Trailer maker",
   "t3_p": "Maps your song like a trailer editor, plans every shot to its hits, films the takes in engine and cuts the edit.",
   "t4_h": "To-do list",
   "t4_p": "Every question your agents have for you, in one list you answer from anywhere.",
@@ -131,5 +131,9 @@
   "t4_done": "1,472 questions answered",
   "t5_done": "1,209 pages reviewed",
   "t10_done": "6 machines in step",
-  "close_h": "Go mog your uncle."
+  "close_h": "Go mog your uncle.",
+  "show1_p": "Claude listens and ranks the best three.",
+  "show2_p": "Maps your song and plans every shot to its hits.",
+  "show3_p": "The design, workflow and optimization assets our games run on.",
+  "t3_done": "64 shots planned to one song"
 }

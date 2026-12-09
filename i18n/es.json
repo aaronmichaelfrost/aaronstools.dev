@@ -82,7 +82,7 @@
   "t1_p": "Pulsa F4 en tu juego, habla o rodea el problema, y un agente lo arregla.",
   "t2_h": "Buscador de sonidos",
   "t2_p": "Freesound y Envato, ordenados por IA, cortados y nivelados.",
-  "t3_h": "Director de tráileres profesional",
+  "t3_h": "Creador de tráileres",
   "t3_p": "Analiza tu canción como un editor de tráileres, planifica cada plano según sus golpes, graba las tomas en el motor y monta el corte.",
   "t4_h": "Lista de tareas",
   "t4_p": "Todas las preguntas de tus agentes en una lista que respondes desde cualquier sitio.",
@@ -131,5 +131,9 @@
   "t4_done": "1.472 preguntas respondidas",
   "t5_done": "1.209 páginas revisadas",
   "t10_done": "6 máquinas sincronizadas",
-  "close_h": "Ve a moguear a tu tío."
+  "close_h": "Ve a moguear a tu tío.",
+  "show1_p": "Claude escucha y elige los tres mejores.",
+  "show2_p": "Analiza tu canción y planifica cada plano según sus golpes.",
+  "show3_p": "Los assets de diseño, workflow y optimización sobre los que corren nuestros juegos.",
+  "t3_done": "64 planos planificados para una canción"
 }

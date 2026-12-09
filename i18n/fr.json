@@ -82,7 +82,7 @@
   "t1_p": "Appuyez sur F4 dans votre jeu, parlez ou entourez le problème, et un agent le corrige.",
   "t2_h": "Chercheur de sons",
   "t2_p": "Freesound et Envato, classés par l'IA, découpés et nivelés.",
-  "t3_h": "Réalisateur de bandes-annonces pro",
+  "t3_h": "Créateur de bandes-annonces",
   "t3_p": "Analyse votre musique comme un monteur de bandes-annonces, cale chaque plan sur ses temps forts, filme les prises dans le moteur et monte le tout.",
   "t4_h": "Liste de tâches",
   "t4_p": "Toutes les questions de vos agents dans une seule liste, à laquelle vous répondez de n'importe où.",
@@ -131,5 +131,9 @@
   "t4_done": "1 472 questions traitées",
   "t5_done": "1 209 pages relues",
   "t10_done": "6 machines synchronisées",
-  "close_h": "Allez mogger votre oncle."
+  "close_h": "Allez mogger votre oncle.",
+  "show1_p": "Claude écoute et classe les trois meilleurs.",
+  "show2_p": "Analyse votre musique et cale chaque plan sur ses temps forts.",
+  "show3_p": "Les assets de design, de workflow et d'optimisation sur lesquels tournent nos jeux.",
+  "t3_done": "64 plans calés sur une seule musique"
 }

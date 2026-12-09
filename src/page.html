@@ -94,15 +94,20 @@
   <div class="wrap">
     <h2>{{get_h2}}</h2>
     <p class="prod-sub">{{get_sub}}</p>
-    <figure class="pick-demo"><div class="pv shot-pv demo"><div class="demo-pic"><img src="/img/f4-barn.webp" width="1400" height="595" alt="{{f4_alt}}"><span class="demo-note" lang="en">&ldquo;this is a bit too strong in the barn&rdquo;</span><span class="demo-fixed">{{icon:lu-check}}{{f4_fixed}}</span></div></div><figcaption>{{t1_p}}</figcaption></figure>
     <div class="pick">
+      <div class="pshow"><div class="show" data-car style="--car-w: 540px">
+        <figure class="sh"><div class="sh-pic snd"><img src="/img/sound-top3.webp" width="1648" height="548" alt="{{sf_alt}}"><span class="demo-fixed">{{icon:lu-check}}{{sf_done}}</span></div><figcaption><b>{{sf_h}}</b><span>{{show1_p}}</span></figcaption></figure>
+        <figure class="sh"><div class="sh-pic"><img src="/img/show-trailer.svg" width="1120" height="630" alt="{{t3_h}}" loading="lazy"><span class="demo-fixed">{{icon:lu-check}}{{t3_done}}</span></div><figcaption><b>{{t3_h}}</b><span>{{show2_p}}</span></figcaption></figure>
+        <figure class="sh"><div class="sh-pic"><img src="/img/show-tools.svg" width="1120" height="630" alt="{{get4_h}}" loading="lazy"></div><figcaption><b>{{get4_h}}</b><span>{{show3_p}}</span></figcaption></figure>
+        <figure class="sh"><div class="sh-pic slides"><img src="/img/ui-1.webp" width="1280" height="720" alt="{{get3_h}}" loading="lazy" style="--i: 0"><img src="/img/ui-2.webp" width="1280" height="720" alt="" loading="lazy" style="--i: 1"><img src="/img/ui-3.webp" width="1280" height="720" alt="" loading="lazy" style="--i: 2"><img src="/img/ui-4.webp" width="1280" height="720" alt="" loading="lazy" style="--i: 3"><img src="/img/ui-5.webp" width="1280" height="720" alt="" loading="lazy" style="--i: 4"><img src="/img/ui-6.webp" width="1280" height="720" alt="" loading="lazy" style="--i: 5"></div><figcaption><b>{{get3_h}}</b><span>{{get3_p}}</span></figcaption></figure>
+      </div></div>
       <div class="pk-col">
         <button class="pk" type="button" aria-expanded="false" aria-controls="pp1"><span class="pi">{{icon:lu-bot}}</span><span>{{get1_h}}</span></button>
         <div class="pp" id="pp1"><div class="pv tx-pv"><span class="tx-ic">{{icon:lu-bot}}</span><h3>{{get1_h}}</h3><p>{{get1_p}}</p></div></div>
-        <button class="pk grp on" type="button" aria-expanded="false"><span class="pi">{{icon:lu-wrench}}</span><span>{{get2_h}}</span><span class="chev">{{icon:lu-chevron-down}}</span></button>
+        <button class="pk grp" type="button" aria-expanded="false"><span class="pi">{{icon:lu-wrench}}</span><span>{{get2_h}}</span><span class="chev">{{icon:lu-chevron-down}}</span></button>
         <div class="subs"><div class="subs-in">
           <button class="pk sub" type="button" aria-expanded="false" aria-controls="pp2" style="--i: 0"><span class="pi">{{icon:lu-bug}}</span><span>{{t1_h}}</span></button>
-          <div class="pp on" id="pp2"><div class="pv shot-pv demo"><div class="demo-pic"><img src="/img/f4-barn.webp" width="1400" height="595" alt="{{f4_alt}}"><span class="demo-note" lang="en">&ldquo;this is a bit too strong in the barn&rdquo;</span><span class="demo-fixed">{{icon:lu-check}}{{f4_fixed}}</span></div><div class="pt"><h3>{{t1_h}}</h3><p>{{t1_p}}</p></div></div></div>
+          <div class="pp" id="pp2"><div class="pv shot-pv demo"><div class="demo-pic"><img src="/img/f4-barn.webp" width="1400" height="595" alt="{{f4_alt}}"><span class="demo-note" lang="en">&ldquo;this is a bit too strong in the barn&rdquo;</span><span class="demo-fixed">{{icon:lu-check}}{{f4_fixed}}</span></div><div class="pt"><h3>{{t1_h}}</h3><p>{{t1_p}}</p></div></div></div>
           <button class="pk sub" type="button" aria-expanded="false" aria-controls="pp3" style="--i: 1"><span class="pi">{{icon:lu-audio-waveform}}</span><span>{{sf_h}}</span></button>
           <div class="pp" id="pp3"><div class="pv shot-pv demo snd"><div class="demo-pic"><img src="/img/sound-top3.webp" width="1648" height="548" alt="{{sf_alt}}" loading="lazy"><span class="demo-fixed">{{icon:lu-check}}{{sf_done}}</span></div><div class="pt"><h3>{{sf_h}}</h3><p>{{sf_p}}</p><p class="pn">{{need4}}</p></div></div></div>
           <button class="pk sub" type="button" aria-expanded="false" aria-controls="pp4" style="--i: 2"><span class="pi">{{icon:lu-clapperboard}}</span><span>{{t3_h}}</span></button>
@@ -190,10 +195,11 @@
   <div class="wrap">
     <h2 class="fold-h" tabindex="0" role="button" aria-expanded="false">{{philo_h2}}<span class="fold-chev" aria-hidden="true">{{icon:lu-chevron-down}}</span></h2>
     <div class="fold-body"><div class="fold-in">
-    <ol class="rules">
-      <li>{{rule1}}</li>
-      <li>{{rule3}}</li>
-      <li>{{rule4}}</li>
+    <ol class="rules" data-car="phone" style="--car-w: 480px">
+      <li><span class="rl">{{rule1}}</span></li>
+      <li><span class="rl">{{rule3}}</span></li>
+      <li><span class="rl">{{rule4}}</span></li>
+      <li class="rule-x"><p class="except"><b>{{except}}</b><span>{{except1}}</span><span>{{except2}}</span><span>{{except3}}</span><span>{{except4}}</span></p></li>
     </ol>
     <p class="except"><b>{{except}}</b><span>{{except1}}</span><span>{{except2}}</span><span>{{except3}}</span><span>{{except4}}</span></p>
     </div></div>
@@ -285,13 +291,24 @@
     [].forEach.call(pick.querySelectorAll(".pp.on"), function (p) { p.classList.remove("on"); });  // the opening demo
     grp.classList.remove("on");
     set(b, true);
+    pick.classList.add("picked");  // its panel takes the showcase's place (wide screens)
   }
   btns.forEach(function (b) {
     b.addEventListener("click", function () { show(b, true); });
     b.addEventListener("mouseenter", function () { if (!wide.matches) return; clearTimeout(t); t = setTimeout(function () { show(b); }, 90); });
     b.addEventListener("mouseleave", function () { clearTimeout(t); });
   });
-  if (!wide.matches) { [].forEach.call(pick.querySelectorAll(".pp.on"), function (p) { p.classList.remove("on"); }); grp.classList.remove("on"); }
+  // wide screens: a moment after the pointer leaves the whole block, the showcase comes back
+  var back = 0;
+  pick.addEventListener("mouseenter", function () { clearTimeout(back); });
+  pick.addEventListener("mouseleave", function () {
+    clearTimeout(back);
+    back = setTimeout(function () {
+      if (!wide.matches) return;
+      btns.forEach(function (o) { if (o !== grp) set(o, false); });
+      pick.classList.remove("picked");
+    }, 1400);
+  });
 })();
 (function () {
   // the header stays with the reader: clear at the top, glass once the page moves, its lower edge filling as the page is read

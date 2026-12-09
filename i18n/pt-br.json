@@ -82,7 +82,7 @@
   "t1_p": "Aperte F4 no seu jogo, fale ou circule o problema, e um agente corrige.",
   "t2_h": "Buscador de sons",
   "t2_p": "Freesound e Envato, ranqueados por IA, cortados e nivelados.",
-  "t3_h": "Diretor de trailers profissional",
+  "t3_h": "Criador de trailers",
   "t3_p": "Analisa sua música como um editor de trailers, planeja cada tomada nas batidas, filma os takes na engine e monta o corte.",
   "t4_h": "Lista de tarefas",
   "t4_p": "Todas as perguntas dos seus agentes em uma lista que você responde de qualquer lugar.",
@@ -131,5 +131,9 @@
   "t4_done": "1.472 perguntas respondidas",
   "t5_done": "1.209 páginas revisadas",
   "t10_done": "6 máquinas sincronizadas",
-  "close_h": "Vai mogar seu tio."
+  "close_h": "Vai mogar seu tio.",
+  "show1_p": "O Claude escuta e escolhe os três melhores.",
+  "show2_p": "Analisa sua música e planeja cada tomada nas batidas.",
+  "show3_p": "Os assets de design, workflow e otimização em que nossos jogos rodam.",
+  "t3_done": "64 tomadas planejadas para uma música"
 }

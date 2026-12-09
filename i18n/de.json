@@ -82,7 +82,7 @@
   "t1_p": "Drück im Spiel F4, sprich oder kreis das Problem ein, und ein Agent behebt es.",
   "t2_h": "Sound-Finder",
   "t2_p": "Freesound und Envato, von KI gerankt, geschnitten und angepasst.",
-  "t3_h": "Profi-Trailer-Regisseur",
+  "t3_h": "Trailer-Maker",
   "t3_p": "Liest deinen Song wie ein Trailer-Cutter, plant jede Einstellung auf seine Akzente, filmt die Takes in der Engine und schneidet den Trailer.",
   "t4_h": "To-do-Liste",
   "t4_p": "Jede Frage deiner Agenten in einer Liste, die du von überall beantwortest.",
@@ -131,5 +131,9 @@
   "t4_done": "1.472 Fragen beantwortet",
   "t5_done": "1.209 Seiten geprüft",
   "t10_done": "6 Rechner synchron",
-  "close_h": "Los, mogg deinen Onkel."
+  "close_h": "Los, mogg deinen Onkel.",
+  "show1_p": "Claude hört rein und wählt die besten drei.",
+  "show2_p": "Liest deinen Song und plant jede Einstellung auf seine Akzente.",
+  "show3_p": "Die Assets für Design, Workflow und Optimierung, auf denen unsere Spiele laufen.",
+  "t3_done": "64 Einstellungen auf einen Song geplant"
 }
