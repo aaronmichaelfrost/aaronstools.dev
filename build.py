@@ -104,12 +104,13 @@ def main():
             "css_v": css_v, "js_v": js_v, "field_v": field_v, "pricing_json": pricing_json,
         })
         out = page
-        for k, v in ICONS.items():
-            out = out.replace("{{icon:" + k + "}}", v)
         import re
         out = re.sub(r"\{\{hrs:([0-9.]+)\}\}", lambda m: values["rev_hrs"].replace("{h}", m.group(1)), out)  # Steam's hours line
-        for k, v in values.items():
+        for k, v in values.items():  # the text first, so a string may carry an icon ({{icon:si-claude}} in a heading)
             out = out.replace("{{" + k + "}}", v)
+        for k, v in ICONS.items():
+            out = out.replace("{{icon:" + k + "}}", v)
+            out = out.replace("{{icon_raw:" + k + "}}", v[v.index(">") + 1:v.rindex("</svg>")])
         if "{{" in out:
             left = out[out.index("{{"):out.index("{{") + 40]
             sys.exit(f"{code}: a placeholder has no value: {left}")
