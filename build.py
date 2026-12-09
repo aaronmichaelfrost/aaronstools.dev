@@ -32,7 +32,7 @@ LI_CARD = ('<span class="li-card{side}" aria-hidden="true"><img class="li-banner
 PAY = ('<div class="pay center" role="img" aria-label="{label}"><img class="wide" src="/img/pay/visa.svg" alt="" width="24" height="24">'
        '<img src="/img/pay/mastercard.svg" alt="" width="24" height="24"><img src="/img/pay/americanexpress.svg" alt="" width="24" height="24">'
        '<span class="apay"><img src="/img/pay/apple.svg" alt="" width="24" height="24">Pay</span>'
-       '<img class="wide" src="/img/pay/googlepay.svg" alt="" width="24" height="24"><span class="txt">Link</span><span class="txt stripe">stripe</span></div>')
+       '<img class="wide" src="/img/pay/googlepay.svg" alt="" width="24" height="24"><img class="sq" src="/img/pay/stripe.svg" alt="" width="24" height="24"></div>')
 
 
 def icons():
