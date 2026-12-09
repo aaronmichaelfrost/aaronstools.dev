@@ -192,10 +192,15 @@
   </div>
 </section>
 
-<section class="reveal fold">
+<section class="reveal more">
   <div class="wrap">
-    <h2 class="fold-h" tabindex="0" role="button" aria-expanded="false">{{philo_h2}}<span class="fold-chev" aria-hidden="true">{{icon:lu-chevron-down}}</span></h2>
-    <div class="fold-body"><div class="fold-in">
+    <p class="more-label">{{more_label}}</p>
+    <div class="more-tabs">
+      <button class="more-tab" type="button" aria-expanded="false" aria-controls="more1"><span class="mt">{{philo_h2}}</span><span class="fold-chev" aria-hidden="true">{{icon:lu-chevron-down}}</span></button>
+      <button class="more-tab who-h" type="button" aria-expanded="false" aria-controls="more2"><span class="mt">{{who_not}}</span><span class="fold-chev" aria-hidden="true">{{icon:lu-chevron-down}}</span></button>
+      <button class="more-tab" type="button" aria-expanded="false" aria-controls="more3"><span class="mt">{{why_q}}</span><span class="fold-chev" aria-hidden="true">{{icon:lu-chevron-down}}</span></button>
+    </div>
+    <div class="fold" id="more1"><div class="fold-body"><div class="fold-in">
     <ol class="rules" data-car="phone" style="--car-w: 480px">
       <li><span class="rl">{{rule1}}</span></li>
       <li><span class="rl">{{rule3}}</span></li>
@@ -203,28 +208,16 @@
       <li class="rule-x"><p class="except"><b>{{except}}</b><span>{{except1}}</span><span>{{except2}}</span><span>{{except3}}</span><span>{{except4}}</span></p></li>
     </ol>
     <p class="except"><b>{{except}}</b><span>{{except1}}</span><span>{{except2}}</span><span>{{except3}}</span><span>{{except4}}</span></p>
-    </div></div>
-  </div>
-</section>
-
-<section class="reveal fold">
-  <div class="wrap">
-    <h2 class="fold-h who-h" tabindex="0" role="button" aria-expanded="false">{{who_not}}<span class="fold-chev" aria-hidden="true">{{icon:lu-chevron-down}}</span></h2>
-    <div class="fold-body"><div class="fold-in">
+    </div></div></div>
+    <div class="fold" id="more2"><div class="fold-body"><div class="fold-in">
     <ul class="notfor" data-car="phone" style="--car-w: 480px">
       <li><span class="ni">{{icon:lu-mouse-pointer-click}}</span><span>{{who1}}</span></li>
       <li><span class="ni">{{icon:lu-snail}}</span><span>{{who2}}</span></li>
       <li><span class="ni">{{icon:lu-scissors}}</span><span>{{who3}}</span></li>
       <li><span class="ni">{{icon:lu-ear-off}}</span><span>{{who4}}</span></li>
     </ul>
-    </div></div>
-  </div>
-</section>
-
-<section class="reveal fold">
-  <div class="wrap">
-    <h2 class="fold-h" tabindex="0" role="button" aria-expanded="false">{{why_q}}<span class="fold-chev" aria-hidden="true">{{icon:lu-chevron-down}}</span></h2>
-    <div class="fold-body"><div class="fold-in">
+    </div></div></div>
+    <div class="fold" id="more3"><div class="fold-body"><div class="fold-in">
     <p class="sub">{{why_a}}</p>
     <ul class="reasons" data-car style="--car-w: 480px">
       <li>{{icon:lu-check}}<span>{{why1}}</span></li>
@@ -233,7 +226,7 @@
       <li>{{icon:lu-check}}<span>{{why4}}</span></li>
       <li>{{icon:lu-check}}<span>{{why6}}</span></li>
     </ul>
-    </div></div>
+    </div></div></div>
   </div>
 </section>
 
@@ -557,26 +550,33 @@ box.addEventListener("wheel", function (e) {
 
 <script>
 (function () {
-  // Folded sections (the philosophy, who it isn't for, the "can't I just" question): only the heading shows. Hovering it
-  // unfolds the section and it stays open; a click or tap on the heading folds or unfolds it.
-  var hover = window.matchMedia && window.matchMedia("(hover: hover)").matches;
-  [].forEach.call(document.querySelectorAll(".fold"), function (f) {
-    var h = f.querySelector(".fold-h"), t = 0, opened = 0;
-    function set(open) {
-      f.classList.toggle("open", open);
-      h.setAttribute("aria-expanded", open ? "true" : "false");
-      f.classList.remove("done");
-      if (open) { opened = Date.now(); setTimeout(function () { if (f.classList.contains("open")) f.classList.add("done"); }, 700); }
-    }
+  // "Read more": three small headings in one row. Hovering or clicking one unfolds its part below and folds the others;
+  // a click on the open one folds it again.
+  var tabs = [].slice.call(document.querySelectorAll(".more-tab"));
+  if (!tabs.length) return;
+  var row = tabs[0].parentNode, hover = window.matchMedia && window.matchMedia("(hover: hover)").matches, t = 0, opened = 0;
+  function set(b, open) {
+    var f = document.getElementById(b.getAttribute("aria-controls"));
+    b.classList.toggle("on", open);
+    b.setAttribute("aria-expanded", open ? "true" : "false");
+    f.classList.toggle("open", open);
+    f.classList.remove("done");
+    if (open) setTimeout(function () { if (f.classList.contains("open")) f.classList.add("done"); }, 700);
+  }
+  function pick(b) {  // null folds them all
+    tabs.forEach(function (o) { if (o !== b && o.classList.contains("on")) set(o, false); });
+    if (b && !b.classList.contains("on")) { set(b, true); opened = Date.now(); }
+    row.classList.toggle("has-on", !!b);
+  }
+  tabs.forEach(function (b) {
     if (hover) {
-      h.addEventListener("mouseenter", function () { clearTimeout(t); t = setTimeout(function () { if (!f.classList.contains("open")) set(true); }, 140); });
-      h.addEventListener("mouseleave", function () { clearTimeout(t); });
+      b.addEventListener("mouseenter", function () { clearTimeout(t); t = setTimeout(function () { pick(b); }, 140); });
+      b.addEventListener("mouseleave", function () { clearTimeout(t); });
     }
-    h.addEventListener("click", function () {
-      if (f.classList.contains("open") && Date.now() - opened < 700) return;  // the click that follows the hover keeps it open
-      set(!f.classList.contains("open"));
+    b.addEventListener("click", function () {
+      if (!b.classList.contains("on")) pick(b);
+      else if (Date.now() - opened > 700) pick(null);  // the click that follows the hover keeps it open
     });
-    h.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); set(!f.classList.contains("open")); } });
   });
 })();
 </script>
