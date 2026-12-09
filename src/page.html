@@ -41,6 +41,7 @@
 <body>
 <canvas class="field" aria-hidden="true"></canvas>
 <span class="live-tag" aria-hidden="true" hidden><i></i>LIVE</span>
+<div class="led-cap" hidden><span>{{chart_caption}}</span><span class="sep" aria-hidden="true"></span><a href="https://steamdb.info/stats/releases/">{{icon:si-steam}}SteamDB</a><span class="sep" aria-hidden="true"></span><b class="vs"></b></div>
 
 <header class="bar">
   <div class="wrap">
@@ -58,7 +59,7 @@
   <div class="wrap center">
     <h1>{{headline}}</h1>
   </div>
-  <figure class="flood" id="flood" data-lang="{{html_lang}}" data-per-month="{{chart_per_month}}" data-released="{{chart_released}}" data-vs="{{chart_vs}}" data-projected="{{chart_projected}}">
+  <figure class="flood" id="flood" data-lang="{{html_lang}}" data-per-month="{{chart_per_month}}" data-released="{{chart_released}}" data-vs="{{chart_vs}}" data-projected="{{chart_projected}}" data-uncle="{{chart_uncle}}" data-cousin="{{chart_cousin}}">
     <figcaption class="flood-label"><span>{{chart_caption}}</span><span class="sep" aria-hidden="true"></span><a href="https://steamdb.info/stats/releases/">{{icon:si-steam}}SteamDB</a></figcaption>
     <svg class="chart" role="img" aria-label="{{chart_alt}}"></svg>
     <div class="flood-tip"></div>
@@ -90,20 +91,20 @@
   <div class="wrap">
     <h2>{{proof_h2}}</h2>
     <p class="sub">{{lead_before}}<span class="li"><a href="https://www.linkedin.com/in/aaron-michael-frost/">{{lead_link}}</a>{{li_card_left}}</span>{{lead_after}}</p>
-    <div class="stats">
+    <div class="stats" data-car style="--car-w: 400px">
       <div class="stat"><b>$184,455</b><span>{{stat_gross}}</span></div>
       <div class="stat"><b class="live">{{stat_daily}}</b><span>{{stat_daily_label}}</span></div>
       <div class="stat"><b>112,841</b><span>{{stat_wishlists}}</span></div>
       <div class="stat"><b class="steam-blue">{{stat_reviews}}</b><span>{{stat_reviews_label}}</span></div>
     </div>
-    <p class="runs">{{proof_source}} <a href="https://store.steampowered.com/app/4917440/">{{proof_link}}</a></p>
+    <p class="runs"><a href="https://store.steampowered.com/app/4917440/">{{proof_link}}</a></p>
   </div>
 </section>
 
 <section class="reveal">
   <div class="wrap">
     <h2>{{doing_h2}}</h2>
-    <div class="stats three">
+    <div class="stats three" data-car style="--car-w: 420px">
       <div class="stat"><b class="live">{{doing1_n}}</b><span>{{doing1}}</span></div>
       <div class="stat"><b>340</b><span>{{doing2}}</span></div>
       <div class="stat"><b>634</b><span>{{doing3}}</span></div>
@@ -114,7 +115,7 @@
 <section class="reveal">
   <div class="wrap">
     <h2>{{devs_h2}}</h2>
-    <div class="quotes">
+    <div class="quotes" data-car style="--car-w: 520px">
       <figure class="quote"><span class="qm">{{icon:lu-quote}}</span><blockquote>{{dev1_q}}</blockquote><figcaption>{{dev1_who}}</figcaption></figure>
       <figure class="quote"><span class="qm">{{icon:lu-quote}}</span><blockquote>{{dev2_q}}</blockquote><figcaption>{{dev2_who}}</figcaption></figure>
       <figure class="quote"><span class="qm">{{icon:lu-quote}}</span><blockquote>{{dev3_q}}</blockquote><figcaption>{{dev3_who}}</figcaption></figure>
@@ -130,7 +131,7 @@
       <figcaption><span class="tw" title="Twitch">{{icon:si-twitch}}</span><b>TheBurntPeanut</b><span>{{peanut_who}}</span></figcaption>
     </figure>
     <div class="steam-head"><span class="st">{{icon:si-steam}}</span><b class="steam-blue">{{rev_summary}}</b><span>{{rev_count}}</span></div>
-    <div class="reviews">
+    <div class="reviews" data-car style="--car-w: 560px">
       <figure class="review"><div class="rv-top"><span class="up">{{icon:lu-thumbs-up}}</span><b>{{rev_rec}}</b><span class="hrs">{{hrs:25.2}}</span></div><blockquote lang="en">Reviewmaxxing to farm aura for my PSL and lovemogging the dev for making a fantastic game. 9.742/10 literally cannot go any higher</blockquote></figure>
       <figure class="review"><div class="rv-top"><span class="up">{{icon:lu-thumbs-up}}</span><b>{{rev_rec}}</b><span class="hrs">{{hrs:15.3}}</span></div><blockquote lang="en">Probably the GOTY of this year. NO. THE BEST GAME OF ALL TIME</blockquote></figure>
       <figure class="review"><div class="rv-top"><span class="up">{{icon:lu-thumbs-up}}</span><b>{{rev_rec}}</b><span class="hrs">{{hrs:4.2}}</span></div><blockquote lang="en">way more fleshed out game than i was expecting, pretty fun with friends.</blockquote></figure>
@@ -196,7 +197,7 @@
 <section class="reveal">
   <div class="wrap">
     <h2>{{how_h2}}</h2>
-    <ol class="steps">
+    <ol class="steps" data-car style="--car-w: 440px">
       <li><span class="sn">1</span><p>{{how1}}</p></li>
       <li><span class="sn">2</span><p>{{how2}}</p></li>
       <li><span class="sn">3</span><p>{{how3}}</p></li>
@@ -209,7 +210,7 @@
   <div class="wrap">
     <h2>{{who_h2}}</h2>
     <p class="who-not">{{who_not}}</p>
-    <ul class="notfor">
+    <ul class="notfor" data-car style="--car-w: 520px">
       <li><span class="ni">{{icon:lu-mouse-pointer-click}}</span><span>{{who1}}</span></li>
       <li><span class="ni">{{icon:lu-snail}}</span><span>{{who2}}</span></li>
       <li><span class="ni">{{icon:lu-scissors}}</span><span>{{who3}}</span></li>
@@ -222,12 +223,11 @@
   <div class="wrap">
     <h2>{{why_q}}</h2>
     <p class="sub">{{why_a}}</p>
-    <ul class="reasons">
+    <ul class="reasons" data-car style="--car-w: 460px">
       <li>{{icon:lu-check}}<span>{{why1}}</span></li>
       <li>{{icon:lu-check}}<span>{{why2}}</span></li>
       <li>{{icon:lu-check}}<span>{{why3}}</span></li>
       <li>{{icon:lu-check}}<span>{{why4}}</span></li>
-      <li>{{icon:lu-check}}<span>{{why5}}</span></li>
       <li>{{icon:lu-check}}<span>{{why6}}</span></li>
     </ul>
   </div>
@@ -241,7 +241,6 @@
       <p>{{offer_p}}</p>
       <a class="buy-btn" href="https://buy.polar.sh/polar_cl_3QCJ0bcfAxyvWofvG1XuPGyaEI0o0SRxFnaBB1ROa24">{{buy}}</a>
       {{pay_row}}
-      <div class="fine">{{fine}}</div>
     </div>
   </div>
 </section>
@@ -292,6 +291,74 @@
     es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
   }, { rootMargin: "0px 0px -8% 0px" });
   document.querySelectorAll(".reveal").forEach(function (el) { io.observe(el); });
+})();
+</script>
+
+<script>
+(function () {
+  // Carousels: every set of cards shows one at a time, its neighbours to each side smaller, blurred and faded. It turns
+  // every 4.5 s; hovering, clicking or swiping holds it; off screen it waits. With reduced motion the cards stay a grid.
+  if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  [].forEach.call(document.querySelectorAll("[data-car]"), function (box) {
+    var items = [].slice.call(box.children), n = items.length;
+    if (n < 2) return;
+    var at = 0, prev = [], hover = false, seen = false, user = 0;
+    box.classList.add("car-on");
+    var dots = document.createElement("div");
+    dots.className = "car-dots";
+    items.forEach(function (it, i) {
+      it.classList.add("ci");
+      it.addEventListener("click", function () { if (i !== at) { go(i); user = Date.now(); } });
+      var b = document.createElement("button");
+      b.type = "button"; b.setAttribute("aria-label", String(i + 1));
+      b.addEventListener("click", function () { go(i); user = Date.now(); });
+      dots.appendChild(b);
+    });
+    box.parentNode.insertBefore(dots, box.nextSibling);
+    function off(i) { var d = ((i - at) % n + n) % n; return d > n / 2 ? d - n : d; }
+    function lay(first) {
+      var later = [];
+      items.forEach(function (it, i) {
+        var d = off(i), a = Math.abs(d), o = a === 0 ? 1 : a === 1 ? 0.4 : 0;
+        var jump = first || (prev[i] !== undefined && Math.abs(prev[i] - d) > 1);  // wrapping round: no slide across
+        it.classList.toggle("jump", jump);
+        it.style.setProperty("--d", Math.max(-1.5, Math.min(1.5, d)));
+        it.style.setProperty("--s", a ? 0.86 : 1);
+        it.style.setProperty("--b", a ? "5px" : "0px");
+        it.style.setProperty("--o", jump && !first ? 0 : o);
+        if (jump && !first) later.push([it, o]);
+        it.style.zIndex = String(10 - a);
+        it.setAttribute("aria-hidden", a ? "true" : "false");
+        prev[i] = d;
+      });
+      requestAnimationFrame(function () { requestAnimationFrame(function () {
+        items.forEach(function (it) { it.classList.remove("jump"); });
+        later.forEach(function (x) { x[0].style.setProperty("--o", x[1]); });  // then fades in where it landed
+      }); });
+      [].forEach.call(dots.children, function (b, i) { b.classList.toggle("on", i === at); });
+    }
+    function go(i) { at = (i + n) % n; lay(false); }
+    function measure() {
+      var h = 0;
+      items.forEach(function (it) { h = Math.max(h, it.offsetHeight); });
+      box.style.height = (h + 36) + "px";
+    }
+    lay(true); measure();
+    window.addEventListener("resize", measure);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
+    box.addEventListener("mouseenter", function () { hover = true; });
+    box.addEventListener("mouseleave", function () { hover = false; });
+    var x0 = null;
+    box.addEventListener("pointerdown", function (e) { x0 = e.clientX; });
+    box.addEventListener("pointerup", function (e) {
+      if (x0 === null) return;
+      var dx = e.clientX - x0; x0 = null;
+      if (Math.abs(dx) > 40) { go(at + (dx < 0 ? 1 : -1)); user = Date.now(); }
+    });
+    if ("IntersectionObserver" in window) new IntersectionObserver(function (es) { seen = es[0].isIntersecting; }).observe(box);
+    else seen = true;
+    setInterval(function () { if (seen && !hover && !document.hidden && Date.now() - user > 8000) go(at + 1); }, 4500);
+  });
 })();
 </script>
 
