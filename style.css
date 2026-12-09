@@ -821,3 +821,6 @@ html { overflow-x: hidden; }
   .flow { margin-top: 26px; padding-top: 20px; gap: 6px; font-size: 14.5px; }
   .note-pop { font-size: 13.5px; }
 }
+
+/* the axis's last label: the month of the spike */
+.fl-year.now { fill: #ff6b5b; font-weight: 600; }
