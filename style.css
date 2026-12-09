@@ -136,3 +136,7 @@ footer { margin-top: 64px; border-top: 1px solid var(--line); padding: 22px 0 40
 .li-body .li-muted { color: var(--muted); font-size: 13px; margin-top: 4px; }
 .li-body .li-foot { color: #0a66c2; font-weight: 600; font-size: 12px; margin-top: 8px; }
 @media (prefers-color-scheme: dark) { .li-body .li-foot { color: #70b5f9; } }
+
+.stats { margin: 18px 0 0; font-size: 1.05rem; }
+.stats + .stats { margin-top: 6px; }
+.stats b { color: var(--text); }
