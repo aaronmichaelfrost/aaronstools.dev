@@ -49,7 +49,6 @@
   "rev_hrs": "記録時間: {h} 時間",
   "philo_h2": "私たちのツール哲学",
   "rule1": "物事は<b>いつでも、もっと速くできる</b>。",
-  "rule2": "<b>すべて</b> <span class='claude cl-ic' role='img' aria-label='Claude'>{{icon:si-claude}}</span> にやらせる。",
   "rule3": "<span class='note' tabindex='0'>粗製乱造<span class='note-pop' role='tooltip'>{{slop_note}}</span></span>の時代こそ、<b>磨き込みと没入感</b>がものを言う。",
   "rule4": "<b>Unity エディタはひどい。</b>自分で触る必要はありません。",
   "slop_note": "私たちのツールキットは AI・機械学習・Claude を可能な限り使い倒します。ただし、完成したゲームでプレイヤーが触れるアート、サウンド、ボイスを生成することはありません。",

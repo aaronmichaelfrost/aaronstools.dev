@@ -103,6 +103,7 @@ def main():
             "pay_row": PAY.format(label=values["pay_label"]),
             "pay_inline": PAY.format(label=values["pay_label"]).replace('class="pay center"', 'class="pay inline"'),
             "css_v": css_v, "js_v": js_v, "field_v": field_v, "pricing_json": pricing_json,
+            "product_brand": values["product_name"].split(" - ", 1)[0], "product_tier": values["product_name"].split(" - ", 1)[-1],
         })
         out = page
         import re

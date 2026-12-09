@@ -2,7 +2,7 @@
 <html lang="{{html_lang}}">
 <head>
 <meta charset="utf-8">
-<!-- Line icons: Lucide (ISC license, lucide.dev). Brand marks: Simple Icons (CC0, simpleicons.org); each mark belongs to its owner. -->
+<!-- Line icons: Lucide (ISC license, lucide.dev). Brand marks: Simple Icons (CC0, simpleicons.org) and, for Antigravity, Lobe Icons (MIT, github.com/lobehub/lobe-icons); each mark belongs to its owner. -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{title}} | Aaron Frost</title>
 <meta name="description" content="{{meta_description}}">
@@ -81,10 +81,11 @@
     </div>
   </div>
   <div class="wrap">
-    <div class="works"><span class="works-label">{{works_with}}</span><span class="bi claude" title="Claude" role="img" aria-label="Claude">{{icon:si-claude}}</span><span class="bi" title="Unity" role="img" aria-label="Unity">{{icon:si-unity}}</span><span class="bi" title="Steam" role="img" aria-label="Steam">{{icon:si-steam}}</span><span class="bi" title="Google Antigravity" role="img" aria-label="Google Antigravity">{{icon:si-google}}</span><span class="bi" title="OpenAI" role="img" aria-label="OpenAI">{{icon:si-openai}}</span></div>
+    <div class="works"><span class="works-label">{{works_with}}</span><span class="bi claude" title="Claude" role="img" aria-label="Claude">{{icon:si-claude}}</span><span class="bi" title="Unity" role="img" aria-label="Unity">{{icon:si-unity}}</span><span class="bi" title="Steam" role="img" aria-label="Steam">{{icon:si-steam}}</span><span class="bi" title="Google Antigravity" role="img" aria-label="Google Antigravity">{{icon:si-antigravity}}</span><span class="bi" title="OpenAI" role="img" aria-label="OpenAI">{{icon:si-openai}}</span></div>
   </div>
   <div class="mogs" aria-hidden="true"><svg class="mog a" viewBox="0 0 240 260"><g fill="url(#mog-g)"><path d="M8 260C8 196 52 176 92 166L92 136L148 136L148 166C188 176 232 196 232 260Z"/><path d="M70 82C70 42 92 24 120 24C148 24 170 42 170 82C170 120 150 148 120 148C90 148 70 120 70 82Z"/><path d="M62 64C64 34 92 14 122 14C152 14 174 30 178 54L200 61C203 68 198 72 191 72L66 72C61 72 60 68 62 64Z"/></g><rect class="mog-bar" x="54" y="78" width="132" height="25" rx="2"/></svg><svg class="mog b" viewBox="0 0 240 260"><g fill="url(#mog-g)"><path d="M22 260C22 206 60 186 96 176L98 146L142 146L144 176C180 186 218 206 218 260Z"/><path d="M74 178C82 150 158 150 166 178Z"/><path d="M76 90C76 54 94 36 120 36C146 36 164 54 164 90C164 124 146 150 120 150C94 150 76 124 76 90Z"/><path d="M70 78C62 42 94 18 124 24C136 14 152 20 154 30C174 36 178 62 170 80C162 62 148 54 128 56C108 52 86 60 70 78Z"/></g><rect class="mog-bar" x="58" y="84" width="124" height="23" rx="2"/></svg></div>
 </div>
+
 
 <section>
   <div class="wrap">
@@ -129,19 +130,6 @@
         <div class="pp" id="pp15"><div class="pv tx-pv"><span class="tx-ic">{{icon:lu-hammer}}</span><h3>{{get6_h}}</h3><p>{{get6_p}}</p></div></div>
       </div>
     </div>
-  </div>
-</section>
-
-<section class="reveal">
-  <div class="wrap">
-    <h2>{{philo_h2}}</h2>
-    <ol class="rules">
-      <li>{{rule1}}</li>
-      <li>{{rule2}}</li>
-      <li>{{rule3}}</li>
-      <li>{{rule4}}</li>
-    </ol>
-    <p class="except"><b>{{except}}</b><span>{{except1}}</span><span>{{except2}}</span><span>{{except3}}</span><span>{{except4}}</span></p>
   </div>
 </section>
 
@@ -196,21 +184,38 @@
   </div>
 </section>
 
-<section class="reveal">
+<section class="reveal fold">
   <div class="wrap">
-    <h2 class="who-h">{{who_not}}</h2>
+    <h2 class="fold-h" tabindex="0" role="button" aria-expanded="false">{{philo_h2}}<span class="fold-chev" aria-hidden="true">{{icon:lu-chevron-down}}</span></h2>
+    <div class="fold-body"><div class="fold-in">
+    <ol class="rules">
+      <li>{{rule1}}</li>
+      <li>{{rule3}}</li>
+      <li>{{rule4}}</li>
+    </ol>
+    <p class="except"><b>{{except}}</b><span>{{except1}}</span><span>{{except2}}</span><span>{{except3}}</span><span>{{except4}}</span></p>
+    </div></div>
+  </div>
+</section>
+
+<section class="reveal fold">
+  <div class="wrap">
+    <h2 class="fold-h who-h" tabindex="0" role="button" aria-expanded="false">{{who_not}}<span class="fold-chev" aria-hidden="true">{{icon:lu-chevron-down}}</span></h2>
+    <div class="fold-body"><div class="fold-in">
     <ul class="notfor" data-car="phone" style="--car-w: 480px">
       <li><span class="ni">{{icon:lu-mouse-pointer-click}}</span><span>{{who1}}</span></li>
       <li><span class="ni">{{icon:lu-snail}}</span><span>{{who2}}</span></li>
       <li><span class="ni">{{icon:lu-scissors}}</span><span>{{who3}}</span></li>
       <li><span class="ni">{{icon:lu-ear-off}}</span><span>{{who4}}</span></li>
     </ul>
+    </div></div>
   </div>
 </section>
 
-<section class="reveal">
+<section class="reveal fold">
   <div class="wrap">
-    <h2>{{why_q}}</h2>
+    <h2 class="fold-h" tabindex="0" role="button" aria-expanded="false">{{why_q}}<span class="fold-chev" aria-hidden="true">{{icon:lu-chevron-down}}</span></h2>
+    <div class="fold-body"><div class="fold-in">
     <p class="sub">{{why_a}}</p>
     <ul class="reasons" data-car style="--car-w: 480px">
       <li>{{icon:lu-check}}<span>{{why1}}</span></li>
@@ -219,6 +224,7 @@
       <li>{{icon:lu-check}}<span>{{why4}}</span></li>
       <li>{{icon:lu-check}}<span>{{why6}}</span></li>
     </ul>
+    </div></div>
   </div>
 </section>
 
@@ -226,17 +232,19 @@
   <div class="wrap offer-wrap">
     <div class="mogs end" aria-hidden="true"><svg class="mog a" viewBox="0 0 240 260"><g fill="url(#mog-g)"><path d="M8 260C8 196 52 176 92 166L92 136L148 136L148 166C188 176 232 196 232 260Z"/><path d="M70 82C70 42 92 24 120 24C148 24 170 42 170 82C170 120 150 148 120 148C90 148 70 120 70 82Z"/><path d="M62 64C64 34 92 14 122 14C152 14 174 30 178 54L200 61C203 68 198 72 191 72L66 72C61 72 60 68 62 64Z"/></g><rect class="mog-bar" x="54" y="78" width="132" height="25" rx="2"/></svg><svg class="mog b" viewBox="0 0 240 260"><g fill="url(#mog-g)"><path d="M22 260C22 206 60 186 96 176L98 146L142 146L144 176C180 186 218 206 218 260Z"/><path d="M74 178C82 150 158 150 166 178Z"/><path d="M76 90C76 54 94 36 120 36C146 36 164 54 164 90C164 124 146 150 120 150C94 150 76 124 76 90Z"/><path d="M70 78C62 42 94 18 124 24C136 14 152 20 154 30C174 36 178 62 170 80C162 62 148 54 128 56C108 52 86 60 70 78Z"/></g><rect class="mog-bar" x="58" y="84" width="124" height="23" rx="2"/></svg></div>
     <div class="offer">
-      <div class="offer-prod"><span class="prod-ic big">{{icon:lu-sigma-flask}}</span><b>{{product_name}}</b></div>
+      <div class="offer-prod"><span class="prod-ic big">{{icon:lu-sigma-flask}}</span><b>{{product_brand}}<span class="dash"> - </span><span class="tier">{{product_tier}}</span></b></div>
       <div class="price"><span class="price-num">$99</span><small>{{once}}</small></div>
       <a class="buy-btn" href="https://buy.polar.sh/polar_cl_3QCJ0bcfAxyvWofvG1XuPGyaEI0o0SRxFnaBB1ROa24">{{buy}}</a>
       <p>{{offer_p}}</p>
       {{pay_row}}
+      <div class="offer-info">
       <ol class="flow">
         <li><b>1</b>{{how1}}</li>
         <li><b>2</b>{{how2}}</li>
         <li><b>3</b>{{how3}}</li>
       </ol>
       <p class="needs"><b>{{need_h2}}</b><span>{{icon:si-unity}}{{need1}}</span><span class="claude">{{icon:si-claude}}{{need2}}</span><span>{{icon:lu-monitor}}{{need3}}</span></p>
+      </div>
     </div>
   </div>
 </section>
@@ -296,7 +304,8 @@
   // Carousels: every set of cards shows one at a time, its neighbours to each side smaller, blurred and faded. It turns
   // every 4.5 s; hovering, clicking or swiping holds it; off screen it waits. With reduced motion the cards stay a grid.
   if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  [].forEach.call(document.querySelectorAll("[data-car]"), function (box) {
+  function car(box) {
+    if (box.classList.contains("car-on")) return;
     var items = [].slice.call(box.children), n = items.length;
     if (n < 2) return;
     if (box.getAttribute("data-car") === "phone" && !window.matchMedia("(max-width: 900px)").matches) return;  // a row on wide screens
@@ -395,7 +404,11 @@ box.addEventListener("wheel", function (e) {
     }).observe(box);
     else seen = true;
     setInterval(function () { if (seen && !hover && !document.hidden && Date.now() - user > 8000) go(at + 1); }, 4500);
-  });
+  }
+  var all = [].slice.call(document.querySelectorAll("[data-car]")), mq = window.matchMedia("(max-width: 900px)");
+  all.forEach(car);
+  var again = function () { all.forEach(car); };  // a "phone" set starts when the screen is narrow, whenever that happens
+  if (mq.addEventListener) mq.addEventListener("change", again); else if (mq.addListener) mq.addListener(again);
 })();
 </script>
 
@@ -492,6 +505,32 @@ box.addEventListener("wheel", function (e) {
   window.addEventListener("scroll", ask, { passive: true });
   window.addEventListener("resize", ask);
   pick();
+})();
+</script>
+
+<script>
+(function () {
+  // Folded sections (the philosophy, who it isn't for, the "can't I just" question): only the heading shows. Hovering it
+  // unfolds the section and it stays open; a click or tap on the heading folds or unfolds it.
+  var hover = window.matchMedia && window.matchMedia("(hover: hover)").matches;
+  [].forEach.call(document.querySelectorAll(".fold"), function (f) {
+    var h = f.querySelector(".fold-h"), t = 0, opened = 0;
+    function set(open) {
+      f.classList.toggle("open", open);
+      h.setAttribute("aria-expanded", open ? "true" : "false");
+      f.classList.remove("done");
+      if (open) { opened = Date.now(); setTimeout(function () { if (f.classList.contains("open")) f.classList.add("done"); }, 700); }
+    }
+    if (hover) {
+      h.addEventListener("mouseenter", function () { clearTimeout(t); t = setTimeout(function () { if (!f.classList.contains("open")) set(true); }, 140); });
+      h.addEventListener("mouseleave", function () { clearTimeout(t); });
+    }
+    h.addEventListener("click", function () {
+      if (f.classList.contains("open") && Date.now() - opened < 700) return;  // the click that follows the hover keeps it open
+      set(!f.classList.contains("open"));
+    });
+    h.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); set(!f.classList.contains("open")); } });
+  });
 })();
 </script>
 
