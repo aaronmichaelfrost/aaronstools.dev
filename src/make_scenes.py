@@ -8,7 +8,7 @@ Every scene shows what its tool does, and no two share an idea:
   rules     agents tick through CLAUDE.md, then work in Unity for you     todo     questions from agents land in one list, a tap answers
   review    a circle drawn on a screenshot, Looks good, back it goes        dash     the same live rows on a monitor and a phone
   store     one file lights 16 languages                                    camera   a camera dollies round the subject, REC
-  blog      one typed line becomes a post                                   sync     a change on one machine reaches the others
+  blog      an agent snaps its work, it posts itself                                  sync     a change on one machine reaches the others
   lessons   what worked and what didn't, fed to an agent                    next     updates drop into the box, the version ticks
   games     30 days tick by as two games fill to over 70%                   sounds   picked from the pile, placed into the game
 """
@@ -77,7 +77,7 @@ def store():
     o = ['<path class="l" d="M30 34h20l12 12v40a4 4 0 0 1-4 4H30a4 4 0 0 1-4-4V38a4 4 0 0 1 4-4z"/><path class="l" d="M50 34v12h12"/>',
          '<rect class="g" x="33" y="56" width="22" height="4" rx="2"/><rect class="g" x="33" y="65" width="16" height="4" rx="2"/><rect class="g" x="33" y="74" width="20" height="4" rx="2"/>',
          '<path class="d" stroke-dasharray="2 5" d="M70 60H94"/><circle class="a an-st-dot" cx="70" cy="60" r="3"/>']
-    codes = "EN ZH TW JA KO RU UK DE FR IT ES LA PT PL TR VI".split()
+    codes = "EN 简 繁 JA KO RU UK DE FR IT ES LA PT PL TR VI".split()
     for n, c in enumerate(codes):
         x, y = 100 + (n % 4) * 29, 13 + (n // 4) * 24.5
         o.append('<g class="an-st-c" style="--i:%d"><rect class="cb" x="%s" y="%s" width="25" height="19" rx="5"/><text class="t" x="%s" y="%s" text-anchor="middle">%s</text></g>'
@@ -90,7 +90,7 @@ def camera():
     return ['<path class="d" stroke-dasharray="3 6" d="%s"/>' % rail,
             '<path class="d" d="M86 32v-8h8M146 24h8v8M154 80v8h-8M94 88h-8v-8"/>',
             '<path class="g2" d="M120 36l20 10-20 10-20-10z"/><path class="g" d="M100 46l20 10v22l-20-10z"/><path class="d2" d="M140 46l-20 10v22l20-10z"/>',
-            '<circle class="an-cm-rec" cx="24" cy="18" r="3.6"/><text class="t" x="32" y="21">REC</text>',
+            '<circle class="an-cm-rec" cx="108" cy="13" r="3.2"/><text class="t" x="115" y="16">REC</text>',
             '<g><path class="d" d="M-4 -10L-15 -38M4 -10L15 -38"/><rect class="l bf" x="-11" y="-3" width="22" height="14" rx="3.5"/><path class="l bf" d="M-5 -3l-2-7h14l-2 7"/>'
             '<circle class="an-cm-rec" cx="6.5" cy="4" r="1.9"/>'
             '<animateMotion dur="7s" repeatCount="indefinite" rotate="auto" keyPoints="0;1;0" keyTimes="0;0.5;1" calcMode="spline" '
@@ -98,13 +98,18 @@ def camera():
 
 
 def blog():
-    return ['<rect class="d" x="22" y="10" width="196" height="24" rx="8"/><text class="m acc" x="31" y="25.5">&gt;</text>',
-            '<clipPath id="an-bl-cp"><rect class="an-bl-type" x="41" y="10" width="160" height="24"/></clipPath>',
-            '<text class="m" x="41" y="25.5" clip-path="url(#an-bl-cp)">post "Added tow truck" a.png</text>',
-            '<g class="an-bl-card"><rect class="l bf" x="60" y="44" width="120" height="66" rx="9"/><rect class="g" x="69" y="53" width="42" height="32" rx="4"/>'
-            '<path class="d2" d="M72 83l10-13 7 7 8-11 11 17z"/><rect class="f" x="120" y="56" width="50" height="5" rx="2.5"/><rect class="g" x="120" y="67" width="38" height="4" rx="2"/>'
-            '<rect class="g" x="120" y="76" width="46" height="4" rx="2"/><rect class="g" x="69" y="94" width="62" height="4" rx="2"/>'
-            '<circle class="a" cx="167" cy="96" r="6"/><path class="kk" d="M164 96l2.2 2.2 4-4.3"/></g>']
+    o = ['<g transform="translate(40 64)">%s</g>' % bot(1.15),
+         '<circle class="l an-bl-flash" cx="74" cy="58" r="12"/>',
+         '<rect class="d" x="104" y="8" width="112" height="104" rx="10"/>']
+    for k, y in enumerate((40, 68, 96)):
+        row = ('<rect class="g" x="114" y="%d" width="26" height="18" rx="3.5"/><path class="d2" d="M117 %dl7-9 5 5 5-7 6 11z"/>'
+               '<rect class="%s" x="147" y="%d" width="%d" height="4" rx="2"/><rect class="g" x="147" y="%d" width="%d" height="4" rx="2"/>'
+               % (y - 9, y + 7, "f" if k == 0 else "g", y - 6, (54, 46, 50)[k], y + 2, (38, 30, 42)[k]))
+        if k == 0:
+            row = '<g class="an-bl-new">%s<circle class="a" cx="207" cy="%d" r="3"/></g>' % (row, y - 4)
+        o.append(row)
+    o.append('<g class="an-bl-shot"><rect class="l bf" x="-13" y="-9" width="26" height="18" rx="3.5"/><path class="d2" d="M-10 7l7-9 5 5 5-7 6 11z"/></g>')
+    return o
 
 
 def sync():
@@ -132,11 +137,11 @@ def lessons():
 
 
 def nxt():
-    o = ['<g class="an-nx-box"><path class="l" d="M82 58v38a8 8 0 0 0 8 8h60a8 8 0 0 0 8-8V58"/>'
-         '<rect class="g" x="94" y="80" width="13" height="13" rx="3"/><rect class="g" x="113.5" y="80" width="13" height="13" rx="3"/><rect class="g" x="133" y="80" width="13" height="13" rx="3"/></g>',
-         '<rect class="d" x="170" y="62" width="46" height="24" rx="12"/><path class="d" stroke-dasharray="2 6" d="M120 4V52"/>']
+    o = ['<g class="an-nx-box"><path class="l" d="M62 50v38a8 8 0 0 0 8 8h60a8 8 0 0 0 8-8V50"/>'
+         '<rect class="g" x="74" y="72" width="13" height="13" rx="3"/><rect class="g" x="93.5" y="72" width="13" height="13" rx="3"/><rect class="g" x="113" y="72" width="13" height="13" rx="3"/></g>',
+         '<rect class="d" x="152" y="56" width="46" height="24" rx="12"/><path class="d" stroke-dasharray="2 6" d="M100 2V44"/>']
     for i in range(3):
-        o.append('<text class="t tv an-nx-v" style="--i:%d" x="193" y="77.4" text-anchor="middle">v2.%d</text>' % (i, i + 1))
+        o.append('<text class="t tv an-nx-v" style="--i:%d" x="175" y="71.4" text-anchor="middle">v2.%d</text>' % (i, i + 1))
         o.append('<g class="an-nx-c" style="--i:%d"><rect class="l bf" x="-9" y="-9" width="18" height="18" rx="4"/><path class="as" d="M-4 0h8M0 -4v8"/></g>' % i)
     return o
 
@@ -145,6 +150,7 @@ def games():
     o = ['<clipPath id="an-gm-days"><rect class="an-gm-run" x="28" y="10" width="186" height="16"/></clipPath>']
     ticks = "".join('<rect x="%.1f" y="13" width="3" height="9" rx="1.5"/>' % (30 + i * 6.2) for i in range(30))
     o.append('<g class="g">%s</g><g class="vf" clip-path="url(#an-gm-days)">%s</g>' % (ticks, ticks))
+    o.append('<g class="cal"><rect x="12" y="12" width="11" height="11" rx="2.4"/><path d="M12 16h11M15.4 10.4v3M19.6 10.4v3"/></g>')
     for n, (gx, lv) in enumerate(((36, 4.3), (132, 3.5))):
         o.append('<g transform="translate(%d 34) scale(3)"><clipPath id="an-gm-c%d"><path d="%s"/></clipPath>'
                  '<g clip-path="url(#an-gm-c%d)"><rect class="vf an-gm-liq" style="--lv:%spx" x="0" y="5" width="24" height="15"/></g>'
@@ -164,7 +170,7 @@ def sounds():
         o.append('<rect class="d" stroke-dasharray="3 4" x="%d" y="%d" width="24" height="22" rx="5"/>' % (sx - 12, sy - 11))
     for i in range(6):
         sx, sy = 138 + (i % 3) * 31, 44 + (i // 3) * 32
-        o.append('<g class="an-sn-f" style="--i:%d;--tx:%dpx;--ty:%dpx"><rect class="vf" x="-12" y="-11" width="24" height="22" rx="5"/>%s</g>'
+        o.append('<g class="an-sn-f" style="--i:%d;--tx:%dpx;--ty:%dpx"><rect class="vf" x="-13" y="-12" width="26" height="24" rx="5.5"/>%s</g>'
                  % (i, sx, sy, bars("bk", ((8, 13, 6, 10), (11, 6, 12, 8), (6, 10, 13, 7), (12, 8, 5, 11), (7, 12, 9, 6), (10, 6, 11, 13))[i])))
     o.append('<g class="an-sn-lens"><circle class="l" r="15"/><path class="l" d="M10.8 10.8l8 8"/></g>')
     return o
