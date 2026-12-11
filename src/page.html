@@ -313,6 +313,18 @@
   });
 })();
 (function () {
+  // the hero's proof row: when its two parts don't fit on one line, each takes its own line and the dot between them goes
+  var row = document.querySelector(".hero-proof");
+  if (!row || row.children.length < 2) return;
+  function fit() {
+    row.classList.remove("hp-two");
+    row.classList.toggle("hp-two", row.children[1].offsetTop > row.children[0].offsetTop + 4);
+  }
+  fit();
+  window.addEventListener("resize", fit);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+})();
+(function () {
   // the uncle's post: his launch countdown really ticks. It starts when a visitor first sees the page, carries on across
   // reloads, and starts over when it runs out (he always has another one coming).
   var el = document.querySelector(".unc-count");
