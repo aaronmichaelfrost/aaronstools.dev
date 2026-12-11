@@ -157,12 +157,9 @@
   "dash_in": "Incluye",
   "n_ui": "Creador de UI",
   "show4_p": "Una UI preciosa para todo tu juego, a la primera.",
-  "sell_h2": "Si funciona, ¿por qué venderlo?",
-  "sell_sub": "Las hacemos de todos modos, para nuestros propios juegos.",
-  "sell1_n": "Las ventas pagan las herramientas",
-  "sell1_p": "Las usamos a diario. Cada venta paga mejorarlas, y cada actualización es tuya.",
-  "sell2_n": "Las herramientas no son el juego",
-  "sell2_p": "Te ahorran tiempo. Qué es divertido, qué se ve bien y qué vende lo sigues decidiendo tú.",
+  "sell_h2": "Si funciona, ¿por qué lo vendéis?",
+  "sell1_n": "Financiación extra para nuestros juegos",
+  "sell2_n": "Para financiar la mejora de las herramientas",
   "hero_by": "De un <a href='https://www.linkedin.com/in/aaron-michael-frost/'>exingeniero de herramientas de Blizzard</a>",
   "hero_game": "Usadas para lanzar <a href='https://store.steampowered.com/app/4917440/'>MOGGED</a>"
 }

@@ -157,12 +157,9 @@
   "dash_in": "Includes",
   "n_ui": "UI Maker",
   "show4_p": "One-shot a beautiful UI for your entire game.",
-  "sell_h2": "If it works, why sell it?",
-  "sell_sub": "We build them anyway, for our own games.",
-  "sell1_n": "Sales fund the tools",
-  "sell1_p": "We use them every day. Every sale pays for making them better, and every update is yours.",
-  "sell2_n": "Tools aren't the game",
-  "sell2_p": "They save you time. What's fun, what looks good and what sells is still your call.",
+  "sell_h2": "If it works, why are you selling it?",
+  "sell1_n": "Extra funding for our games",
+  "sell2_n": "To fund improving the tools",
   "hero_by": "By an <a href='https://www.linkedin.com/in/aaron-michael-frost/'>ex-Blizzard tools engineer</a>",
   "hero_game": "Used to ship <a href='https://store.steampowered.com/app/4917440/'>MOGGED</a>"
 }
