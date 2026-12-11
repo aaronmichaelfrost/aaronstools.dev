@@ -156,5 +156,11 @@
   "dash_tag": "Tout le reste de ce que nous utilisons, au même endroit",
   "dash_in": "Inclut",
   "n_ui": "Créateur d'UI",
-  "show4_p": "Une belle UI pour tout votre jeu, du premier coup."
+  "show4_p": "Une belle UI pour tout votre jeu, du premier coup.",
+  "sell_h2": "Si ça marche, pourquoi le vendre ?",
+  "sell_sub": "Les outils sont déjà faits. Notre prochain jeu demande encore des mois de travail.",
+  "sell1_n": "4 000 ventes",
+  "sell1_p": "Nous pourrions prendre notre retraite. Steam devient plus compétitif.",
+  "sell2_n": "0 vente",
+  "sell2_p": "Nous continuons à les utiliser pour sortir nos propres jeux."
 }

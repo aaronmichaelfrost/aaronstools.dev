@@ -156,5 +156,11 @@
   "dash_tag": "Todo lo demás que usamos, en un solo lugar",
   "dash_in": "Incluye",
   "n_ui": "Creador de UI",
-  "show4_p": "Una UI preciosa para todo tu juego, a la primera."
+  "show4_p": "Una UI preciosa para todo tu juego, a la primera.",
+  "sell_h2": "Si funciona, ¿por qué venderlo?",
+  "sell_sub": "Las herramientas ya están hechas. A nuestro próximo juego aún le quedan meses de trabajo.",
+  "sell1_n": "4.000 ventas",
+  "sell1_p": "Podríamos retirarnos. Steam se vuelve más competitivo.",
+  "sell2_n": "0 ventas",
+  "sell2_p": "Las seguimos usando para lanzar nuestros propios juegos."
 }

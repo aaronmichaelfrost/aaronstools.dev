@@ -156,5 +156,11 @@
   "dash_tag": "Everything else we use, in one place",
   "dash_in": "Includes",
   "n_ui": "UI Maker",
-  "show4_p": "One-shot a beautiful UI for your entire game."
+  "show4_p": "One-shot a beautiful UI for your entire game.",
+  "sell_h2": "If it works, why sell it?",
+  "sell_sub": "The tools are already built. Our next game is still months of work.",
+  "sell1_n": "4,000 sales",
+  "sell1_p": "We could retire. Steam gets more competitive.",
+  "sell2_n": "0 sales",
+  "sell2_p": "We keep using them to ship our own games."
 }
