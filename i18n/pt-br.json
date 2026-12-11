@@ -1,7 +1,7 @@
 {
   "_name": "Português (Brasil)",
   "title": "Sigma Labs Pro Tools: kit de IA para lançar jogos Unity",
-  "meta_description": "Seu tio e seu primo estão enchendo a Steam de slop. Nosso pipeline de agentes do Claude e 10 ferramentas de produção para Unity, por trás de um lançamento de US$ 184 mil. US$ 99 uma vez, acesso vitalício.",
+  "meta_description": "Seu tio e seu primo estão enchendo a Steam de slop. Nosso pipeline de agentes do Claude e ferramentas de produção para Unity, por trás de um lançamento de US$ 184 mil. US$ 99 uma vez, acesso vitalício.",
   "og_description": "Criamos ferramentas para mogar os dois. A receita por trás do nosso recente lançamento de US$ 184.000 e de 2 títulos a caminho. US$ 99 uma vez.",
   "language": "Idioma",
   "nav_buy": "Seu por US$ 99",
@@ -144,5 +144,17 @@
   "tw_launch": "Lançamento em",
   "tw_time": "{h}h {m}min {s}s",
   "get_title": "Fique 2 passos à frente em 2027",
-  "buy_end": "Mogar o jogo do tio · US$ 99"
+  "buy_end": "Mogar o jogo do tio · US$ 99",
+  "grp_in": "Já incluído",
+  "grp_recipe": "Nossa receita",
+  "grp_soon": "Em breve",
+  "n_rules": "Regras de agentes",
+  "n_tools": "Ferramentas de Unity",
+  "n_lessons": "Lições",
+  "n_dash": "Painel",
+  "ui_tag": "Uma UI linda para o seu jogo inteiro, de primeira",
+  "dash_tag": "Todo o resto que usamos, em um só lugar",
+  "dash_in": "Inclui",
+  "n_ui": "repaint",
+  "show4_p": "Uma UI linda para o seu jogo inteiro, de primeira."
 }

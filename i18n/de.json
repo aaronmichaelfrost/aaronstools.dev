@@ -1,7 +1,7 @@
 {
   "_name": "Deutsch",
   "title": "Sigma Labs Pro Tools: KI-Toolkit für Unity-Spiele",
-  "meta_description": "Dein Onkel und dein Cousin müllen Steam mit Slop zu. Unsere Claude-Agent-Pipeline und 10 Produktionstools für Unity, hinter einem 184.000-$-Launch. Einmalig 99 $, lebenslanger Zugang.",
+  "meta_description": "Dein Onkel und dein Cousin müllen Steam mit Slop zu. Unsere Claude-Agent-Pipeline und Produktionstools für Unity, hinter einem 184.000-$-Launch. Einmalig 99 $, lebenslanger Zugang.",
   "og_description": "Wir haben Tools gebaut, die sie moggen. Das Rezept hinter unserem jüngsten 184.000-$-Launch und 2 kommenden Titeln. Einmalig 99 $.",
   "language": "Sprache",
   "nav_buy": "Deins für 99 $",
@@ -144,5 +144,17 @@
   "tw_launch": "Launch in",
   "tw_time": "{h} Std. {m} Min. {s} Sek.",
   "get_title": "2027 immer 2 Schritte voraus",
-  "buy_end": "Onkels Spiel moggen · 99 $"
+  "buy_end": "Onkels Spiel moggen · 99 $",
+  "grp_in": "Schon enthalten",
+  "grp_recipe": "Unser Rezept",
+  "grp_soon": "Demnächst",
+  "n_rules": "Agent-Regeln",
+  "n_tools": "Unity-Tools",
+  "n_lessons": "Lektionen",
+  "n_dash": "Dashboard",
+  "ui_tag": "Eine schöne UI für dein ganzes Spiel, in einem Anlauf",
+  "dash_tag": "Alles andere, was wir nutzen, an einem Ort",
+  "dash_in": "Enthält",
+  "n_ui": "repaint",
+  "show4_p": "Eine schöne UI für dein ganzes Spiel, in einem Anlauf."
 }

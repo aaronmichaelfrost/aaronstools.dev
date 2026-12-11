@@ -1,7 +1,7 @@
 {
   "_name": "한국어",
   "title": "Sigma Labs Pro Tools: Unity 게임 출시를 위한 AI 툴킷",
-  "meta_description": "삼촌도 사촌도 Steam을 양산형 게임으로 도배하고 있습니다. 매출 18만 4천 달러 출시를 만든 Claude 에이전트 파이프라인과 Unity용 제작 툴 10종. $99 1회 결제, 평생 이용.",
+  "meta_description": "삼촌도 사촌도 Steam을 양산형 게임으로 도배하고 있습니다. 매출 18만 4천 달러 출시를 만든 Claude 에이전트 파이프라인과 Unity용 제작 툴. $99 1회 결제, 평생 이용.",
   "og_description": "그들을 모깅해버릴 툴을 우리가 만들었습니다. 매출 18만 4천 달러의 최근 출시와 개발 중인 타이틀 2개를 만든 비법. $99 1회 결제.",
   "language": "언어",
   "nav_buy": "$99 소장",
@@ -144,5 +144,17 @@
   "tw_launch": "출시까지",
   "tw_time": "{h}시간 {m}분 {s}초",
   "get_title": "2027년, 두 걸음 앞서 가세요",
-  "buy_end": "$99에 삼촌 게임 모깅하기"
+  "buy_end": "$99에 삼촌 게임 모깅하기",
+  "grp_in": "이미 포함",
+  "grp_recipe": "우리의 레시피",
+  "grp_soon": "곧 출시",
+  "n_rules": "에이전트 규칙",
+  "n_tools": "Unity 툴",
+  "n_lessons": "교훈",
+  "n_dash": "대시보드",
+  "ui_tag": "게임 전체의 아름다운 UI를 한 번에",
+  "dash_tag": "우리가 쓰는 나머지 전부를 한곳에",
+  "dash_in": "포함",
+  "n_ui": "repaint",
+  "show4_p": "게임 전체의 아름다운 UI를 한 번에."
 }

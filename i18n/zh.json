@@ -1,7 +1,7 @@
 {
   "_name": "简体中文",
   "title": "Sigma Labs Pro Tools：用 AI 发布 Unity 游戏的工具包",
-  "meta_description": "你的叔叔和表哥正在用粗制滥造灌满 Steam。我们的 Claude 智能体流程和 10 款 Unity 生产工具，支撑了 18.4 万美元的首发。$99 一次买断，终身使用。",
+  "meta_description": "你的叔叔和表哥正在用粗制滥造灌满 Steam。我们的 Claude 智能体流程和 Unity 生产工具，支撑了 18.4 万美元的首发。$99 一次买断，终身使用。",
   "og_description": "我们做了工具，把他们 mog 掉。支撑我们 最近 18.4 万美元首发和 2 款新作的秘方。$99 一次买断。",
   "language": "语言",
   "nav_buy": "$99 拥有",
@@ -144,5 +144,17 @@
   "tw_launch": "距离发售还有",
   "tw_time": "{h}小时{m}分{s}秒",
   "get_title": "2027 年，领先两步",
-  "buy_end": "$99 mog 掉叔叔的游戏"
+  "buy_end": "$99 mog 掉叔叔的游戏",
+  "grp_in": "已包含",
+  "grp_recipe": "我们的配方",
+  "grp_soon": "即将推出",
+  "n_rules": "智能体规则",
+  "n_tools": "Unity 工具",
+  "n_lessons": "经验",
+  "n_dash": "仪表盘",
+  "ui_tag": "一次生成整款游戏的精美 UI",
+  "dash_tag": "我们用的其他一切，集于一处",
+  "dash_in": "包含",
+  "n_ui": "repaint",
+  "show4_p": "一次生成整款游戏的精美 UI。"
 }
