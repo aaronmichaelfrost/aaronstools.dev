@@ -1,14 +1,14 @@
 {
   "_name": "한국어",
   "title": "Sigma Labs Pro Tools: Unity 게임 출시를 위한 AI 툴킷",
-  "meta_description": "삼촌도 사촌도 Steam을 양산형 게임으로 도배하고 있습니다. 매출 18만 4천 달러 출시를 만든 Claude 에이전트 파이프라인과 Unity용 제작 툴. $99 1회 결제, 평생 이용.",
-  "og_description": "그들을 모깅해버릴 툴을 우리가 만들었습니다. 매출 18만 4천 달러의 최근 출시와 개발 중인 타이틀 2개를 만든 비법. $99 1회 결제.",
+  "meta_description": "삼촌도 사촌도 Steam을 양산형 게임으로 도배하고 있습니다. 우리가 직접 Unity 게임을 만들 때 쓰는 트레일러 메이커, 사운드 파인더, UI 메이커. 전 Blizzard 툴 엔지니어 제작. $99 1회 결제, 평생 이용.",
+  "og_description": "그들을 모깅해버릴 툴을 우리가 만들었습니다. 우리가 직접 게임을 만들 때 쓰는 트레일러 메이커, 사운드 파인더, UI 메이커. 전 Blizzard 툴 엔지니어 제작. $99 1회 결제.",
   "language": "언어",
   "nav_buy": "$99 소장",
   "headline": "삼촌도 사촌도 Steam을 양산형 게임으로 도배하고 있습니다! 🥳",
   "hero_line": "그들을 <span class='hl'>모깅</span>해버릴 툴을 우리가 만들었습니다.",
   "product_name": "Sigma Labs Pro Tools - 평생 이용권",
-  "product_line": "매출 18만 4천 달러의 최근 출시와 개발 중인 타이틀 2개를 만든 비법.",
+  "product_line": "우리가 직접 게임을 만들 때 쓰는 트레일러 메이커, 사운드 파인더, UI 메이커.",
   "lead_before": "",
   "lead_link": "전 Blizzard 툴 엔지니어",
   "lead_after": "가 Unity로 혼자 4개월 만에 만들었습니다.",
@@ -162,5 +162,7 @@
   "sell1_n": "4,000개 판매",
   "sell1_p": "우리는 은퇴할 수 있습니다. Steam 경쟁은 더 치열해집니다.",
   "sell2_n": "0개 판매",
-  "sell2_p": "우리 게임을 만드는 데 계속 씁니다."
+  "sell2_p": "우리 게임을 만드는 데 계속 씁니다.",
+  "hero_by": "<a href='https://www.linkedin.com/in/aaron-michael-frost/'>전 Blizzard 툴 엔지니어</a> 제작",
+  "hero_game": "<a href='https://store.steampowered.com/app/4917440/'>MOGGED</a> 출시에 사용"
 }

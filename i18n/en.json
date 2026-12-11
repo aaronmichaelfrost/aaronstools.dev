@@ -1,14 +1,14 @@
 {
   "_name": "English",
   "title": "Sigma Labs Pro Tools: AI toolkit for shipping Unity games",
-  "meta_description": "Your uncle and cousin are sloppin’ up Steam. Our Claude agent pipeline and production tools for Unity, behind a $184k launch. $99 once, lifetime access.",
-  "og_description": "We made tools to mog them. The sauce behind our recent $184,000 launch and 2 upcoming titles. $99 once.",
+  "meta_description": "Your uncle and cousin are sloppin’ up Steam. The trailer maker, sound finder and UI maker we build our own Unity games with, by an ex-Blizzard tools engineer. $99 once, lifetime access.",
+  "og_description": "We made tools to mog them: the trailer maker, sound finder and UI maker we build our own games with. By an ex-Blizzard tools engineer. $99 once.",
   "language": "Language",
   "nav_buy": "Own · $99",
   "headline": "Your uncle and cousin are sloppin’ up Steam! 🥳",
   "hero_line": "We made tools to <span class='hl'>mog</span> them.",
   "product_name": "Sigma Labs Pro Tools - Lifetime Access",
-  "product_line": "The sauce behind our recent $184,000 launch and 2 upcoming titles.",
+  "product_line": "The trailer maker, sound finder and UI maker we build our own games with.",
   "lead_before": "Made solo in Unity in 4 months by an ",
   "lead_link": "ex-Blizzard tools engineer",
   "lead_after": ".",
@@ -162,5 +162,7 @@
   "sell1_n": "4,000 sales",
   "sell1_p": "We could retire. Steam gets more competitive.",
   "sell2_n": "0 sales",
-  "sell2_p": "We keep using them to ship our own games."
+  "sell2_p": "We keep using them to ship our own games.",
+  "hero_by": "By an <a href='https://www.linkedin.com/in/aaron-michael-frost/'>ex-Blizzard tools engineer</a>",
+  "hero_game": "Used to ship <a href='https://store.steampowered.com/app/4917440/'>MOGGED</a>"
 }

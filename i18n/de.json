@@ -1,14 +1,14 @@
 {
   "_name": "Deutsch",
   "title": "Sigma Labs Pro Tools: KI-Toolkit für Unity-Spiele",
-  "meta_description": "Dein Onkel und dein Cousin müllen Steam mit Slop zu. Unsere Claude-Agent-Pipeline und Produktionstools für Unity, hinter einem 184.000-$-Launch. Einmalig 99 $, lebenslanger Zugang.",
-  "og_description": "Wir haben Tools gebaut, die sie moggen. Das Rezept hinter unserem jüngsten 184.000-$-Launch und 2 kommenden Titeln. Einmalig 99 $.",
+  "meta_description": "Dein Onkel und dein Cousin müllen Steam mit Slop zu. Der Trailer-Maker, der Sound-Finder und der UI-Maker, mit denen wir unsere eigenen Unity-Spiele bauen, von einem ehemaligen Tools-Engineer bei Blizzard. Einmalig 99 $, lebenslanger Zugang.",
+  "og_description": "Wir haben Tools gebaut, die sie moggen: der Trailer-Maker, der Sound-Finder und der UI-Maker, mit denen wir unsere eigenen Spiele bauen. Von einem ehemaligen Tools-Engineer bei Blizzard. Einmalig 99 $.",
   "language": "Sprache",
   "nav_buy": "Deins für 99 $",
   "headline": "Dein Onkel und dein Cousin müllen Steam mit Slop zu! 🥳",
   "hero_line": "Wir haben Tools gebaut, die sie <span class='hl'>moggen</span>.",
   "product_name": "Sigma Labs Pro Tools - Lebenslanger Zugang",
-  "product_line": "Das Rezept hinter unserem jüngsten 184.000-$-Launch und 2 kommenden Titeln.",
+  "product_line": "Der Trailer-Maker, der Sound-Finder und der UI-Maker, mit denen wir unsere eigenen Spiele bauen.",
   "lead_before": "Allein in Unity in 4 Monaten gebaut von einem ",
   "lead_link": "ehemaligen Tools-Engineer bei Blizzard",
   "lead_after": ".",
@@ -162,5 +162,7 @@
   "sell1_n": "4.000 Verkäufe",
   "sell1_p": "Wir könnten in Rente gehen. Steam wird härter umkämpft.",
   "sell2_n": "0 Verkäufe",
-  "sell2_p": "Wir nutzen sie weiter für unsere eigenen Spiele."
+  "sell2_p": "Wir nutzen sie weiter für unsere eigenen Spiele.",
+  "hero_by": "Von einem <a href='https://www.linkedin.com/in/aaron-michael-frost/'>ehemaligen Tools-Engineer bei Blizzard</a>",
+  "hero_game": "Im Einsatz beim Launch von <a href='https://store.steampowered.com/app/4917440/'>MOGGED</a>"
 }

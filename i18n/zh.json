@@ -1,14 +1,14 @@
 {
   "_name": "简体中文",
   "title": "Sigma Labs Pro Tools：用 AI 发布 Unity 游戏的工具包",
-  "meta_description": "你的叔叔和表哥正在用粗制滥造灌满 Steam。我们的 Claude 智能体流程和 Unity 生产工具，支撑了 18.4 万美元的首发。$99 一次买断，终身使用。",
-  "og_description": "我们做了工具，把他们 mog 掉。支撑我们 最近 18.4 万美元首发和 2 款新作的秘方。$99 一次买断。",
+  "meta_description": "你的叔叔和表哥正在用粗制滥造灌满 Steam。我们用来做自己 Unity 游戏的预告片制作器、音效搜索器和 UI 制作器，出自一位前暴雪工具工程师之手。$99 一次买断，终身使用。",
+  "og_description": "我们做了工具，把他们 mog 掉：我们用来做自己游戏的预告片制作器、音效搜索器和 UI 制作器，出自一位前暴雪工具工程师之手。$99 一次买断。",
   "language": "语言",
   "nav_buy": "$99 拥有",
   "headline": "你的叔叔和表哥正在用粗制滥造灌满 Steam！🥳",
   "hero_line": "我们做了工具，把他们 <span class='hl'>mog</span> 掉。",
   "product_name": "Sigma Labs Pro Tools - 终身使用权",
-  "product_line": "支撑我们 最近 18.4 万美元首发和 2 款新作的秘方。",
+  "product_line": "我们用来做自己游戏的预告片制作器、音效搜索器和 UI 制作器。",
   "lead_before": "由一位",
   "lead_link": "前暴雪工具工程师",
   "lead_after": "用 Unity 独自在 4 个月内做出。",
@@ -162,5 +162,7 @@
   "sell1_n": "卖出 4,000 份",
   "sell1_p": "我们就可以退休了。Steam 的竞争会更激烈。",
   "sell2_n": "卖出 0 份",
-  "sell2_p": "我们继续用它们做自己的游戏。"
+  "sell2_p": "我们继续用它们做自己的游戏。",
+  "hero_by": "出自一位<a href='https://www.linkedin.com/in/aaron-michael-frost/'>前暴雪工具工程师</a>之手",
+  "hero_game": "已用于发售 <a href='https://store.steampowered.com/app/4917440/'>MOGGED</a>"
 }

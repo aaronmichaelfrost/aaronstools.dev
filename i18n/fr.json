@@ -1,14 +1,14 @@
 {
   "_name": "Français",
   "title": "Sigma Labs Pro Tools : la boîte à outils IA pour sortir des jeux Unity",
-  "meta_description": "Votre oncle et votre cousin remplissent Steam de slop. Notre pipeline d'agents Claude et des outils de production pour Unity, derrière un lancement à 184 000 $. 99 $ une fois, accès à vie.",
-  "og_description": "Nous avons créé des outils pour les mogger tous les deux. La recette derrière notre récent lancement à 184 000 $ et 2 titres à venir. 99 $ une fois.",
+  "meta_description": "Votre oncle et votre cousin remplissent Steam de slop. Le créateur de bandes-annonces, le chercheur de sons et le créateur d'UI avec lesquels nous faisons nos propres jeux Unity, par un ancien ingénieur outils de Blizzard. 99 $ une fois, accès à vie.",
+  "og_description": "Nous avons créé des outils pour les mogger tous les deux : le créateur de bandes-annonces, le chercheur de sons et le créateur d'UI avec lesquels nous faisons nos propres jeux. Par un ancien ingénieur outils de Blizzard. 99 $ une fois.",
   "language": "Langue",
   "nav_buy": "À vous pour 99 $",
   "headline": "Votre oncle et votre cousin remplissent Steam de slop ! 🥳",
   "hero_line": "Nous avons créé des outils pour les <span class='hl'>mogger</span> tous les deux.",
   "product_name": "Sigma Labs Pro Tools - Accès à vie",
-  "product_line": "La recette derrière notre récent lancement à 184 000 $ et 2 titres à venir.",
+  "product_line": "Le créateur de bandes-annonces, le chercheur de sons et le créateur d'UI avec lesquels nous faisons nos propres jeux.",
   "lead_before": "Fait seul sous Unity en 4 mois par un ",
   "lead_link": "ancien ingénieur outils de Blizzard",
   "lead_after": ".",
@@ -162,5 +162,7 @@
   "sell1_n": "4 000 ventes",
   "sell1_p": "Nous pourrions prendre notre retraite. Steam devient plus compétitif.",
   "sell2_n": "0 vente",
-  "sell2_p": "Nous continuons à les utiliser pour sortir nos propres jeux."
+  "sell2_p": "Nous continuons à les utiliser pour sortir nos propres jeux.",
+  "hero_by": "Par un <a href='https://www.linkedin.com/in/aaron-michael-frost/'>ancien ingénieur outils de Blizzard</a>",
+  "hero_game": "Utilisés pour sortir <a href='https://store.steampowered.com/app/4917440/'>MOGGED</a>"
 }

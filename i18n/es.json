@@ -1,14 +1,14 @@
 {
   "_name": "Español",
   "title": "Sigma Labs Pro Tools: kit de IA para lanzar juegos de Unity",
-  "meta_description": "Tu tío y tu primo están llenando Steam de slop. Nuestro pipeline de agentes de Claude y herramientas de producción para Unity, detrás de un lanzamiento de 184.000 $. 99 $ una vez, acceso de por vida.",
-  "og_description": "Hemos creado herramientas para moguear a los dos. La receta detrás de nuestro reciente lanzamiento de 184.000 $ y de 2 títulos en camino. 99 $ una vez.",
+  "meta_description": "Tu tío y tu primo están llenando Steam de slop. El creador de tráileres, el buscador de sonidos y el creador de UI con los que hacemos nuestros propios juegos en Unity, de un exingeniero de herramientas de Blizzard. 99 $ una vez, acceso de por vida.",
+  "og_description": "Hemos creado herramientas para moguear a los dos: el creador de tráileres, el buscador de sonidos y el creador de UI con los que hacemos nuestros propios juegos. De un exingeniero de herramientas de Blizzard. 99 $ una vez.",
   "language": "Idioma",
   "nav_buy": "Tuyo por 99 $",
   "headline": "¡Tu tío y tu primo están llenando Steam de slop! 🥳",
   "hero_line": "Hemos creado herramientas para <span class='hl'>moguear</span> a los dos.",
   "product_name": "Sigma Labs Pro Tools - Acceso de por vida",
-  "product_line": "La receta detrás de nuestro reciente lanzamiento de 184.000 $ y de 2 títulos en camino.",
+  "product_line": "El creador de tráileres, el buscador de sonidos y el creador de UI con los que hacemos nuestros propios juegos.",
   "lead_before": "Hecho en solitario en Unity en 4 meses por un ",
   "lead_link": "exingeniero de herramientas de Blizzard",
   "lead_after": ".",
@@ -162,5 +162,7 @@
   "sell1_n": "4.000 ventas",
   "sell1_p": "Podríamos retirarnos. Steam se vuelve más competitivo.",
   "sell2_n": "0 ventas",
-  "sell2_p": "Las seguimos usando para lanzar nuestros propios juegos."
+  "sell2_p": "Las seguimos usando para lanzar nuestros propios juegos.",
+  "hero_by": "De un <a href='https://www.linkedin.com/in/aaron-michael-frost/'>exingeniero de herramientas de Blizzard</a>",
+  "hero_game": "Usadas para lanzar <a href='https://store.steampowered.com/app/4917440/'>MOGGED</a>"
 }
