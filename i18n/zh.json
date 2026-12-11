@@ -158,11 +158,11 @@
   "n_ui": "UI 制作器",
   "show4_p": "一次生成整款游戏的精美 UI。",
   "sell_h2": "既然好用，为什么还要卖？",
-  "sell_sub": "工具已经做好了，而我们的下一款游戏还要做好几个月。",
-  "sell1_n": "卖出 4,000 份",
-  "sell1_p": "我们就可以退休了。Steam 的竞争会更激烈。",
-  "sell2_n": "卖出 0 份",
-  "sell2_p": "我们继续用它们做自己的游戏。",
+  "sell_sub": "这些工具我们本来就要做，用来做自己的游戏。",
+  "sell1_n": "收入都投回工具",
+  "sell1_p": "我们每天都在用。每一笔销售都用来把它们做得更好，每次更新你都能拿到。",
+  "sell2_n": "工具不等于游戏",
+  "sell2_p": "它们帮你省时间。什么好玩、什么好看、什么好卖，仍然由你决定。",
   "hero_by": "出自一位<a href='https://www.linkedin.com/in/aaron-michael-frost/'>前暴雪工具工程师</a>之手",
   "hero_game": "已用于发售 <a href='https://store.steampowered.com/app/4917440/'>MOGGED</a>"
 }

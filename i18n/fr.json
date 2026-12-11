@@ -158,11 +158,11 @@
   "n_ui": "Créateur d'UI",
   "show4_p": "Une belle UI pour tout votre jeu, du premier coup.",
   "sell_h2": "Si ça marche, pourquoi le vendre ?",
-  "sell_sub": "Les outils sont déjà faits. Notre prochain jeu demande encore des mois de travail.",
-  "sell1_n": "4 000 ventes",
-  "sell1_p": "Nous pourrions prendre notre retraite. Steam devient plus compétitif.",
-  "sell2_n": "0 vente",
-  "sell2_p": "Nous continuons à les utiliser pour sortir nos propres jeux.",
+  "sell_sub": "Nous les construisons de toute façon, pour nos propres jeux.",
+  "sell1_n": "Les ventes financent les outils",
+  "sell1_p": "Nous les utilisons tous les jours. Chaque vente paie leur amélioration, et chaque mise à jour est à vous.",
+  "sell2_n": "Les outils ne sont pas le jeu",
+  "sell2_p": "Ils vous font gagner du temps. Ce qui est fun, ce qui est beau et ce qui se vend, c'est toujours vous qui décidez.",
   "hero_by": "Par un <a href='https://www.linkedin.com/in/aaron-michael-frost/'>ancien ingénieur outils de Blizzard</a>",
   "hero_game": "Utilisés pour sortir <a href='https://store.steampowered.com/app/4917440/'>MOGGED</a>"
 }

@@ -158,11 +158,11 @@
   "n_ui": "UI 메이커",
   "show4_p": "게임 전체의 아름다운 UI를 한 번에.",
   "sell_h2": "잘 되는 툴이면 왜 팔까요?",
-  "sell_sub": "툴은 이미 완성됐습니다. 다음 게임은 아직 몇 달이 더 걸립니다.",
-  "sell1_n": "4,000개 판매",
-  "sell1_p": "우리는 은퇴할 수 있습니다. Steam 경쟁은 더 치열해집니다.",
-  "sell2_n": "0개 판매",
-  "sell2_p": "우리 게임을 만드는 데 계속 씁니다.",
+  "sell_sub": "어차피 우리 게임을 만들려고 만드는 툴입니다.",
+  "sell1_n": "판매 수익은 툴로 돌아갑니다",
+  "sell1_p": "우리도 매일 씁니다. 판매 수익은 툴을 더 좋게 만드는 데 쓰이고, 모든 업데이트를 받습니다.",
+  "sell2_n": "툴이 게임은 아닙니다",
+  "sell2_p": "툴은 시간을 아껴 줍니다. 무엇이 재미있고, 보기 좋고, 팔리는지는 여전히 직접 정합니다.",
   "hero_by": "<a href='https://www.linkedin.com/in/aaron-michael-frost/'>전 Blizzard 툴 엔지니어</a> 제작",
   "hero_game": "<a href='https://store.steampowered.com/app/4917440/'>MOGGED</a> 출시에 사용"
 }
